@@ -1,0 +1,57 @@
+name: uymarket
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: uymarket
+      POSTGRES_PASSWORD: uymarket
+      POSTGRES_DB: uymarket
+    ports: ["5433:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U uymarket"]
+      interval: 5s
+      retries: 20
+
+  predictor:
+    # GITHUB_REPO berilgan bo'lsa, Docker kodni to'g'ridan-to'g'ri GitHub'dan tortib oladi
+    build: ${GITHUB_REPO:-.}
+    image: uymarket-app
+    environment:
+      DB_URL: postgresql+psycopg2://uymarket:uymarket@postgres:5432/uymarket
+      INTERVAL: "30"
+    depends_on:
+      postgres: { condition: service_healthy }
+    restart: unless-stopped
+
+  superset:
+    build:
+      context: ${GITHUB_REPO:-.}
+      dockerfile: superset.Dockerfile
+    image: uymarket-superset
+    environment:
+      SUPERSET_SECRET_KEY: uymarket-darslik-uchun-maxfiy-kalit
+    ports: ["8088:8088"]
+    command:
+      - sh
+      - -c
+      - >
+        superset db upgrade &&
+        (superset fab create-admin --username admin --password admin --firstname Admin
+        --lastname User --email admin@example.com || true) &&
+        superset init && /usr/bin/run-server.sh
+    volumes: ["superset_home:/app/superset_home"]
+    restart: unless-stopped
+
+  superset-setup:
+    image: uymarket-app
+    command: ["python", "app/setup_superset.py"]
+    restart: on-failure
+    depends_on:
+      predictor: { condition: service_started }
+      superset: { condition: service_started }
+
+volumes:
+  pgdata:
+  superset_home:

@@ -1,0 +1,1369 @@
+﻿buyurtma_id,sana,kategoriya,miqdor,narx_uzs,chegirma_pct,hudud,kanal,tolov_turi,mijoz_turi,yetkazish_kun,tushum_uzs,oy,hafta_kuni,dam_olish
+UM100000,2024-01-01,Go'zallik va parvarish,2,82000.0,0,Surxondaryo,Veb-sayt,Karta,Yangi,3,164000.0,2024-01,0,0
+UM100002,2024-01-02,Go'zallik va parvarish,3,98000.0,0,Samarqand,Telegram-bot,Karta,Doimiy,5,294000.0,2024-01,1,0
+UM100003,2024-01-02,Go'zallik va parvarish,3,95000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,256500.0,2024-01,1,0
+UM100001,2024-01-02,Telefon aksessuarlari,2,61000.0,5,Namangan,Telegram-bot,Karta,Yangi,5,115900.0,2024-01,1,0
+UM100004,2024-01-02,Telefon aksessuarlari,2,53000.0,15,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,90100.0,2024-01,1,0
+UM100006,2024-01-05,Oshxona anjomlari,1,299000.0,5,Samarqand,Telegram-bot,Karta,Doimiy,2,284000.0,2024-01,4,0
+UM100005,2024-01-05,Bolalar tovarlari,2,80000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,1,160000.0,2024-01,4,0
+UM100007,2024-01-06,Kanselyariya,2,38000.0,20,Namangan,Mobil ilova,Karta,Doimiy,5,60800.0,2024-01,5,1
+UM100008,2024-01-10,Bolalar tovarlari,2,114000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,228000.0,2024-01,2,0
+UM100009,2024-01-11,Bolalar tovarlari,2,432000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,777600.0,2024-01,3,0
+UM100010,2024-01-11,Kanselyariya,4,23000.0,10,Toshkent vil.,Veb-sayt,Muddatli to'lov,Doimiy,4,82800.0,2024-01,3,0
+UM100012,2024-01-15,Telefon aksessuarlari,3,89000.0,25,Qashqadaryo,Mobil ilova,Karta,Doimiy,1,200200.0,2024-01,0,0
+UM100011,2024-01-15,Oshxona anjomlari,3,195000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,497200.0,2024-01,0,0
+UM100013,2024-01-17,Go'zallik va parvarish,4,99000.0,10,Samarqand,Veb-sayt,Karta,Doimiy,2,356400.0,2024-01,2,0
+UM100015,2024-01-18,Kanselyariya,3,38000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,3,114000.0,2024-01,3,0
+UM100014,2024-01-18,Oshxona anjomlari,2,603000.0,0,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,1206000.0,2024-01,3,0
+UM100017,2024-01-20,Maishiy texnika,2,1093000.0,5,Samarqand,Veb-sayt,Karta,Yangi,2,2076700.0,2024-01,5,1
+UM100016,2024-01-20,Bolalar tovarlari,2,195000.0,20,Surxondaryo,Veb-sayt,Muddatli to'lov,Doimiy,3,312000.0,2024-01,5,1
+UM100018,2024-01-21,Telefon aksessuarlari,3,190000.0,20,Xorazm,Telegram-bot,Karta,Yangi,6,456000.0,2024-01,6,1
+UM100019,2024-01-21,Kanselyariya,2,38000.0,0,Namangan,Veb-sayt,Karta,Doimiy,2,76000.0,2024-01,6,1
+UM100020,2024-01-25,Oshxona anjomlari,2,102000.0,5,Xorazm,Telegram-bot,Karta,Yangi,3,193800.0,2024-01,3,0
+UM100023,2024-01-26,Telefon aksessuarlari,1,98000.0,0,Toshkent sh.,Veb-sayt,Naqd,Yangi,3,98000.0,2024-01,4,0
+UM100022,2024-01-26,Bolalar tovarlari,2,185000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,2,370000.0,2024-01,4,0
+UM100021,2024-01-26,Go'zallik va parvarish,3,77000.0,20,Toshkent vil.,Telegram-bot,Karta,Doimiy,2,184800.0,2024-01,4,0
+UM100026,2024-01-28,Go'zallik va parvarish,5,89000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,3,445000.0,2024-01,6,1
+UM100025,2024-01-28,Kanselyariya,2,38000.0,5,Qashqadaryo,Mobil ilova,Karta,Doimiy,6,72200.0,2024-01,6,1
+UM100024,2024-01-28,Kanselyariya,4,19000.0,15,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,64600.0,2024-01,6,1
+UM100027,2024-01-29,Oshxona anjomlari,3,150000.0,5,Toshkent sh.,Telegram-bot,Karta,Doimiy,2,427500.0,2024-01,0,0
+UM100028,2024-02-01,Kanselyariya,2,47000.0,5,Noma'lum,Mobil ilova,Naqd,Yangi,1,89300.0,2024-02,3,0
+UM100029,2024-02-01,Oshxona anjomlari,1,349000.0,10,Qashqadaryo,Mobil ilova,Muddatli to'lov,Doimiy,2,314100.0,2024-02,3,0
+UM100030,2024-02-02,Oshxona anjomlari,2,201000.0,10,Surxondaryo,Mobil ilova,Karta,Doimiy,4,361800.0,2024-02,4,0
+UM100031,2024-02-04,Kanselyariya,5,46000.0,20,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,184000.0,2024-02,6,1
+UM100032,2024-02-05,Bolalar tovarlari,1,495000.0,0,Surxondaryo,Mobil ilova,Karta,Yangi,3,495000.0,2024-02,0,0
+UM100033,2024-02-05,Kanselyariya,2,43000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,3,86000.0,2024-02,0,0
+UM100034,2024-02-05,Oshxona anjomlari,3,295000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,885000.0,2024-02,0,0
+UM100035,2024-02-05,Oshxona anjomlari,3,221000.0,0,Toshkent vil.,Telegram-bot,Karta,Yangi,5,663000.0,2024-02,0,0
+UM100036,2024-02-09,Bolalar tovarlari,3,83000.0,25,Qashqadaryo,Veb-sayt,Karta,Doimiy,4,186800.0,2024-02,4,0
+UM100038,2024-02-11,Maishiy texnika,2,1209000.0,0,Toshkent vil.,Veb-sayt,Karta,Yangi,4,2418000.0,2024-02,6,1
+UM100037,2024-02-11,Telefon aksessuarlari,3,75000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,202500.0,2024-02,6,1
+UM100042,2024-02-12,Maishiy texnika,2,1042000.0,0,Xorazm,Telegram-bot,Karta,Doimiy,4,2084000.0,2024-02,0,0
+UM100039,2024-02-12,Telefon aksessuarlari,2,188000.0,5,Surxondaryo,Mobil ilova,Muddatli to'lov,Doimiy,6,357200.0,2024-02,0,0
+UM100040,2024-02-12,Bolalar tovarlari,1,201000.0,5,Toshkent vil.,Veb-sayt,Karta,Doimiy,2,191000.0,2024-02,0,0
+UM100044,2024-02-14,Telefon aksessuarlari,1,50000.0,5,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,47500.0,2024-02,2,0
+UM100043,2024-02-14,Telefon aksessuarlari,3,110000.0,15,Qashqadaryo,Mobil ilova,Karta,Doimiy,3,280500.0,2024-02,2,0
+UM100045,2024-02-14,Bolalar tovarlari,2,117000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,234000.0,2024-02,2,0
+UM100047,2024-02-15,Maishiy texnika,4,953000.0,5,Toshkent sh.,Veb-sayt,Naqd,Yangi,4,3621400.0,2024-02,3,0
+UM100050,2024-02-16,Telefon aksessuarlari,3,179000.0,0,Toshkent sh.,Telegram-bot,Naqd,Doimiy,2,537000.0,2024-02,4,0
+UM100049,2024-02-16,Telefon aksessuarlari,1,197000.0,25,Surxondaryo,Mobil ilova,Karta,Doimiy,3,147800.0,2024-02,4,0
+UM100051,2024-02-18,Bolalar tovarlari,4,197000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,4,709200.0,2024-02,6,1
+UM100052,2024-02-19,Oshxona anjomlari,4,333000.0,20,Toshkent sh.,Telegram-bot,Naqd,Yangi,4,1065600.0,2024-02,0,0
+UM100053,2024-02-20,Oshxona anjomlari,2,636000.0,15,Namangan,Veb-sayt,Karta,Doimiy,4,1081200.0,2024-02,1,0
+UM100054,2024-02-20,Oshxona anjomlari,2,198000.0,0,Surxondaryo,Mobil ilova,Muddatli to'lov,Yangi,3,396000.0,2024-02,1,0
+UM100057,2024-02-21,Kanselyariya,4,24000.0,10,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,1,86400.0,2024-02,2,0
+UM100056,2024-02-21,Bolalar tovarlari,1,525000.0,20,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,4,420000.0,2024-02,2,0
+UM100055,2024-02-21,Oshxona anjomlari,2,139000.0,20,Xorazm,Veb-sayt,Karta,Yangi,6,222400.0,2024-02,2,0
+UM100060,2024-02-22,Telefon aksessuarlari,2,173000.0,0,Surxondaryo,Veb-sayt,Karta,Doimiy,4,346000.0,2024-02,3,0
+UM100061,2024-02-22,Telefon aksessuarlari,2,128000.0,0,Samarqand,Mobil ilova,Karta,Yangi,4,256000.0,2024-02,3,0
+UM100058,2024-02-22,Oshxona anjomlari,1,458000.0,0,Namangan,Veb-sayt,Karta,Yangi,5,458000.0,2024-02,3,0
+UM100059,2024-02-22,Bolalar tovarlari,2,92000.0,20,Qashqadaryo,Mobil ilova,Karta,Doimiy,5,147200.0,2024-02,3,0
+UM100063,2024-02-23,Go'zallik va parvarish,1,67000.0,10,Namangan,Mobil ilova,Karta,Yangi,2,60300.0,2024-02,4,0
+UM100062,2024-02-23,Bolalar tovarlari,2,179000.0,10,Qashqadaryo,Mobil ilova,Naqd,Doimiy,6,322200.0,2024-02,4,0
+UM100064,2024-02-23,Maishiy texnika,3,593000.0,0,Namangan,Mobil ilova,Naqd,Doimiy,1,1779000.0,2024-02,4,0
+UM100065,2024-02-24,Go'zallik va parvarish,6,101000.0,15,Xorazm,Mobil ilova,Naqd,Doimiy,4,515100.0,2024-02,5,1
+UM100066,2024-02-26,Oshxona anjomlari,6,138000.0,25,Xorazm,Telegram-bot,Naqd,Doimiy,3,621000.0,2024-02,0,0
+UM100067,2024-02-28,Telefon aksessuarlari,1,143000.0,0,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,2,143000.0,2024-02,2,0
+UM100068,2024-02-28,Bolalar tovarlari,5,311000.0,10,Namangan,Telegram-bot,Karta,Yangi,4,1399500.0,2024-02,2,0
+UM100069,2024-02-28,Go'zallik va parvarish,1,82000.0,0,Surxondaryo,Mobil ilova,Naqd,Yangi,2,82000.0,2024-02,2,0
+UM100070,2024-02-29,Kanselyariya,4,46000.0,20,Toshkent sh.,Veb-sayt,Karta,Yangi,1,147200.0,2024-02,3,0
+UM100072,2024-02-29,Maishiy texnika,1,702000.0,25,Toshkent sh.,Veb-sayt,Karta,Yangi,4,526500.0,2024-02,3,0
+UM100071,2024-02-29,Oshxona anjomlari,3,107000.0,10,Samarqand,Mobil ilova,Karta,Yangi,6,288900.0,2024-02,3,0
+UM100073,2024-03-01,Bolalar tovarlari,3,212000.0,10,Qashqadaryo,Mobil ilova,Karta,Yangi,3,572400.0,2024-03,4,0
+UM100074,2024-03-01,Kanselyariya,3,9000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,24300.0,2024-03,4,0
+UM100075,2024-03-01,Maishiy texnika,2,1178000.0,10,Qashqadaryo,Mobil ilova,Muddatli to'lov,Yangi,3,2120400.0,2024-03,4,0
+UM100076,2024-03-02,Bolalar tovarlari,2,210000.0,5,Toshkent vil.,Mobil ilova,Karta,Yangi,5,399000.0,2024-03,5,1
+UM100077,2024-03-03,Go'zallik va parvarish,3,94000.0,15,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,1,239700.0,2024-03,6,1
+UM100078,2024-03-05,Go'zallik va parvarish,2,92000.0,5,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,4,174800.0,2024-03,1,0
+UM100079,2024-03-05,Go'zallik va parvarish,5,87000.0,10,Surxondaryo,Mobil ilova,Karta,Yangi,5,391500.0,2024-03,1,0
+UM100080,2024-03-06,Telefon aksessuarlari,5,119000.0,25,Toshkent vil.,Veb-sayt,Muddatli to'lov,Yangi,2,446200.0,2024-03,2,0
+UM100081,2024-03-06,Bolalar tovarlari,2,207000.0,0,Toshkent sh.,Telegram-bot,Karta,Doimiy,2,414000.0,2024-03,2,0
+UM100083,2024-03-07,Oshxona anjomlari,1,162000.0,5,Toshkent vil.,Mobil ilova,Karta,Doimiy,6,153900.0,2024-03,3,0
+UM100082,2024-03-07,Go'zallik va parvarish,3,83000.0,0,Namangan,Telegram-bot,Karta,Doimiy,2,249000.0,2024-03,3,0
+UM100085,2024-03-08,Go'zallik va parvarish,2,43000.0,15,Samarqand,Telegram-bot,Karta,Doimiy,2,73100.0,2024-03,4,0
+UM100084,2024-03-08,Go'zallik va parvarish,1,116000.0,25,Toshkent sh.,Mobil ilova,Naqd,Doimiy,2,87000.0,2024-03,4,0
+UM100086,2024-03-09,Bolalar tovarlari,1,242000.0,20,Samarqand,Mobil ilova,Naqd,Yangi,5,193600.0,2024-03,5,1
+UM100087,2024-03-10,Go'zallik va parvarish,3,48000.0,5,Toshkent sh.,Telegram-bot,Naqd,Yangi,4,136800.0,2024-03,6,1
+UM100088,2024-03-10,Oshxona anjomlari,3,117000.0,5,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,333400.0,2024-03,6,1
+UM100090,2024-03-11,Go'zallik va parvarish,4,152000.0,15,Toshkent sh.,Veb-sayt,Naqd,Doimiy,2,516800.0,2024-03,0,0
+UM100091,2024-03-11,Oshxona anjomlari,5,513000.0,25,Samarqand,Mobil ilova,Karta,Doimiy,2,1923800.0,2024-03,0,0
+UM100089,2024-03-11,Go'zallik va parvarish,3,96000.0,0,Xorazm,Mobil ilova,Karta,Yangi,4,288000.0,2024-03,0,0
+UM100093,2024-03-12,Go'zallik va parvarish,1,52000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,52000.0,2024-03,1,0
+UM100092,2024-03-12,Telefon aksessuarlari,3,81000.0,10,Toshkent vil.,Mobil ilova,Naqd,Yangi,6,218700.0,2024-03,1,0
+UM100095,2024-03-13,Go'zallik va parvarish,5,93000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,3,418500.0,2024-03,2,0
+UM100094,2024-03-13,Bolalar tovarlari,2,99000.0,15,Namangan,Veb-sayt,Karta,Doimiy,6,168300.0,2024-03,2,0
+UM100097,2024-03-14,Bolalar tovarlari,3,159000.0,5,Toshkent vil.,Mobil ilova,Naqd,Yangi,3,453200.0,2024-03,3,0
+UM100098,2024-03-14,Oshxona anjomlari,2,185000.0,0,Toshkent vil.,Veb-sayt,Naqd,Doimiy,4,370000.0,2024-03,3,0
+UM100096,2024-03-14,Oshxona anjomlari,2,169000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,321100.0,2024-03,3,0
+UM100099,2024-03-15,Telefon aksessuarlari,2,53000.0,0,Samarqand,Telegram-bot,Karta,Yangi,4,106000.0,2024-03,4,0
+UM100100,2024-03-16,Telefon aksessuarlari,3,41000.0,20,Toshkent vil.,Veb-sayt,Muddatli to'lov,Doimiy,4,98400.0,2024-03,5,1
+UM100101,2024-03-16,Oshxona anjomlari,3,132000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,376200.0,2024-03,5,1
+UM100103,2024-03-17,Telefon aksessuarlari,2,61000.0,15,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,3,103700.0,2024-03,6,1
+UM100102,2024-03-17,Kanselyariya,1,67000.0,0,Surxondaryo,Mobil ilova,Karta,Doimiy,6,67000.0,2024-03,6,1
+UM100104,2024-03-19,Bolalar tovarlari,2,195000.0,25,Namangan,Veb-sayt,Karta,Doimiy,3,292500.0,2024-03,1,0
+UM100106,2024-03-21,Maishiy texnika,2,757000.0,0,Toshkent vil.,Mobil ilova,Karta,Yangi,5,1514000.0,2024-03,3,0
+UM100105,2024-03-21,Telefon aksessuarlari,6,142000.0,10,Samarqand,Mobil ilova,Muddatli to'lov,Yangi,6,766800.0,2024-03,3,0
+UM100107,2024-03-21,Go'zallik va parvarish,1,57000.0,10,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,51300.0,2024-03,3,0
+UM100108,2024-03-22,Oshxona anjomlari,2,577000.0,15,Samarqand,Mobil ilova,Karta,Doimiy,4,980900.0,2024-03,4,0
+UM100109,2024-03-24,Bolalar tovarlari,2,260000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,1,520000.0,2024-03,6,1
+UM100110,2024-03-24,Maishiy texnika,2,696000.0,20,Xorazm,Veb-sayt,Naqd,Yangi,6,1113600.0,2024-03,6,1
+UM100111,2024-03-25,Go'zallik va parvarish,1,81000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,72900.0,2024-03,0,0
+UM100112,2024-03-25,Go'zallik va parvarish,6,60000.0,5,Surxondaryo,Veb-sayt,Karta,Doimiy,2,342000.0,2024-03,0,0
+UM100113,2024-03-28,Kanselyariya,3,21000.0,10,Toshkent vil.,Telegram-bot,Karta,Doimiy,3,56700.0,2024-03,3,0
+UM100116,2024-03-28,Maishiy texnika,5,1063000.0,20,Qashqadaryo,Mobil ilova,Karta,Yangi,3,4252000.0,2024-03,3,0
+UM100115,2024-03-28,Bolalar tovarlari,5,178000.0,20,Toshkent vil.,Mobil ilova,Karta,Doimiy,6,712000.0,2024-03,3,0
+UM100114,2024-03-28,Maishiy texnika,2,680000.0,0,Samarqand,Veb-sayt,Muddatli to'lov,Yangi,5,1360000.0,2024-03,3,0
+UM100117,2024-03-29,Kanselyariya,3,39000.0,10,Namangan,Veb-sayt,Naqd,Yangi,5,105300.0,2024-03,4,0
+UM100118,2024-03-31,Oshxona anjomlari,1,140000.0,5,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,4,133000.0,2024-03,6,1
+UM100119,2024-04-01,Go'zallik va parvarish,4,78000.0,10,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,280800.0,2024-04,0,0
+UM100121,2024-04-02,Bolalar tovarlari,4,175000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,1,700000.0,2024-04,1,0
+UM100120,2024-04-02,Telefon aksessuarlari,2,71000.0,10,Toshkent sh.,Telegram-bot,Naqd,Doimiy,1,127800.0,2024-04,1,0
+UM100122,2024-04-04,Telefon aksessuarlari,4,82000.0,0,Toshkent sh.,Mobil ilova,Naqd,Yangi,1,328000.0,2024-04,3,0
+UM100123,2024-04-06,Telefon aksessuarlari,2,56000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,3,112000.0,2024-04,5,1
+UM100124,2024-04-06,Go'zallik va parvarish,3,98000.0,5,Toshkent sh.,Telegram-bot,Karta,Yangi,1,279300.0,2024-04,5,1
+UM100126,2024-04-07,Go'zallik va parvarish,1,142000.0,0,Namangan,Mobil ilova,Karta,Doimiy,1,142000.0,2024-04,6,1
+UM100127,2024-04-07,Maishiy texnika,1,990000.0,0,Qashqadaryo,Mobil ilova,Naqd,Doimiy,3,990000.0,2024-04,6,1
+UM100125,2024-04-07,Maishiy texnika,1,734000.0,0,Namangan,Veb-sayt,Karta,Yangi,2,734000.0,2024-04,6,1
+UM100128,2024-04-07,Bolalar tovarlari,2,174000.0,15,Xorazm,Mobil ilova,Karta,Yangi,3,295800.0,2024-04,6,1
+UM100129,2024-04-08,Kanselyariya,2,14000.0,5,Toshkent vil.,Telegram-bot,Naqd,Doimiy,4,26600.0,2024-04,0,0
+UM100130,2024-04-09,Go'zallik va parvarish,3,92000.0,5,Namangan,Veb-sayt,Karta,Doimiy,5,262200.0,2024-04,1,0
+UM100132,2024-04-10,Oshxona anjomlari,3,150000.0,15,Toshkent vil.,Mobil ilova,Karta,Yangi,2,382500.0,2024-04,2,0
+UM100131,2024-04-10,Telefon aksessuarlari,3,90000.0,0,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,1,270000.0,2024-04,2,0
+UM100134,2024-04-11,Bolalar tovarlari,5,295000.0,15,Namangan,Telegram-bot,Karta,Yangi,2,1253800.0,2024-04,3,0
+UM100133,2024-04-11,Go'zallik va parvarish,2,68000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,136000.0,2024-04,3,0
+UM100135,2024-04-13,Oshxona anjomlari,3,200000.0,25,Surxondaryo,Veb-sayt,Karta,Yangi,6,450000.0,2024-04,5,1
+UM100136,2024-04-13,Kanselyariya,4,61000.0,10,Toshkent vil.,Telegram-bot,Karta,Doimiy,2,219600.0,2024-04,5,1
+UM100139,2024-04-13,Bolalar tovarlari,1,107000.0,0,Xorazm,Telegram-bot,Karta,Yangi,3,107000.0,2024-04,5,1
+UM100137,2024-04-13,Bolalar tovarlari,1,225000.0,15,Samarqand,Veb-sayt,Muddatli to'lov,Yangi,5,191200.0,2024-04,5,1
+UM100141,2024-04-14,Bolalar tovarlari,3,239000.0,25,Qashqadaryo,Mobil ilova,Naqd,Yangi,1,537800.0,2024-04,6,1
+UM100140,2024-04-14,Telefon aksessuarlari,1,149000.0,15,Xorazm,Mobil ilova,Karta,Yangi,2,126600.0,2024-04,6,1
+UM100142,2024-04-15,Maishiy texnika,1,1122000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,1122000.0,2024-04,0,0
+UM100143,2024-04-16,Kanselyariya,1,38000.0,0,Toshkent vil.,Telegram-bot,Naqd,Yangi,4,38000.0,2024-04,1,0
+UM100144,2024-04-17,Kanselyariya,4,19000.0,0,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,2,76000.0,2024-04,2,0
+UM100145,2024-04-19,Go'zallik va parvarish,1,59000.0,25,Namangan,Mobil ilova,Naqd,Doimiy,5,44200.0,2024-04,4,0
+UM100147,2024-04-20,Telefon aksessuarlari,4,54000.0,20,Toshkent sh.,Mobil ilova,Naqd,Doimiy,2,172800.0,2024-04,5,1
+UM100146,2024-04-20,Bolalar tovarlari,8,105000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,714000.0,2024-04,5,1
+UM100148,2024-04-22,Telefon aksessuarlari,5,94000.0,10,Qashqadaryo,Mobil ilova,Karta,Yangi,1,423000.0,2024-04,0,0
+UM100149,2024-04-23,Bolalar tovarlari,2,306000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,2,550800.0,2024-04,1,0
+UM100151,2024-04-23,Go'zallik va parvarish,2,64000.0,5,Qashqadaryo,Veb-sayt,Karta,Doimiy,5,121600.0,2024-04,1,0
+UM100154,2024-04-23,Bolalar tovarlari,2,292000.0,10,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,2,525600.0,2024-04,1,0
+UM100152,2024-04-23,Kanselyariya,3,44000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,112200.0,2024-04,1,0
+UM100150,2024-04-23,Bolalar tovarlari,1,103000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,4,103000.0,2024-04,1,0
+UM100153,2024-04-23,Kanselyariya,5,28000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,126000.0,2024-04,1,0
+UM100157,2024-04-24,Go'zallik va parvarish,1,69000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,1,62100.0,2024-04,2,0
+UM100156,2024-04-24,Go'zallik va parvarish,2,67000.0,0,Namangan,Mobil ilova,Muddatli to'lov,Yangi,4,134000.0,2024-04,2,0
+UM100155,2024-04-24,Go'zallik va parvarish,3,106000.0,20,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,254400.0,2024-04,2,0
+UM100158,2024-04-25,Go'zallik va parvarish,3,83000.0,10,Toshkent vil.,Mobil ilova,Karta,Doimiy,2,224100.0,2024-04,3,0
+UM100159,2024-04-25,Oshxona anjomlari,1,296000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,296000.0,2024-04,3,0
+UM100160,2024-04-26,Bolalar tovarlari,2,128000.0,25,Qashqadaryo,Telegram-bot,Muddatli to'lov,Yangi,1,192000.0,2024-04,4,0
+UM100162,2024-04-27,Bolalar tovarlari,2,44000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,88000.0,2024-04,5,1
+UM100161,2024-04-27,Telefon aksessuarlari,3,73000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,219000.0,2024-04,5,1
+UM100163,2024-04-27,Go'zallik va parvarish,2,64000.0,20,Xorazm,Veb-sayt,Naqd,Doimiy,4,102400.0,2024-04,5,1
+UM100165,2024-04-29,Bolalar tovarlari,3,60000.0,10,Xorazm,Mobil ilova,Naqd,Yangi,2,162000.0,2024-04,0,0
+UM100164,2024-04-29,Telefon aksessuarlari,2,105000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,199500.0,2024-04,0,0
+UM100166,2024-04-30,Bolalar tovarlari,1,177000.0,0,Surxondaryo,Mobil ilova,Naqd,Doimiy,2,177000.0,2024-04,1,0
+UM100167,2024-05-01,Telefon aksessuarlari,1,148000.0,15,Xorazm,Veb-sayt,Karta,Yangi,5,125800.0,2024-05,2,0
+UM100168,2024-05-02,Go'zallik va parvarish,6,55000.0,0,Samarqand,Veb-sayt,Karta,Yangi,3,330000.0,2024-05,3,0
+UM100169,2024-05-02,Bolalar tovarlari,4,210000.0,10,Toshkent sh.,Veb-sayt,Karta,Yangi,2,756000.0,2024-05,3,0
+UM100170,2024-05-03,Go'zallik va parvarish,2,106000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,201400.0,2024-05,4,0
+UM100171,2024-05-03,Bolalar tovarlari,2,437000.0,20,Namangan,Telegram-bot,Muddatli to'lov,Yangi,3,699200.0,2024-05,4,0
+UM100172,2024-05-04,Maishiy texnika,2,873000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,3,1746000.0,2024-05,5,1
+UM100173,2024-05-04,Kanselyariya,3,59000.0,10,Toshkent sh.,Veb-sayt,Naqd,Yangi,4,159300.0,2024-05,5,1
+UM100174,2024-05-05,Bolalar tovarlari,5,93000.0,15,Namangan,Veb-sayt,Karta,Doimiy,6,395200.0,2024-05,6,1
+UM100175,2024-05-06,Bolalar tovarlari,3,232000.0,25,Namangan,Mobil ilova,Karta,Doimiy,4,522000.0,2024-05,0,0
+UM100176,2024-05-07,Oshxona anjomlari,3,530000.0,25,Toshkent vil.,Veb-sayt,Karta,Yangi,5,1192500.0,2024-05,1,0
+UM100177,2024-05-08,Kanselyariya,2,42000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,71400.0,2024-05,2,0
+UM100178,2024-05-08,Bolalar tovarlari,1,567000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,2,567000.0,2024-05,2,0
+UM100179,2024-05-08,Bolalar tovarlari,1,197000.0,5,Qashqadaryo,Veb-sayt,Karta,Doimiy,6,187200.0,2024-05,2,0
+UM100181,2024-05-09,Bolalar tovarlari,4,74000.0,10,Xorazm,Mobil ilova,Karta,Yangi,4,266400.0,2024-05,3,0
+UM100182,2024-05-09,Oshxona anjomlari,2,266000.0,5,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,505400.0,2024-05,3,0
+UM100180,2024-05-09,Kanselyariya,3,85000.0,20,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,3,204000.0,2024-05,3,0
+UM100184,2024-05-10,Telefon aksessuarlari,3,74000.0,10,Surxondaryo,Veb-sayt,Muddatli to'lov,Yangi,3,199800.0,2024-05,4,0
+UM100183,2024-05-10,Kanselyariya,3,44000.0,15,Toshkent sh.,Veb-sayt,Karta,Yangi,2,112200.0,2024-05,4,0
+UM100185,2024-05-11,Maishiy texnika,4,884000.0,5,Samarqand,Veb-sayt,Karta,Doimiy,3,3359200.0,2024-05,5,1
+UM100186,2024-05-11,Go'zallik va parvarish,4,110000.0,25,Qashqadaryo,Mobil ilova,Muddatli to'lov,Yangi,1,330000.0,2024-05,5,1
+UM100187,2024-05-12,Maishiy texnika,2,1271000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,2287800.0,2024-05,6,1
+UM100189,2024-05-12,Go'zallik va parvarish,3,70000.0,15,Toshkent sh.,Telegram-bot,Karta,Doimiy,1,178500.0,2024-05,6,1
+UM100188,2024-05-12,Go'zallik va parvarish,1,123000.0,0,Toshkent sh.,Veb-sayt,Naqd,Yangi,3,123000.0,2024-05,6,1
+UM100190,2024-05-14,Telefon aksessuarlari,2,67000.0,20,Toshkent sh.,Veb-sayt,Karta,Yangi,1,107200.0,2024-05,1,0
+UM100191,2024-05-14,Telefon aksessuarlari,4,137000.0,10,Namangan,Telegram-bot,Naqd,Doimiy,1,493200.0,2024-05,1,0
+UM100192,2024-05-16,Telefon aksessuarlari,3,98000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,4,264600.0,2024-05,3,0
+UM100193,2024-05-17,Kanselyariya,3,14000.0,5,Samarqand,Telegram-bot,Naqd,Yangi,2,39900.0,2024-05,4,0
+UM100197,2024-05-17,Go'zallik va parvarish,3,90000.0,15,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,3,229500.0,2024-05,4,0
+UM100196,2024-05-17,Telefon aksessuarlari,4,75000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Yangi,2,300000.0,2024-05,4,0
+UM100195,2024-05-17,Oshxona anjomlari,2,313000.0,15,Qashqadaryo,Veb-sayt,Naqd,Yangi,2,532100.0,2024-05,4,0
+UM100194,2024-05-17,Go'zallik va parvarish,5,92000.0,0,Toshkent vil.,Veb-sayt,Karta,Doimiy,4,460000.0,2024-05,4,0
+UM100198,2024-05-18,Go'zallik va parvarish,3,55000.0,25,Surxondaryo,Mobil ilova,Karta,Doimiy,2,123800.0,2024-05,5,1
+UM100199,2024-05-19,Go'zallik va parvarish,3,51000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,1,145400.0,2024-05,6,1
+UM100201,2024-05-19,Go'zallik va parvarish,2,45000.0,5,Surxondaryo,Veb-sayt,Naqd,Doimiy,5,85500.0,2024-05,6,1
+UM100200,2024-05-19,Kanselyariya,1,27000.0,20,Toshkent sh.,Veb-sayt,Naqd,Yangi,1,21600.0,2024-05,6,1
+UM100202,2024-05-20,Telefon aksessuarlari,1,56000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,47600.0,2024-05,0,0
+UM100204,2024-05-22,Go'zallik va parvarish,1,81000.0,5,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,3,77000.0,2024-05,2,0
+UM100203,2024-05-22,Oshxona anjomlari,3,644000.0,25,Toshkent vil.,Veb-sayt,Muddatli to'lov,Doimiy,2,1449000.0,2024-05,2,0
+UM100205,2024-05-23,Oshxona anjomlari,1,292000.0,10,Toshkent vil.,Veb-sayt,Karta,Yangi,4,262800.0,2024-05,3,0
+UM100207,2024-05-25,Go'zallik va parvarish,3,62000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,4,167400.0,2024-05,5,1
+UM100206,2024-05-25,Maishiy texnika,2,693000.0,15,Qashqadaryo,Veb-sayt,Karta,Doimiy,2,1178100.0,2024-05,5,1
+UM100208,2024-05-26,Go'zallik va parvarish,3,77000.0,10,Toshkent sh.,Telegram-bot,Naqd,Doimiy,1,207900.0,2024-05,6,1
+UM100210,2024-05-27,Kanselyariya,2,37000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,74000.0,2024-05,0,0
+UM100209,2024-05-27,Kanselyariya,4,33000.0,25,Toshkent vil.,Veb-sayt,Muddatli to'lov,Yangi,4,99000.0,2024-05,0,0
+UM100211,2024-05-28,Go'zallik va parvarish,3,73000.0,0,Surxondaryo,Telegram-bot,Karta,Doimiy,6,219000.0,2024-05,1,0
+UM100212,2024-05-28,Maishiy texnika,5,1069000.0,0,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,5,5345000.0,2024-05,1,0
+UM100213,2024-05-29,Bolalar tovarlari,3,206000.0,20,Xorazm,Telegram-bot,Naqd,Doimiy,3,494400.0,2024-05,2,0
+UM100214,2024-05-29,Telefon aksessuarlari,2,188000.0,5,Samarqand,Veb-sayt,Karta,Doimiy,6,357200.0,2024-05,2,0
+UM100215,2024-05-31,Go'zallik va parvarish,1,38000.0,0,Toshkent vil.,Telegram-bot,Karta,Yangi,2,38000.0,2024-05,4,0
+UM100216,2024-06-01,Go'zallik va parvarish,4,139000.0,0,Namangan,Mobil ilova,Karta,Yangi,6,556000.0,2024-06,5,1
+UM100218,2024-06-01,Kanselyariya,2,40000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,80000.0,2024-06,5,1
+UM100217,2024-06-01,Kanselyariya,4,57000.0,25,Toshkent vil.,Telegram-bot,Karta,Yangi,3,171000.0,2024-06,5,1
+UM100219,2024-06-02,Telefon aksessuarlari,2,69000.0,20,Qashqadaryo,Veb-sayt,Muddatli to'lov,Yangi,5,110400.0,2024-06,6,1
+UM100220,2024-06-02,Bolalar tovarlari,2,161000.0,5,Namangan,Mobil ilova,Naqd,Doimiy,3,305900.0,2024-06,6,1
+UM100221,2024-06-03,Oshxona anjomlari,1,201000.0,15,Samarqand,Telegram-bot,Karta,Yangi,3,170800.0,2024-06,0,0
+UM100222,2024-06-04,Oshxona anjomlari,4,323000.0,10,Namangan,Veb-sayt,Naqd,Yangi,2,1162800.0,2024-06,1,0
+UM100223,2024-06-07,Telefon aksessuarlari,4,68000.0,25,Namangan,Mobil ilova,Naqd,Doimiy,4,204000.0,2024-06,4,0
+UM100224,2024-06-08,Kanselyariya,3,34000.0,0,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,2,102000.0,2024-06,5,1
+UM100225,2024-06-09,Oshxona anjomlari,3,215000.0,25,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,483800.0,2024-06,6,1
+UM100228,2024-06-09,Telefon aksessuarlari,4,85000.0,25,Toshkent sh.,Telegram-bot,Muddatli to'lov,Yangi,4,255000.0,2024-06,6,1
+UM100226,2024-06-09,Telefon aksessuarlari,2,395000.0,0,Surxondaryo,Veb-sayt,Muddatli to'lov,Doimiy,5,790000.0,2024-06,6,1
+UM100227,2024-06-09,Maishiy texnika,2,958000.0,15,Samarqand,Telegram-bot,Muddatli to'lov,Doimiy,3,1628600.0,2024-06,6,1
+UM100232,2024-06-10,Telefon aksessuarlari,2,57000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,108300.0,2024-06,0,0
+UM100230,2024-06-10,Bolalar tovarlari,2,144000.0,0,Namangan,Veb-sayt,Karta,Yangi,3,288000.0,2024-06,0,0
+UM100231,2024-06-10,Bolalar tovarlari,2,377000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,5,678600.0,2024-06,0,0
+UM100229,2024-06-10,Telefon aksessuarlari,7,136000.0,20,Xorazm,Mobil ilova,Karta,Yangi,3,761600.0,2024-06,0,0
+UM100233,2024-06-11,Oshxona anjomlari,1,202000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,1,181800.0,2024-06,1,0
+UM100234,2024-06-12,Bolalar tovarlari,1,69000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Yangi,4,69000.0,2024-06,2,0
+UM100237,2024-06-12,Kanselyariya,1,42000.0,5,Samarqand,Mobil ilova,Karta,Doimiy,4,39900.0,2024-06,2,0
+UM100236,2024-06-12,Kanselyariya,3,18000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,51300.0,2024-06,2,0
+UM100235,2024-06-12,Oshxona anjomlari,4,110000.0,10,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,396000.0,2024-06,2,0
+UM100238,2024-06-13,Oshxona anjomlari,3,193000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,579000.0,2024-06,3,0
+UM100241,2024-06-14,Kanselyariya,3,24000.0,5,Samarqand,Telegram-bot,Naqd,Doimiy,3,68400.0,2024-06,4,0
+UM100239,2024-06-14,Go'zallik va parvarish,4,51000.0,15,Surxondaryo,Veb-sayt,Naqd,Doimiy,4,173400.0,2024-06,4,0
+UM100240,2024-06-14,Go'zallik va parvarish,3,68000.0,0,Xorazm,Mobil ilova,Karta,Yangi,4,204000.0,2024-06,4,0
+UM100242,2024-06-16,Telefon aksessuarlari,3,49000.0,0,Xorazm,Mobil ilova,Karta,Doimiy,3,147000.0,2024-06,6,1
+UM100243,2024-06-16,Oshxona anjomlari,2,236000.0,10,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,424800.0,2024-06,6,1
+UM100244,2024-06-17,Maishiy texnika,3,1073000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,3219000.0,2024-06,0,0
+UM100245,2024-06-17,Telefon aksessuarlari,3,53000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,2,159000.0,2024-06,0,0
+UM100247,2024-06-18,Bolalar tovarlari,3,109000.0,10,Namangan,Mobil ilova,Karta,Doimiy,3,294300.0,2024-06,1,0
+UM100246,2024-06-18,Kanselyariya,1,37000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,33300.0,2024-06,1,0
+UM100248,2024-06-18,Go'zallik va parvarish,3,34000.0,15,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,2,86700.0,2024-06,1,0
+UM100250,2024-06-19,Telefon aksessuarlari,2,55000.0,5,Xorazm,Mobil ilova,Naqd,Yangi,3,104500.0,2024-06,2,0
+UM100249,2024-06-19,Telefon aksessuarlari,3,29000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,87000.0,2024-06,2,0
+UM100251,2024-06-20,Bolalar tovarlari,1,153000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,2,153000.0,2024-06,3,0
+UM100252,2024-06-20,Oshxona anjomlari,3,94000.0,25,Toshkent sh.,Telegram-bot,Karta,Yangi,2,211500.0,2024-06,3,0
+UM100253,2024-06-20,Kanselyariya,3,43000.0,5,Qashqadaryo,Telegram-bot,Naqd,Yangi,4,122600.0,2024-06,3,0
+UM100255,2024-06-21,Oshxona anjomlari,1,282000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,3,253800.0,2024-06,4,0
+UM100254,2024-06-21,Kanselyariya,1,54000.0,0,Namangan,Veb-sayt,Karta,Doimiy,3,54000.0,2024-06,4,0
+UM100257,2024-06-22,Bolalar tovarlari,2,64000.0,5,Toshkent vil.,Mobil ilova,Naqd,Doimiy,4,121600.0,2024-06,5,1
+UM100256,2024-06-22,Go'zallik va parvarish,2,90000.0,5,Qashqadaryo,Mobil ilova,Karta,Doimiy,2,171000.0,2024-06,5,1
+UM100258,2024-06-23,Telefon aksessuarlari,5,47000.0,20,Toshkent sh.,Telegram-bot,Karta,Yangi,3,188000.0,2024-06,6,1
+UM100259,2024-06-23,Oshxona anjomlari,3,127000.0,5,Qashqadaryo,Mobil ilova,Karta,Yangi,5,362000.0,2024-06,6,1
+UM100260,2024-06-23,Bolalar tovarlari,1,172000.0,10,Toshkent vil.,Veb-sayt,Muddatli to'lov,Yangi,5,154800.0,2024-06,6,1
+UM100262,2024-06-25,Oshxona anjomlari,6,331000.0,20,Toshkent vil.,Mobil ilova,Karta,Doimiy,3,1588800.0,2024-06,1,0
+UM100261,2024-06-25,Go'zallik va parvarish,1,86000.0,10,Toshkent sh.,Veb-sayt,Naqd,Yangi,2,77400.0,2024-06,1,0
+UM100264,2024-06-26,Oshxona anjomlari,3,249000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,747000.0,2024-06,2,0
+UM100263,2024-06-26,Go'zallik va parvarish,1,81000.0,10,Qashqadaryo,Mobil ilova,Muddatli to'lov,Yangi,2,72900.0,2024-06,2,0
+UM100267,2024-06-27,Go'zallik va parvarish,4,69000.0,15,Qashqadaryo,Mobil ilova,Karta,Yangi,5,234600.0,2024-06,3,0
+UM100265,2024-06-27,Maishiy texnika,5,804000.0,10,Toshkent sh.,Mobil ilova,Naqd,Yangi,1,3618000.0,2024-06,3,0
+UM100266,2024-06-27,Oshxona anjomlari,2,120000.0,5,Samarqand,Telegram-bot,Karta,Doimiy,2,228000.0,2024-06,3,0
+UM100270,2024-06-29,Bolalar tovarlari,2,219000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,4,438000.0,2024-06,5,1
+UM100269,2024-06-29,Go'zallik va parvarish,3,82000.0,20,Xorazm,Mobil ilova,Karta,Doimiy,3,196800.0,2024-06,5,1
+UM100268,2024-06-29,Telefon aksessuarlari,2,40000.0,10,Surxondaryo,Mobil ilova,Muddatli to'lov,Yangi,5,72000.0,2024-06,5,1
+UM100271,2024-06-30,Maishiy texnika,2,1329000.0,15,Qashqadaryo,Mobil ilova,Karta,Yangi,1,2259300.0,2024-06,6,1
+UM100272,2024-06-30,Telefon aksessuarlari,1,59000.0,0,Samarqand,Veb-sayt,Karta,Yangi,4,59000.0,2024-06,6,1
+UM100273,2024-07-02,Telefon aksessuarlari,1,92000.0,0,Qashqadaryo,Mobil ilova,Naqd,Doimiy,2,92000.0,2024-07,1,0
+UM100274,2024-07-05,Maishiy texnika,2,1258000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,1,2516000.0,2024-07,4,0
+UM100276,2024-07-07,Maishiy texnika,3,1026000.0,0,Samarqand,Telegram-bot,Karta,Yangi,3,3078000.0,2024-07,6,1
+UM100275,2024-07-07,Kanselyariya,1,31000.0,5,Toshkent vil.,Veb-sayt,Naqd,Doimiy,4,29400.0,2024-07,6,1
+UM100278,2024-07-08,Oshxona anjomlari,3,246000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,5,738000.0,2024-07,0,0
+UM100279,2024-07-08,Kanselyariya,5,14000.0,20,Xorazm,Veb-sayt,Naqd,Doimiy,3,56000.0,2024-07,0,0
+UM100277,2024-07-08,Oshxona anjomlari,2,162000.0,25,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,4,243000.0,2024-07,0,0
+UM100280,2024-07-10,Go'zallik va parvarish,2,68000.0,15,Samarqand,Telegram-bot,Karta,Yangi,4,115600.0,2024-07,2,0
+UM100281,2024-07-11,Go'zallik va parvarish,1,88000.0,5,Samarqand,Mobil ilova,Karta,Yangi,4,83600.0,2024-07,3,0
+UM100282,2024-07-12,Kanselyariya,3,41000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,1,123000.0,2024-07,4,0
+UM100283,2024-07-13,Oshxona anjomlari,2,172000.0,5,Samarqand,Telegram-bot,Naqd,Doimiy,2,326800.0,2024-07,5,1
+UM100284,2024-07-13,Bolalar tovarlari,3,168000.0,20,Toshkent sh.,Veb-sayt,Naqd,Doimiy,1,403200.0,2024-07,5,1
+UM100286,2024-07-13,Maishiy texnika,2,799000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,1598000.0,2024-07,5,1
+UM100285,2024-07-13,Kanselyariya,5,27000.0,10,Toshkent vil.,Veb-sayt,Naqd,Yangi,5,121500.0,2024-07,5,1
+UM100288,2024-07-14,Go'zallik va parvarish,1,45000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,1,45000.0,2024-07,6,1
+UM100287,2024-07-14,Bolalar tovarlari,2,122000.0,10,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,1,219600.0,2024-07,6,1
+UM100289,2024-07-15,Oshxona anjomlari,2,339000.0,5,Qashqadaryo,Mobil ilova,Karta,Doimiy,3,644100.0,2024-07,0,0
+UM100291,2024-07-15,Maishiy texnika,4,1127000.0,5,Xorazm,Veb-sayt,Karta,Yangi,3,4282600.0,2024-07,0,0
+UM100290,2024-07-15,Telefon aksessuarlari,3,144000.0,15,Qashqadaryo,Telegram-bot,Muddatli to'lov,Doimiy,4,367200.0,2024-07,0,0
+UM100292,2024-07-15,Go'zallik va parvarish,2,87000.0,5,Toshkent sh.,Veb-sayt,Karta,Yangi,3,165300.0,2024-07,0,0
+UM100293,2024-07-16,Maishiy texnika,2,818000.0,10,Xorazm,Mobil ilova,Naqd,Doimiy,3,1472400.0,2024-07,1,0
+UM100294,2024-07-16,Go'zallik va parvarish,2,49000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,83300.0,2024-07,1,0
+UM100296,2024-07-17,Kanselyariya,1,39000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,35100.0,2024-07,2,0
+UM100295,2024-07-17,Bolalar tovarlari,4,157000.0,0,Surxondaryo,Veb-sayt,Muddatli to'lov,Yangi,3,628000.0,2024-07,2,0
+UM100297,2024-07-17,Telefon aksessuarlari,5,109000.0,20,Toshkent vil.,Telegram-bot,Karta,Doimiy,3,436000.0,2024-07,2,0
+UM100298,2024-07-18,Go'zallik va parvarish,1,110000.0,5,Toshkent vil.,Mobil ilova,Karta,Doimiy,6,104500.0,2024-07,3,0
+UM100300,2024-07-19,Telefon aksessuarlari,1,87000.0,0,Namangan,Mobil ilova,Karta,Yangi,4,87000.0,2024-07,4,0
+UM100299,2024-07-19,Oshxona anjomlari,4,268000.0,15,Toshkent sh.,Telegram-bot,Naqd,Doimiy,4,911200.0,2024-07,4,0
+UM100301,2024-07-20,Oshxona anjomlari,4,223000.0,5,Noma'lum,Mobil ilova,Karta,Doimiy,1,847400.0,2024-07,5,1
+UM100302,2024-07-22,Telefon aksessuarlari,6,60000.0,25,Noma'lum,Veb-sayt,Karta,Doimiy,1,270000.0,2024-07,0,0
+UM100304,2024-07-23,Kanselyariya,1,17000.0,0,Surxondaryo,Mobil ilova,Karta,Doimiy,1,17000.0,2024-07,1,0
+UM100303,2024-07-23,Telefon aksessuarlari,4,98000.0,20,Samarqand,Mobil ilova,Karta,Doimiy,3,313600.0,2024-07,1,0
+UM100305,2024-07-24,Go'zallik va parvarish,1,50000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,1,50000.0,2024-07,2,0
+UM100306,2024-07-24,Bolalar tovarlari,2,108000.0,15,Qashqadaryo,Mobil ilova,Naqd,Doimiy,5,183600.0,2024-07,2,0
+UM100307,2024-07-26,Telefon aksessuarlari,3,91000.0,20,Qashqadaryo,Veb-sayt,Karta,Yangi,3,218400.0,2024-07,4,0
+UM100308,2024-07-27,Maishiy texnika,2,1159000.0,5,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,3,2202100.0,2024-07,5,1
+UM100309,2024-07-27,Maishiy texnika,2,1218000.0,0,Xorazm,Mobil ilova,Karta,Doimiy,3,2436000.0,2024-07,5,1
+UM100310,2024-07-29,Telefon aksessuarlari,3,330000.0,10,Toshkent vil.,Telegram-bot,Karta,Doimiy,2,891000.0,2024-07,0,0
+UM100311,2024-07-30,Go'zallik va parvarish,4,73000.0,20,Toshkent vil.,Mobil ilova,Naqd,Yangi,1,233600.0,2024-07,1,0
+UM100312,2024-07-30,Bolalar tovarlari,6,135000.0,10,Qashqadaryo,Veb-sayt,Naqd,Yangi,3,729000.0,2024-07,1,0
+UM100314,2024-07-31,Telefon aksessuarlari,3,75000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,3,202500.0,2024-07,2,0
+UM100315,2024-07-31,Telefon aksessuarlari,1,110000.0,10,Xorazm,Mobil ilova,Karta,Doimiy,1,99000.0,2024-07,2,0
+UM100313,2024-07-31,Oshxona anjomlari,2,94000.0,0,Samarqand,Veb-sayt,Karta,Yangi,5,188000.0,2024-07,2,0
+UM100316,2024-08-01,Go'zallik va parvarish,1,53000.0,0,Samarqand,Veb-sayt,Karta,Yangi,5,53000.0,2024-08,3,0
+UM100318,2024-08-03,Oshxona anjomlari,1,384000.0,10,Namangan,Veb-sayt,Naqd,Doimiy,3,345600.0,2024-08,5,1
+UM100317,2024-08-03,Telefon aksessuarlari,3,35000.0,0,Qashqadaryo,Mobil ilova,Naqd,Doimiy,3,105000.0,2024-08,5,1
+UM100319,2024-08-04,Go'zallik va parvarish,4,69000.0,15,Qashqadaryo,Mobil ilova,Karta,Yangi,3,234600.0,2024-08,6,1
+UM100320,2024-08-05,Go'zallik va parvarish,3,63000.0,0,Xorazm,Telegram-bot,Naqd,Yangi,6,189000.0,2024-08,0,0
+UM100321,2024-08-06,Bolalar tovarlari,4,254000.0,10,Xorazm,Telegram-bot,Karta,Yangi,4,914400.0,2024-08,1,0
+UM100323,2024-08-07,Kanselyariya,4,28000.0,15,Toshkent sh.,Mobil ilova,Karta,Yangi,2,95200.0,2024-08,2,0
+UM100324,2024-08-07,Telefon aksessuarlari,3,162000.0,5,Samarqand,Mobil ilova,Karta,Doimiy,6,461700.0,2024-08,2,0
+UM100322,2024-08-07,Go'zallik va parvarish,6,61000.0,5,Toshkent sh.,Veb-sayt,Naqd,Yangi,2,347700.0,2024-08,2,0
+UM100325,2024-08-08,Go'zallik va parvarish,1,104000.0,10,Qashqadaryo,Mobil ilova,Karta,Doimiy,2,93600.0,2024-08,3,0
+UM100326,2024-08-08,Bolalar tovarlari,3,113000.0,10,Xorazm,Mobil ilova,Karta,Doimiy,4,305100.0,2024-08,3,0
+UM100327,2024-08-10,Oshxona anjomlari,4,395000.0,20,Surxondaryo,Veb-sayt,Naqd,Doimiy,2,1264000.0,2024-08,5,1
+UM100328,2024-08-10,Kanselyariya,1,41000.0,5,Toshkent vil.,Telegram-bot,Karta,Yangi,4,39000.0,2024-08,5,1
+UM100330,2024-08-11,Oshxona anjomlari,2,165000.0,20,Surxondaryo,Mobil ilova,Naqd,Doimiy,2,264000.0,2024-08,6,1
+UM100329,2024-08-11,Oshxona anjomlari,2,87000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,5,174000.0,2024-08,6,1
+UM100331,2024-08-12,Bolalar tovarlari,4,73000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,292000.0,2024-08,0,0
+UM100333,2024-08-13,Maishiy texnika,2,918000.0,25,Samarqand,Veb-sayt,Naqd,Doimiy,4,1377000.0,2024-08,1,0
+UM100332,2024-08-13,Maishiy texnika,3,1045000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,2978200.0,2024-08,1,0
+UM100334,2024-08-14,Telefon aksessuarlari,2,90000.0,0,Samarqand,Mobil ilova,Karta,Yangi,5,180000.0,2024-08,2,0
+UM100335,2024-08-14,Go'zallik va parvarish,3,38000.0,0,Surxondaryo,Veb-sayt,Naqd,Doimiy,4,114000.0,2024-08,2,0
+UM100336,2024-08-15,Kanselyariya,2,57000.0,25,Surxondaryo,Veb-sayt,Karta,Doimiy,3,85500.0,2024-08,3,0
+UM100337,2024-08-16,Bolalar tovarlari,1,278000.0,5,Surxondaryo,Telegram-bot,Naqd,Doimiy,4,264100.0,2024-08,4,0
+UM100338,2024-08-16,Telefon aksessuarlari,5,68000.0,5,Xorazm,Mobil ilova,Naqd,Yangi,5,323000.0,2024-08,4,0
+UM100339,2024-08-16,Bolalar tovarlari,1,159000.0,10,Samarqand,Telegram-bot,Karta,Yangi,6,143100.0,2024-08,4,0
+UM100340,2024-08-18,Kanselyariya,3,15000.0,10,Toshkent vil.,Veb-sayt,Karta,Doimiy,2,40500.0,2024-08,6,1
+UM100341,2024-08-18,Maishiy texnika,3,1248000.0,25,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,2808000.0,2024-08,6,1
+UM100342,2024-08-19,Go'zallik va parvarish,6,123000.0,25,Toshkent vil.,Telegram-bot,Muddatli to'lov,Doimiy,5,553500.0,2024-08,0,0
+UM100343,2024-08-19,Bolalar tovarlari,2,141000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,267900.0,2024-08,0,0
+UM100344,2024-08-20,Bolalar tovarlari,1,292000.0,5,Xorazm,Mobil ilova,Naqd,Doimiy,5,277400.0,2024-08,1,0
+UM100345,2024-08-20,Maishiy texnika,5,665000.0,20,Qashqadaryo,Veb-sayt,Karta,Doimiy,4,2660000.0,2024-08,1,0
+UM100347,2024-08-21,Oshxona anjomlari,3,361000.0,5,Toshkent sh.,Telegram-bot,Karta,Doimiy,1,1028800.0,2024-08,2,0
+UM100346,2024-08-21,Telefon aksessuarlari,2,199000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,398000.0,2024-08,2,0
+UM100348,2024-08-22,Bolalar tovarlari,2,104000.0,5,Xorazm,Mobil ilova,Karta,Doimiy,4,197600.0,2024-08,3,0
+UM100349,2024-08-22,Go'zallik va parvarish,2,88000.0,0,Toshkent sh.,Telegram-bot,Naqd,Yangi,4,176000.0,2024-08,3,0
+UM100351,2024-08-23,Go'zallik va parvarish,3,88000.0,10,Toshkent sh.,Veb-sayt,Karta,Yangi,3,237600.0,2024-08,4,0
+UM100350,2024-08-23,Kanselyariya,1,19000.0,10,Xorazm,Mobil ilova,Karta,Doimiy,3,17100.0,2024-08,4,0
+UM100352,2024-08-24,Telefon aksessuarlari,6,53000.0,20,Qashqadaryo,Mobil ilova,Karta,Doimiy,3,254400.0,2024-08,5,1
+UM100353,2024-08-24,Kanselyariya,2,17000.0,25,Xorazm,Veb-sayt,Karta,Doimiy,1,25500.0,2024-08,5,1
+UM100354,2024-08-25,Bolalar tovarlari,5,61000.0,25,Toshkent vil.,Veb-sayt,Karta,Doimiy,4,228800.0,2024-08,6,1
+UM100356,2024-08-25,Go'zallik va parvarish,2,61000.0,25,Toshkent sh.,Mobil ilova,Karta,Yangi,2,91500.0,2024-08,6,1
+UM100355,2024-08-25,Oshxona anjomlari,1,353000.0,0,Samarqand,Mobil ilova,Muddatli to'lov,Doimiy,3,353000.0,2024-08,6,1
+UM100357,2024-08-28,Bolalar tovarlari,4,234000.0,25,Namangan,Veb-sayt,Naqd,Doimiy,5,702000.0,2024-08,2,0
+UM100359,2024-08-29,Oshxona anjomlari,2,248000.0,0,Samarqand,Veb-sayt,Karta,Yangi,4,496000.0,2024-08,3,0
+UM100358,2024-08-29,Go'zallik va parvarish,3,79000.0,5,Namangan,Mobil ilova,Karta,Doimiy,3,225200.0,2024-08,3,0
+UM100361,2024-08-30,Telefon aksessuarlari,1,156000.0,5,Surxondaryo,Veb-sayt,Karta,Doimiy,4,148200.0,2024-08,4,0
+UM100360,2024-08-30,Oshxona anjomlari,2,345000.0,10,Toshkent vil.,Telegram-bot,Karta,Doimiy,4,621000.0,2024-08,4,0
+UM100362,2024-09-01,Kanselyariya,2,24000.0,5,Xorazm,Veb-sayt,Karta,Yangi,6,45600.0,2024-09,6,1
+UM100363,2024-09-01,Maishiy texnika,2,1315000.0,15,Xorazm,Mobil ilova,Naqd,Doimiy,2,2235500.0,2024-09,6,1
+UM100364,2024-09-02,Telefon aksessuarlari,2,259000.0,0,Surxondaryo,Mobil ilova,Muddatli to'lov,Doimiy,1,518000.0,2024-09,0,0
+UM100365,2024-09-03,Telefon aksessuarlari,4,105000.0,10,Noma'lum,Telegram-bot,Karta,Yangi,2,378000.0,2024-09,1,0
+UM100366,2024-09-04,Go'zallik va parvarish,2,125000.0,10,Toshkent vil.,Mobil ilova,Muddatli to'lov,Yangi,5,225000.0,2024-09,2,0
+UM100367,2024-09-04,Telefon aksessuarlari,2,181000.0,15,Qashqadaryo,Veb-sayt,Karta,Doimiy,6,307700.0,2024-09,2,0
+UM100368,2024-09-06,Maishiy texnika,2,757000.0,15,Qashqadaryo,Mobil ilova,Karta,Yangi,4,1286900.0,2024-09,4,0
+UM100372,2024-09-08,Oshxona anjomlari,4,149000.0,10,Qashqadaryo,Telegram-bot,Naqd,Yangi,5,536400.0,2024-09,6,1
+UM100373,2024-09-08,Bolalar tovarlari,3,430000.0,15,Xorazm,Mobil ilova,Karta,Doimiy,3,1096500.0,2024-09,6,1
+UM100369,2024-09-08,Go'zallik va parvarish,3,34000.0,5,Xorazm,Mobil ilova,Naqd,Doimiy,1,96900.0,2024-09,6,1
+UM100371,2024-09-08,Maishiy texnika,5,1534000.0,25,Qashqadaryo,Veb-sayt,Karta,Yangi,5,5752500.0,2024-09,6,1
+UM100370,2024-09-08,Maishiy texnika,5,787000.0,20,Toshkent vil.,Veb-sayt,Karta,Yangi,6,3148000.0,2024-09,6,1
+UM100374,2024-09-08,Oshxona anjomlari,2,129000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,4,258000.0,2024-09,6,1
+UM100377,2024-09-11,Go'zallik va parvarish,1,97000.0,10,Surxondaryo,Mobil ilova,Karta,Yangi,3,87300.0,2024-09,2,0
+UM100375,2024-09-11,Go'zallik va parvarish,3,30000.0,10,Toshkent sh.,Veb-sayt,Naqd,Yangi,2,81000.0,2024-09,2,0
+UM100378,2024-09-11,Oshxona anjomlari,1,175000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,175000.0,2024-09,2,0
+UM100376,2024-09-11,Go'zallik va parvarish,4,91000.0,25,Surxondaryo,Telegram-bot,Muddatli to'lov,Doimiy,2,273000.0,2024-09,2,0
+UM100380,2024-09-12,Telefon aksessuarlari,6,143000.0,0,Toshkent vil.,Veb-sayt,Muddatli to'lov,Doimiy,3,858000.0,2024-09,3,0
+UM100379,2024-09-12,Oshxona anjomlari,1,246000.0,0,Qashqadaryo,Mobil ilova,Karta,Yangi,1,246000.0,2024-09,3,0
+UM100381,2024-09-13,Telefon aksessuarlari,2,51000.0,25,Toshkent vil.,Mobil ilova,Karta,Doimiy,3,76500.0,2024-09,4,0
+UM100383,2024-09-13,Kanselyariya,4,45000.0,5,Xorazm,Mobil ilova,Karta,Doimiy,5,171000.0,2024-09,4,0
+UM100382,2024-09-13,Bolalar tovarlari,1,119000.0,0,Namangan,Mobil ilova,Karta,Doimiy,2,119000.0,2024-09,4,0
+UM100384,2024-09-14,Go'zallik va parvarish,2,58000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,110200.0,2024-09,5,1
+UM100385,2024-09-15,Maishiy texnika,3,1960000.0,10,Toshkent vil.,Telegram-bot,Naqd,Doimiy,3,5292000.0,2024-09,6,1
+UM100387,2024-09-16,Oshxona anjomlari,2,185000.0,0,Samarqand,Veb-sayt,Naqd,Doimiy,5,370000.0,2024-09,0,0
+UM100386,2024-09-16,Go'zallik va parvarish,5,153000.0,5,Toshkent vil.,Veb-sayt,Naqd,Doimiy,3,726800.0,2024-09,0,0
+UM100393,2024-09-17,Oshxona anjomlari,1,300000.0,0,Namangan,Telegram-bot,Karta,Doimiy,3,300000.0,2024-09,1,0
+UM100392,2024-09-17,Bolalar tovarlari,2,249000.0,5,Namangan,Mobil ilova,Karta,Yangi,1,473100.0,2024-09,1,0
+UM100389,2024-09-17,Telefon aksessuarlari,3,107000.0,0,Qashqadaryo,Telegram-bot,Karta,Yangi,3,321000.0,2024-09,1,0
+UM100391,2024-09-17,Go'zallik va parvarish,3,40000.0,0,Xorazm,Mobil ilova,Naqd,Yangi,4,120000.0,2024-09,1,0
+UM100388,2024-09-17,Telefon aksessuarlari,1,161000.0,5,Namangan,Telegram-bot,Karta,Doimiy,2,153000.0,2024-09,1,0
+UM100390,2024-09-17,Maishiy texnika,1,776000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,2,776000.0,2024-09,1,0
+UM100394,2024-09-17,Oshxona anjomlari,1,227000.0,0,Xorazm,Veb-sayt,Karta,Yangi,1,227000.0,2024-09,1,0
+UM100397,2024-09-18,Oshxona anjomlari,3,293000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,4,791100.0,2024-09,2,0
+UM100395,2024-09-18,Maishiy texnika,5,1321000.0,5,Samarqand,Veb-sayt,Karta,Doimiy,3,6274800.0,2024-09,2,0
+UM100396,2024-09-18,Go'zallik va parvarish,2,103000.0,20,Toshkent sh.,Telegram-bot,Karta,Yangi,4,164800.0,2024-09,2,0
+UM100398,2024-09-20,Bolalar tovarlari,3,179000.0,0,Toshkent vil.,Veb-sayt,Naqd,Doimiy,3,537000.0,2024-09,4,0
+UM100400,2024-09-21,Telefon aksessuarlari,3,103000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,293600.0,2024-09,5,1
+UM100401,2024-09-21,Oshxona anjomlari,3,324000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,826200.0,2024-09,5,1
+UM100399,2024-09-21,Bolalar tovarlari,5,326000.0,0,Toshkent sh.,Telegram-bot,Naqd,Doimiy,4,1630000.0,2024-09,5,1
+UM100402,2024-09-21,Oshxona anjomlari,3,199000.0,0,Namangan,Mobil ilova,Karta,Doimiy,4,597000.0,2024-09,5,1
+UM100404,2024-09-22,Bolalar tovarlari,1,84000.0,0,Toshkent vil.,Veb-sayt,Karta,Doimiy,6,84000.0,2024-09,6,1
+UM100403,2024-09-22,Bolalar tovarlari,1,95000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,1,85500.0,2024-09,6,1
+UM100405,2024-09-23,Oshxona anjomlari,5,274000.0,10,Samarqand,Veb-sayt,Karta,Doimiy,4,1233000.0,2024-09,0,0
+UM100406,2024-09-23,Maishiy texnika,4,935000.0,20,Xorazm,Veb-sayt,Naqd,Doimiy,3,2992000.0,2024-09,0,0
+UM100407,2024-09-23,Go'zallik va parvarish,2,66000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,132000.0,2024-09,0,0
+UM100409,2024-09-24,Maishiy texnika,2,622000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,5,1244000.0,2024-09,1,0
+UM100408,2024-09-24,Maishiy texnika,2,804000.0,15,Toshkent vil.,Telegram-bot,Naqd,Yangi,4,1366800.0,2024-09,1,0
+UM100411,2024-09-25,Telefon aksessuarlari,3,173000.0,10,Namangan,Mobil ilova,Karta,Doimiy,1,467100.0,2024-09,2,0
+UM100412,2024-09-25,Go'zallik va parvarish,2,120000.0,0,Samarqand,Veb-sayt,Karta,Yangi,3,240000.0,2024-09,2,0
+UM100410,2024-09-25,Oshxona anjomlari,3,201000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,3,603000.0,2024-09,2,0
+UM100413,2024-09-26,Go'zallik va parvarish,4,81000.0,5,Samarqand,Veb-sayt,Karta,Doimiy,2,307800.0,2024-09,3,0
+UM100414,2024-09-26,Maishiy texnika,4,1053000.0,10,Namangan,Mobil ilova,Karta,Doimiy,4,3790800.0,2024-09,3,0
+UM100415,2024-09-27,Go'zallik va parvarish,2,92000.0,15,Xorazm,Telegram-bot,Muddatli to'lov,Doimiy,3,156400.0,2024-09,4,0
+UM100417,2024-09-28,Go'zallik va parvarish,3,101000.0,0,Samarqand,Veb-sayt,Naqd,Doimiy,3,303000.0,2024-09,5,1
+UM100416,2024-09-28,Bolalar tovarlari,2,197000.0,5,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,2,374300.0,2024-09,5,1
+UM100418,2024-09-29,Maishiy texnika,2,1300000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,1,2600000.0,2024-09,6,1
+UM100419,2024-09-29,Kanselyariya,4,22000.0,10,Toshkent vil.,Mobil ilova,Karta,Doimiy,2,79200.0,2024-09,6,1
+UM100420,2024-09-30,Go'zallik va parvarish,2,87000.0,0,Surxondaryo,Veb-sayt,Karta,Doimiy,6,174000.0,2024-09,0,0
+UM100421,2024-09-30,Go'zallik va parvarish,1,96000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,2,86400.0,2024-09,0,0
+UM100422,2024-09-30,Bolalar tovarlari,1,101000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,2,90900.0,2024-09,0,0
+UM100424,2024-10-01,Kanselyariya,3,21000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,1,56700.0,2024-10,1,0
+UM100425,2024-10-01,Telefon aksessuarlari,3,93000.0,0,Toshkent vil.,Telegram-bot,Karta,Yangi,2,279000.0,2024-10,1,0
+UM100427,2024-10-02,Oshxona anjomlari,2,175000.0,0,Qashqadaryo,Telegram-bot,Karta,Yangi,3,350000.0,2024-10,2,0
+UM100426,2024-10-02,Go'zallik va parvarish,2,63000.0,5,Toshkent sh.,Mobil ilova,Naqd,Yangi,4,119700.0,2024-10,2,0
+UM100429,2024-10-03,Telefon aksessuarlari,2,103000.0,5,Namangan,Mobil ilova,Karta,Doimiy,4,195700.0,2024-10,3,0
+UM100428,2024-10-03,Telefon aksessuarlari,2,41000.0,0,Namangan,Mobil ilova,Karta,Doimiy,4,82000.0,2024-10,3,0
+UM100430,2024-10-04,Telefon aksessuarlari,2,128000.0,0,Toshkent sh.,Telegram-bot,Naqd,Doimiy,1,256000.0,2024-10,4,0
+UM100432,2024-10-05,Go'zallik va parvarish,4,88000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,334400.0,2024-10,5,1
+UM100431,2024-10-05,Kanselyariya,2,34000.0,20,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,54400.0,2024-10,5,1
+UM100434,2024-10-07,Bolalar tovarlari,2,124000.0,5,Toshkent vil.,Veb-sayt,Naqd,Yangi,3,235600.0,2024-10,0,0
+UM100433,2024-10-07,Telefon aksessuarlari,3,59000.0,10,Toshkent vil.,Mobil ilova,Karta,Doimiy,3,159300.0,2024-10,0,0
+UM100435,2024-10-08,Bolalar tovarlari,3,64000.0,0,Samarqand,Mobil ilova,Muddatli to'lov,Doimiy,6,192000.0,2024-10,1,0
+UM100436,2024-10-08,Oshxona anjomlari,3,163000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,3,440100.0,2024-10,1,0
+UM100437,2024-10-09,Go'zallik va parvarish,3,46000.0,15,Samarqand,Mobil ilova,Naqd,Yangi,4,117300.0,2024-10,2,0
+UM100439,2024-10-10,Telefon aksessuarlari,1,181000.0,25,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,2,135800.0,2024-10,3,0
+UM100438,2024-10-10,Bolalar tovarlari,6,179000.0,20,Toshkent vil.,Mobil ilova,Naqd,Yangi,3,859200.0,2024-10,3,0
+UM100440,2024-10-11,Bolalar tovarlari,3,224000.0,0,Toshkent vil.,Veb-sayt,Karta,Doimiy,6,672000.0,2024-10,4,0
+UM100442,2024-10-12,Kanselyariya,3,23000.0,10,Xorazm,Telegram-bot,Naqd,Doimiy,2,62100.0,2024-10,5,1
+UM100443,2024-10-12,Oshxona anjomlari,1,273000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,3,273000.0,2024-10,5,1
+UM100441,2024-10-12,Go'zallik va parvarish,5,118000.0,15,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,4,501500.0,2024-10,5,1
+UM100444,2024-10-13,Bolalar tovarlari,4,170000.0,25,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,510000.0,2024-10,6,1
+UM100446,2024-10-13,Telefon aksessuarlari,2,86000.0,15,Qashqadaryo,Mobil ilova,Karta,Doimiy,3,146200.0,2024-10,6,1
+UM100445,2024-10-13,Telefon aksessuarlari,1,97000.0,0,Qashqadaryo,Mobil ilova,Naqd,Yangi,4,97000.0,2024-10,6,1
+UM100447,2024-10-15,Maishiy texnika,2,1104000.0,5,Qashqadaryo,Telegram-bot,Muddatli to'lov,Yangi,4,2097600.0,2024-10,1,0
+UM100449,2024-10-16,Go'zallik va parvarish,1,44000.0,10,Toshkent vil.,Mobil ilova,Karta,Doimiy,3,39600.0,2024-10,2,0
+UM100448,2024-10-16,Bolalar tovarlari,3,170000.0,0,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,4,510000.0,2024-10,2,0
+UM100450,2024-10-18,Maishiy texnika,3,854000.0,5,Xorazm,Veb-sayt,Karta,Yangi,2,2433900.0,2024-10,4,0
+UM100451,2024-10-18,Kanselyariya,6,12000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,64800.0,2024-10,4,0
+UM100452,2024-10-19,Telefon aksessuarlari,1,115000.0,15,Namangan,Mobil ilova,Karta,Doimiy,5,97800.0,2024-10,5,1
+UM100453,2024-10-19,Kanselyariya,1,22000.0,0,Surxondaryo,Mobil ilova,Naqd,Yangi,1,22000.0,2024-10,5,1
+UM100454,2024-10-19,Telefon aksessuarlari,1,161000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,161000.0,2024-10,5,1
+UM100456,2024-10-20,Telefon aksessuarlari,4,53000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,2,212000.0,2024-10,6,1
+UM100455,2024-10-20,Maishiy texnika,3,1050000.0,15,Surxondaryo,Mobil ilova,Muddatli to'lov,Yangi,3,2677500.0,2024-10,6,1
+UM100457,2024-10-21,Go'zallik va parvarish,3,70000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,199500.0,2024-10,0,0
+UM100458,2024-10-21,Go'zallik va parvarish,1,53000.0,0,Toshkent vil.,Telegram-bot,Muddatli to'lov,Yangi,2,53000.0,2024-10,0,0
+UM100459,2024-10-22,Bolalar tovarlari,4,158000.0,20,Toshkent vil.,Mobil ilova,Naqd,Yangi,3,505600.0,2024-10,1,0
+UM100460,2024-10-22,Go'zallik va parvarish,5,90000.0,20,Toshkent vil.,Mobil ilova,Karta,Doimiy,5,360000.0,2024-10,1,0
+UM100461,2024-10-23,Telefon aksessuarlari,1,78000.0,20,Samarqand,Veb-sayt,Karta,Doimiy,3,62400.0,2024-10,2,0
+UM100462,2024-10-23,Go'zallik va parvarish,4,34000.0,5,Qashqadaryo,Telegram-bot,Karta,Yangi,5,129200.0,2024-10,2,0
+UM100463,2024-10-24,Bolalar tovarlari,1,115000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,115000.0,2024-10,3,0
+UM100464,2024-10-24,Kanselyariya,7,34000.0,15,Qashqadaryo,Mobil ilova,Naqd,Yangi,3,202300.0,2024-10,3,0
+UM100465,2024-10-24,Telefon aksessuarlari,3,45000.0,5,Samarqand,Telegram-bot,Karta,Yangi,3,128200.0,2024-10,3,0
+UM100467,2024-10-24,Maishiy texnika,1,1062000.0,25,Namangan,Veb-sayt,Karta,Yangi,5,796500.0,2024-10,3,0
+UM100466,2024-10-24,Oshxona anjomlari,2,127000.0,10,Namangan,Veb-sayt,Karta,Doimiy,2,228600.0,2024-10,3,0
+UM100470,2024-10-27,Kanselyariya,2,21000.0,10,Namangan,Telegram-bot,Karta,Doimiy,3,37800.0,2024-10,6,1
+UM100469,2024-10-27,Kanselyariya,4,33000.0,15,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,2,112200.0,2024-10,6,1
+UM100468,2024-10-27,Bolalar tovarlari,1,279000.0,0,Xorazm,Veb-sayt,Karta,Doimiy,3,279000.0,2024-10,6,1
+UM100472,2024-10-28,Go'zallik va parvarish,5,93000.0,10,Namangan,Telegram-bot,Muddatli to'lov,Doimiy,5,418500.0,2024-10,0,0
+UM100473,2024-10-28,Telefon aksessuarlari,4,118000.0,20,Namangan,Veb-sayt,Karta,Doimiy,3,377600.0,2024-10,0,0
+UM100474,2024-10-28,Go'zallik va parvarish,1,80000.0,5,Samarqand,Veb-sayt,Karta,Doimiy,3,76000.0,2024-10,0,0
+UM100471,2024-10-28,Telefon aksessuarlari,2,135000.0,15,Qashqadaryo,Telegram-bot,Muddatli to'lov,Yangi,2,229500.0,2024-10,0,0
+UM100476,2024-10-30,Telefon aksessuarlari,2,104000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,2,208000.0,2024-10,2,0
+UM100475,2024-10-30,Go'zallik va parvarish,5,63000.0,25,Toshkent sh.,Telegram-bot,Karta,Yangi,2,236200.0,2024-10,2,0
+UM100477,2024-10-31,Telefon aksessuarlari,6,228000.0,5,Namangan,Veb-sayt,Naqd,Doimiy,1,1299600.0,2024-10,3,0
+UM100478,2024-10-31,Oshxona anjomlari,4,148000.0,0,Namangan,Veb-sayt,Karta,Doimiy,4,592000.0,2024-10,3,0
+UM100479,2024-11-01,Go'zallik va parvarish,1,157000.0,0,Xorazm,Veb-sayt,Muddatli to'lov,Doimiy,2,157000.0,2024-11,4,0
+UM100480,2024-11-01,Go'zallik va parvarish,3,101000.0,5,Samarqand,Mobil ilova,Karta,Yangi,4,287800.0,2024-11,4,0
+UM100482,2024-11-01,Oshxona anjomlari,2,223000.0,5,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,4,423700.0,2024-11,4,0
+UM100481,2024-11-01,Telefon aksessuarlari,2,213000.0,0,Qashqadaryo,Mobil ilova,Muddatli to'lov,Yangi,3,426000.0,2024-11,4,0
+UM100485,2024-11-02,Maishiy texnika,2,1287000.0,5,Namangan,Mobil ilova,Karta,Yangi,2,2445300.0,2024-11,5,1
+UM100486,2024-11-02,Oshxona anjomlari,2,113000.0,15,Xorazm,Telegram-bot,Naqd,Doimiy,3,192100.0,2024-11,5,1
+UM100483,2024-11-02,Maishiy texnika,2,988000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,1,1976000.0,2024-11,5,1
+UM100484,2024-11-02,Bolalar tovarlari,1,133000.0,10,Xorazm,Telegram-bot,Karta,Doimiy,4,119700.0,2024-11,5,1
+UM100488,2024-11-03,Telefon aksessuarlari,2,95000.0,15,Surxondaryo,Telegram-bot,Muddatli to'lov,Doimiy,6,161500.0,2024-11,6,1
+UM100487,2024-11-03,Kanselyariya,2,37000.0,0,Xorazm,Mobil ilova,Naqd,Doimiy,5,74000.0,2024-11,6,1
+UM100490,2024-11-04,Kanselyariya,3,25000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,3,67500.0,2024-11,0,0
+UM100489,2024-11-04,Telefon aksessuarlari,4,32000.0,0,Qashqadaryo,Veb-sayt,Karta,Doimiy,4,128000.0,2024-11,0,0
+UM100491,2024-11-04,Telefon aksessuarlari,2,276000.0,10,Samarqand,Mobil ilova,Naqd,Doimiy,4,496800.0,2024-11,0,0
+UM100493,2024-11-05,Telefon aksessuarlari,2,86000.0,10,Qashqadaryo,Telegram-bot,Karta,Yangi,3,154800.0,2024-11,1,0
+UM100492,2024-11-05,Bolalar tovarlari,2,172000.0,10,Samarqand,Telegram-bot,Karta,Doimiy,6,309600.0,2024-11,1,0
+UM100494,2024-11-06,Telefon aksessuarlari,1,133000.0,0,Toshkent vil.,Veb-sayt,Karta,Doimiy,3,133000.0,2024-11,2,0
+UM100495,2024-11-06,Oshxona anjomlari,4,99000.0,10,Xorazm,Mobil ilova,Naqd,Yangi,4,356400.0,2024-11,2,0
+UM100499,2024-11-07,Go'zallik va parvarish,1,147000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,147000.0,2024-11,3,0
+UM100497,2024-11-07,Telefon aksessuarlari,2,56000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,106400.0,2024-11,3,0
+UM100501,2024-11-07,Go'zallik va parvarish,4,44000.0,10,Toshkent sh.,Veb-sayt,Naqd,Yangi,1,158400.0,2024-11,3,0
+UM100498,2024-11-07,Oshxona anjomlari,3,140000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,2,420000.0,2024-11,3,0
+UM100496,2024-11-07,Kanselyariya,5,50000.0,25,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,187500.0,2024-11,3,0
+UM100500,2024-11-07,Oshxona anjomlari,1,245000.0,0,Qashqadaryo,Mobil ilova,Muddatli to'lov,Doimiy,1,245000.0,2024-11,3,0
+UM100502,2024-11-07,Kanselyariya,2,56000.0,10,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,100800.0,2024-11,3,0
+UM100503,2024-11-07,Oshxona anjomlari,2,154000.0,25,Namangan,Mobil ilova,Karta,Yangi,6,231000.0,2024-11,3,0
+UM100504,2024-11-08,Go'zallik va parvarish,5,45000.0,20,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,180000.0,2024-11,4,0
+UM100506,2024-11-08,Telefon aksessuarlari,2,88000.0,20,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,140800.0,2024-11,4,0
+UM100505,2024-11-08,Telefon aksessuarlari,1,55000.0,5,Samarqand,Mobil ilova,Naqd,Doimiy,2,52200.0,2024-11,4,0
+UM100507,2024-11-09,Bolalar tovarlari,2,103000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,2,206000.0,2024-11,5,1
+UM100509,2024-11-10,Maishiy texnika,4,1021000.0,5,Samarqand,Mobil ilova,Naqd,Yangi,4,3879800.0,2024-11,6,1
+UM100508,2024-11-10,Kanselyariya,2,20000.0,20,Namangan,Veb-sayt,Karta,Doimiy,2,32000.0,2024-11,6,1
+UM100512,2024-11-11,Telefon aksessuarlari,1,27000.0,0,Qashqadaryo,Mobil ilova,Karta,Yangi,4,27000.0,2024-11,0,0
+UM100511,2024-11-11,Telefon aksessuarlari,4,80000.0,20,Namangan,Telegram-bot,Karta,Doimiy,3,256000.0,2024-11,0,0
+UM100510,2024-11-11,Telefon aksessuarlari,2,59000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,5,106200.0,2024-11,0,0
+UM100516,2024-11-12,Oshxona anjomlari,3,261000.0,10,Samarqand,Veb-sayt,Karta,Yangi,4,704700.0,2024-11,1,0
+UM100513,2024-11-12,Bolalar tovarlari,3,180000.0,0,Qashqadaryo,Telegram-bot,Muddatli to'lov,Yangi,2,540000.0,2024-11,1,0
+UM100514,2024-11-12,Go'zallik va parvarish,2,49000.0,5,Samarqand,Telegram-bot,Muddatli to'lov,Doimiy,4,93100.0,2024-11,1,0
+UM100515,2024-11-12,Bolalar tovarlari,2,325000.0,20,Samarqand,Mobil ilova,Muddatli to'lov,Yangi,2,520000.0,2024-11,1,0
+UM100517,2024-11-13,Oshxona anjomlari,3,97000.0,5,Qashqadaryo,Veb-sayt,Karta,Yangi,4,276400.0,2024-11,2,0
+UM100518,2024-11-14,Bolalar tovarlari,4,268000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,964800.0,2024-11,3,0
+UM100519,2024-11-14,Kanselyariya,2,42000.0,15,Xorazm,Telegram-bot,Naqd,Doimiy,1,71400.0,2024-11,3,0
+UM100520,2024-11-15,Go'zallik va parvarish,3,89000.0,20,Toshkent vil.,Veb-sayt,Karta,Doimiy,5,213600.0,2024-11,4,0
+UM100521,2024-11-15,Maishiy texnika,4,1266000.0,10,Namangan,Mobil ilova,Naqd,Yangi,2,4557600.0,2024-11,4,0
+UM100525,2024-11-16,Go'zallik va parvarish,2,98000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,3,196000.0,2024-11,5,1
+UM100522,2024-11-16,Go'zallik va parvarish,1,38000.0,20,Qashqadaryo,Veb-sayt,Naqd,Yangi,4,30400.0,2024-11,5,1
+UM100526,2024-11-16,Kanselyariya,1,36000.0,10,Samarqand,Veb-sayt,Naqd,Doimiy,5,32400.0,2024-11,5,1
+UM100524,2024-11-16,Telefon aksessuarlari,1,186000.0,10,Surxondaryo,Veb-sayt,Naqd,Yangi,3,167400.0,2024-11,5,1
+UM100523,2024-11-16,Go'zallik va parvarish,2,59000.0,0,Toshkent vil.,Mobil ilova,Karta,Yangi,5,118000.0,2024-11,5,1
+UM100527,2024-11-17,Maishiy texnika,2,694000.0,0,Qashqadaryo,Veb-sayt,Karta,Yangi,3,1388000.0,2024-11,6,1
+UM100528,2024-11-18,Bolalar tovarlari,1,231000.0,5,Qashqadaryo,Veb-sayt,Karta,Doimiy,3,219400.0,2024-11,0,0
+UM100529,2024-11-19,Maishiy texnika,2,1127000.0,10,Namangan,Veb-sayt,Naqd,Doimiy,2,2028600.0,2024-11,1,0
+UM100530,2024-11-20,Maishiy texnika,3,644000.0,0,Xorazm,Telegram-bot,Karta,Doimiy,5,1932000.0,2024-11,2,0
+UM100532,2024-11-20,Oshxona anjomlari,1,162000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,4,162000.0,2024-11,2,0
+UM100531,2024-11-20,Oshxona anjomlari,1,142000.0,0,Surxondaryo,Telegram-bot,Karta,Doimiy,3,142000.0,2024-11,2,0
+UM100535,2024-11-22,Bolalar tovarlari,6,146000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,1,788400.0,2024-11,4,0
+UM100534,2024-11-22,Maishiy texnika,3,1028000.0,10,Namangan,Mobil ilova,Karta,Doimiy,4,2775600.0,2024-11,4,0
+UM100533,2024-11-22,Kanselyariya,2,40000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,4,80000.0,2024-11,4,0
+UM100537,2024-11-22,Kanselyariya,5,20000.0,25,Surxondaryo,Telegram-bot,Karta,Doimiy,4,75000.0,2024-11,4,0
+UM100536,2024-11-22,Maishiy texnika,2,1249000.0,0,Xorazm,Telegram-bot,Muddatli to'lov,Doimiy,5,2498000.0,2024-11,4,0
+UM100544,2024-11-23,Oshxona anjomlari,1,117000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,117000.0,2024-11,5,1
+UM100539,2024-11-23,Kanselyariya,2,43000.0,0,Namangan,Veb-sayt,Karta,Doimiy,6,86000.0,2024-11,5,1
+UM100538,2024-11-23,Go'zallik va parvarish,4,77000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,277200.0,2024-11,5,1
+UM100541,2024-11-23,Oshxona anjomlari,5,227000.0,15,Namangan,Mobil ilova,Karta,Doimiy,3,964800.0,2024-11,5,1
+UM100540,2024-11-23,Maishiy texnika,1,987000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,987000.0,2024-11,5,1
+UM100542,2024-11-23,Go'zallik va parvarish,1,77000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,77000.0,2024-11,5,1
+UM100543,2024-11-23,Telefon aksessuarlari,3,93000.0,10,Toshkent vil.,Mobil ilova,Naqd,Doimiy,5,251100.0,2024-11,5,1
+UM100546,2024-11-24,Oshxona anjomlari,2,123000.0,10,Toshkent vil.,Mobil ilova,Naqd,Yangi,5,221400.0,2024-11,6,1
+UM100545,2024-11-24,Go'zallik va parvarish,1,96000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,3,86400.0,2024-11,6,1
+UM100547,2024-11-26,Go'zallik va parvarish,3,59000.0,20,Namangan,Mobil ilova,Karta,Yangi,5,141600.0,2024-11,1,0
+UM100548,2024-11-26,Kanselyariya,1,69000.0,15,Namangan,Mobil ilova,Naqd,Doimiy,6,58600.0,2024-11,1,0
+UM100549,2024-11-27,Bolalar tovarlari,2,142000.0,5,Xorazm,Mobil ilova,Karta,Doimiy,6,269800.0,2024-11,2,0
+UM100550,2024-11-28,Kanselyariya,3,22000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,4,59400.0,2024-11,3,0
+UM100551,2024-11-28,Bolalar tovarlari,5,128000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,576000.0,2024-11,3,0
+UM100552,2024-11-29,Kanselyariya,5,28000.0,10,Toshkent sh.,Veb-sayt,Karta,Yangi,3,126000.0,2024-11,4,0
+UM100553,2024-11-29,Telefon aksessuarlari,5,108000.0,25,Toshkent sh.,Mobil ilova,Karta,Yangi,4,405000.0,2024-11,4,0
+UM100556,2024-11-30,Telefon aksessuarlari,4,150000.0,25,Qashqadaryo,Mobil ilova,Karta,Doimiy,3,450000.0,2024-11,5,1
+UM100555,2024-11-30,Bolalar tovarlari,3,216000.0,20,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,518400.0,2024-11,5,1
+UM100554,2024-11-30,Oshxona anjomlari,4,171000.0,0,Toshkent vil.,Mobil ilova,Naqd,Doimiy,1,684000.0,2024-11,5,1
+UM100559,2024-12-01,Telefon aksessuarlari,2,121000.0,5,Surxondaryo,Mobil ilova,Karta,Yangi,6,229900.0,2024-12,6,1
+UM100558,2024-12-01,Telefon aksessuarlari,2,68000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,3,136000.0,2024-12,6,1
+UM100557,2024-12-01,Bolalar tovarlari,2,135000.0,0,Samarqand,Telegram-bot,Karta,Yangi,4,270000.0,2024-12,6,1
+UM100560,2024-12-01,Go'zallik va parvarish,7,70000.0,20,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,392000.0,2024-12,6,1
+UM100563,2024-12-02,Telefon aksessuarlari,5,30000.0,20,Toshkent sh.,Mobil ilova,Karta,Yangi,3,120000.0,2024-12,0,0
+UM100561,2024-12-02,Bolalar tovarlari,1,185000.0,0,Qashqadaryo,Mobil ilova,Muddatli to'lov,Doimiy,4,185000.0,2024-12,0,0
+UM100562,2024-12-02,Oshxona anjomlari,2,290000.0,0,Samarqand,Mobil ilova,Karta,Yangi,5,580000.0,2024-12,0,0
+UM100564,2024-12-02,Telefon aksessuarlari,1,129000.0,5,Samarqand,Veb-sayt,Karta,Yangi,6,122600.0,2024-12,0,0
+UM100565,2024-12-03,Telefon aksessuarlari,3,57000.0,15,Xorazm,Telegram-bot,Karta,Doimiy,6,145400.0,2024-12,1,0
+UM100567,2024-12-03,Kanselyariya,1,46000.0,5,Toshkent vil.,Telegram-bot,Muddatli to'lov,Doimiy,4,43700.0,2024-12,1,0
+UM100566,2024-12-03,Oshxona anjomlari,5,351000.0,5,Toshkent sh.,Veb-sayt,Karta,Yangi,3,1667200.0,2024-12,1,0
+UM100570,2024-12-04,Bolalar tovarlari,4,219000.0,0,Samarqand,Veb-sayt,Muddatli to'lov,Yangi,4,876000.0,2024-12,2,0
+UM100568,2024-12-04,Oshxona anjomlari,3,220000.0,10,Toshkent sh.,Telegram-bot,Naqd,Yangi,4,594000.0,2024-12,2,0
+UM100569,2024-12-04,Kanselyariya,2,13000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,1,23400.0,2024-12,2,0
+UM100571,2024-12-05,Go'zallik va parvarish,1,69000.0,0,Xorazm,Veb-sayt,Karta,Doimiy,1,69000.0,2024-12,3,0
+UM100572,2024-12-05,Oshxona anjomlari,5,187000.0,20,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,748000.0,2024-12,3,0
+UM100576,2024-12-07,Telefon aksessuarlari,3,116000.0,0,Toshkent sh.,Telegram-bot,Muddatli to'lov,Yangi,3,348000.0,2024-12,5,1
+UM100574,2024-12-07,Kanselyariya,2,106000.0,10,Surxondaryo,Veb-sayt,Karta,Doimiy,6,190800.0,2024-12,5,1
+UM100575,2024-12-07,Kanselyariya,1,39000.0,10,Qashqadaryo,Mobil ilova,Naqd,Doimiy,6,35100.0,2024-12,5,1
+UM100573,2024-12-07,Oshxona anjomlari,3,165000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,2,495000.0,2024-12,5,1
+UM100580,2024-12-08,Bolalar tovarlari,1,220000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Yangi,1,198000.0,2024-12,6,1
+UM100577,2024-12-08,Go'zallik va parvarish,2,119000.0,20,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,190400.0,2024-12,6,1
+UM100582,2024-12-08,Kanselyariya,2,19000.0,10,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,34200.0,2024-12,6,1
+UM100578,2024-12-08,Bolalar tovarlari,3,199000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,597000.0,2024-12,6,1
+UM100581,2024-12-08,Go'zallik va parvarish,2,120000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,228000.0,2024-12,6,1
+UM100579,2024-12-08,Bolalar tovarlari,1,345000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,1,345000.0,2024-12,6,1
+UM100584,2024-12-09,Maishiy texnika,2,542000.0,10,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,1,975600.0,2024-12,0,0
+UM100583,2024-12-09,Bolalar tovarlari,3,170000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,510000.0,2024-12,0,0
+UM100585,2024-12-10,Oshxona anjomlari,6,169000.0,5,Namangan,Mobil ilova,Naqd,Doimiy,2,963300.0,2024-12,1,0
+UM100586,2024-12-10,Oshxona anjomlari,3,467000.0,5,Namangan,Telegram-bot,Muddatli to'lov,Doimiy,4,1331000.0,2024-12,1,0
+UM100587,2024-12-10,Bolalar tovarlari,3,102000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,306000.0,2024-12,1,0
+UM100588,2024-12-11,Go'zallik va parvarish,2,150000.0,5,Samarqand,Mobil ilova,Naqd,Yangi,2,285000.0,2024-12,2,0
+UM100589,2024-12-12,Kanselyariya,1,38000.0,0,Xorazm,Telegram-bot,Naqd,Doimiy,3,38000.0,2024-12,3,0
+UM100590,2024-12-13,Oshxona anjomlari,2,154000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,261800.0,2024-12,4,0
+UM100591,2024-12-13,Bolalar tovarlari,2,367000.0,0,Namangan,Veb-sayt,Karta,Doimiy,4,734000.0,2024-12,4,0
+UM100592,2024-12-14,Go'zallik va parvarish,2,118000.0,10,Noma'lum,Mobil ilova,Muddatli to'lov,Doimiy,2,212400.0,2024-12,5,1
+UM100594,2024-12-15,Kanselyariya,1,20000.0,10,Toshkent vil.,Mobil ilova,Naqd,Doimiy,2,18000.0,2024-12,6,1
+UM100595,2024-12-15,Go'zallik va parvarish,1,82000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,82000.0,2024-12,6,1
+UM100593,2024-12-15,Oshxona anjomlari,2,251000.0,5,Surxondaryo,Mobil ilova,Muddatli to'lov,Doimiy,3,476900.0,2024-12,6,1
+UM100596,2024-12-16,Bolalar tovarlari,1,140000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,1,140000.0,2024-12,0,0
+UM100597,2024-12-16,Go'zallik va parvarish,3,73000.0,20,Toshkent sh.,Telegram-bot,Karta,Yangi,3,175200.0,2024-12,0,0
+UM100598,2024-12-16,Telefon aksessuarlari,4,240000.0,25,Namangan,Mobil ilova,Karta,Doimiy,6,720000.0,2024-12,0,0
+UM100601,2024-12-17,Maishiy texnika,1,709000.0,20,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,567200.0,2024-12,1,0
+UM100602,2024-12-17,Telefon aksessuarlari,3,62000.0,10,Samarqand,Veb-sayt,Karta,Doimiy,3,167400.0,2024-12,1,0
+UM100599,2024-12-17,Maishiy texnika,3,1187000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,3561000.0,2024-12,1,0
+UM100600,2024-12-17,Telefon aksessuarlari,3,111000.0,20,Toshkent sh.,Telegram-bot,Naqd,Yangi,2,266400.0,2024-12,1,0
+UM100603,2024-12-18,Maishiy texnika,1,726000.0,5,Qashqadaryo,Telegram-bot,Karta,Yangi,3,689700.0,2024-12,2,0
+UM100605,2024-12-19,Telefon aksessuarlari,1,73000.0,15,Samarqand,Telegram-bot,Naqd,Yangi,3,62000.0,2024-12,3,0
+UM100604,2024-12-19,Go'zallik va parvarish,1,92000.0,0,Namangan,Mobil ilova,Naqd,Yangi,4,92000.0,2024-12,3,0
+UM100606,2024-12-20,Oshxona anjomlari,2,200000.0,0,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,5,400000.0,2024-12,4,0
+UM100607,2024-12-21,Bolalar tovarlari,3,173000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,3,467100.0,2024-12,5,1
+UM100608,2024-12-21,Go'zallik va parvarish,2,87000.0,25,Toshkent sh.,Veb-sayt,Karta,Yangi,3,130500.0,2024-12,5,1
+UM100609,2024-12-22,Kanselyariya,4,19000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,76000.0,2024-12,6,1
+UM100610,2024-12-22,Go'zallik va parvarish,3,59000.0,15,Namangan,Mobil ilova,Karta,Yangi,4,150400.0,2024-12,6,1
+UM100612,2024-12-23,Kanselyariya,2,41000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,4,82000.0,2024-12,0,0
+UM100611,2024-12-23,Kanselyariya,2,16000.0,0,Qashqadaryo,Mobil ilova,Karta,Yangi,4,32000.0,2024-12,0,0
+UM100614,2024-12-24,Maishiy texnika,4,850000.0,25,Xorazm,Mobil ilova,Karta,Doimiy,5,2550000.0,2024-12,1,0
+UM100613,2024-12-24,Bolalar tovarlari,4,327000.0,10,Xorazm,Mobil ilova,Karta,Doimiy,5,1177200.0,2024-12,1,0
+UM100615,2024-12-24,Telefon aksessuarlari,2,73000.0,20,Samarqand,Telegram-bot,Naqd,Yangi,3,116800.0,2024-12,1,0
+UM100616,2024-12-24,Telefon aksessuarlari,1,183000.0,0,Toshkent sh.,Mobil ilova,Naqd,Yangi,1,183000.0,2024-12,1,0
+UM100620,2024-12-25,Go'zallik va parvarish,2,94000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,169200.0,2024-12,2,0
+UM100617,2024-12-25,Bolalar tovarlari,1,146000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,4,131400.0,2024-12,2,0
+UM100619,2024-12-25,Go'zallik va parvarish,3,51000.0,10,Surxondaryo,Mobil ilova,Karta,Doimiy,3,137700.0,2024-12,2,0
+UM100618,2024-12-25,Maishiy texnika,5,1735000.0,15,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,7373800.0,2024-12,2,0
+UM100622,2024-12-25,Go'zallik va parvarish,3,66000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,4,198000.0,2024-12,2,0
+UM100621,2024-12-25,Bolalar tovarlari,2,157000.0,0,Surxondaryo,Telegram-bot,Naqd,Yangi,4,314000.0,2024-12,2,0
+UM100623,2024-12-26,Maishiy texnika,2,1715000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,4,3087000.0,2024-12,3,0
+UM100624,2024-12-26,Go'zallik va parvarish,2,62000.0,0,Namangan,Mobil ilova,Karta,Yangi,3,124000.0,2024-12,3,0
+UM100626,2024-12-27,Go'zallik va parvarish,7,101000.0,15,Namangan,Mobil ilova,Karta,Doimiy,4,601000.0,2024-12,4,0
+UM100629,2024-12-27,Bolalar tovarlari,4,163000.0,10,Surxondaryo,Mobil ilova,Naqd,Doimiy,4,586800.0,2024-12,4,0
+UM100628,2024-12-27,Telefon aksessuarlari,2,96000.0,0,Xorazm,Veb-sayt,Naqd,Doimiy,6,192000.0,2024-12,4,0
+UM100625,2024-12-27,Maishiy texnika,1,1001000.0,5,Toshkent vil.,Veb-sayt,Karta,Yangi,2,951000.0,2024-12,4,0
+UM100627,2024-12-27,Go'zallik va parvarish,4,57000.0,25,Xorazm,Telegram-bot,Karta,Yangi,3,171000.0,2024-12,4,0
+UM100632,2024-12-28,Oshxona anjomlari,3,317000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,951000.0,2024-12,5,1
+UM100630,2024-12-28,Telefon aksessuarlari,3,72000.0,15,Toshkent sh.,Veb-sayt,Naqd,Yangi,4,183600.0,2024-12,5,1
+UM100631,2024-12-28,Go'zallik va parvarish,2,110000.0,0,Qashqadaryo,Veb-sayt,Muddatli to'lov,Yangi,4,220000.0,2024-12,5,1
+UM100633,2024-12-29,Telefon aksessuarlari,3,113000.0,10,Samarqand,Veb-sayt,Karta,Yangi,6,305100.0,2024-12,6,1
+UM100634,2024-12-29,Oshxona anjomlari,2,132000.0,10,Qashqadaryo,Mobil ilova,Muddatli to'lov,Yangi,4,237600.0,2024-12,6,1
+UM100635,2024-12-29,Bolalar tovarlari,2,159000.0,10,Namangan,Telegram-bot,Karta,Yangi,5,286200.0,2024-12,6,1
+UM100637,2024-12-29,Go'zallik va parvarish,6,90000.0,15,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,459000.0,2024-12,6,1
+UM100636,2024-12-29,Go'zallik va parvarish,3,65000.0,10,Samarqand,Mobil ilova,Karta,Yangi,4,175500.0,2024-12,6,1
+UM100639,2024-12-30,Bolalar tovarlari,1,374000.0,0,Xorazm,Veb-sayt,Muddatli to'lov,Doimiy,4,374000.0,2024-12,0,0
+UM100638,2024-12-30,Maishiy texnika,2,887000.0,10,Toshkent vil.,Mobil ilova,Karta,Yangi,2,1596600.0,2024-12,0,0
+UM100640,2024-12-31,Oshxona anjomlari,2,509000.0,10,Toshkent sh.,Telegram-bot,Naqd,Doimiy,4,916200.0,2024-12,1,0
+UM100641,2025-01-01,Go'zallik va parvarish,2,122000.0,0,Samarqand,Veb-sayt,Naqd,Doimiy,5,244000.0,2025-01,2,0
+UM100642,2025-01-01,Oshxona anjomlari,1,315000.0,10,Toshkent sh.,Mobil ilova,Muddatli to'lov,Yangi,2,283500.0,2025-01,2,0
+UM100644,2025-01-01,Oshxona anjomlari,3,108000.0,5,Toshkent vil.,Veb-sayt,Karta,Doimiy,5,307800.0,2025-01,2,0
+UM100643,2025-01-01,Telefon aksessuarlari,4,205000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,2,820000.0,2025-01,2,0
+UM100647,2025-01-02,Telefon aksessuarlari,2,93000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,1,167400.0,2025-01,3,0
+UM100646,2025-01-02,Oshxona anjomlari,4,143000.0,20,Namangan,Telegram-bot,Naqd,Doimiy,6,457600.0,2025-01,3,0
+UM100645,2025-01-02,Bolalar tovarlari,3,212000.0,5,Toshkent vil.,Telegram-bot,Karta,Doimiy,2,604200.0,2025-01,3,0
+UM100648,2025-01-03,Bolalar tovarlari,4,224000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,2,806400.0,2025-01,4,0
+UM100649,2025-01-04,Kanselyariya,1,45000.0,5,Samarqand,Mobil ilova,Karta,Yangi,6,42800.0,2025-01,5,1
+UM100651,2025-01-05,Kanselyariya,1,88000.0,25,Samarqand,Veb-sayt,Karta,Doimiy,1,66000.0,2025-01,6,1
+UM100650,2025-01-05,Oshxona anjomlari,3,297000.0,15,Toshkent vil.,Telegram-bot,Karta,Doimiy,3,757400.0,2025-01,6,1
+UM100653,2025-01-06,Telefon aksessuarlari,2,42000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,84000.0,2025-01,0,0
+UM100654,2025-01-06,Maishiy texnika,1,1007000.0,25,Toshkent vil.,Mobil ilova,Naqd,Yangi,2,755200.0,2025-01,0,0
+UM100652,2025-01-06,Maishiy texnika,2,1343000.0,0,Noma'lum,Mobil ilova,Muddatli to'lov,Doimiy,1,2686000.0,2025-01,0,0
+UM100656,2025-01-08,Oshxona anjomlari,3,368000.0,0,Qashqadaryo,Veb-sayt,Naqd,Yangi,3,1104000.0,2025-01,2,0
+UM100655,2025-01-08,Telefon aksessuarlari,2,114000.0,10,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,205200.0,2025-01,2,0
+UM100658,2025-01-09,Bolalar tovarlari,2,237000.0,5,Samarqand,Veb-sayt,Naqd,Yangi,3,450300.0,2025-01,3,0
+UM100657,2025-01-09,Oshxona anjomlari,2,235000.0,0,Samarqand,Telegram-bot,Naqd,Doimiy,3,470000.0,2025-01,3,0
+UM100659,2025-01-10,Go'zallik va parvarish,2,117000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,222300.0,2025-01,4,0
+UM100660,2025-01-11,Oshxona anjomlari,2,527000.0,25,Namangan,Telegram-bot,Karta,Doimiy,5,790500.0,2025-01,5,1
+UM100661,2025-01-13,Telefon aksessuarlari,3,24000.0,10,Surxondaryo,Veb-sayt,Muddatli to'lov,Doimiy,6,64800.0,2025-01,0,0
+UM100662,2025-01-14,Telefon aksessuarlari,4,29000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,1,104400.0,2025-01,1,0
+UM100664,2025-01-16,Go'zallik va parvarish,2,54000.0,0,Namangan,Telegram-bot,Karta,Doimiy,6,108000.0,2025-01,3,0
+UM100663,2025-01-16,Go'zallik va parvarish,3,142000.0,20,Xorazm,Veb-sayt,Muddatli to'lov,Doimiy,4,340800.0,2025-01,3,0
+UM100666,2025-01-17,Go'zallik va parvarish,3,53000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,143100.0,2025-01,4,0
+UM100667,2025-01-17,Bolalar tovarlari,2,238000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,2,476000.0,2025-01,4,0
+UM100665,2025-01-17,Bolalar tovarlari,4,285000.0,10,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,1026000.0,2025-01,4,0
+UM100668,2025-01-18,Telefon aksessuarlari,3,106000.0,10,Samarqand,Mobil ilova,Naqd,Yangi,6,286200.0,2025-01,5,1
+UM100671,2025-01-19,Go'zallik va parvarish,2,46000.0,10,Toshkent vil.,Mobil ilova,Muddatli to'lov,Doimiy,3,82800.0,2025-01,6,1
+UM100672,2025-01-19,Telefon aksessuarlari,2,120000.0,25,Toshkent sh.,Mobil ilova,Karta,Yangi,4,180000.0,2025-01,6,1
+UM100670,2025-01-19,Bolalar tovarlari,2,220000.0,15,Qashqadaryo,Telegram-bot,Karta,Doimiy,6,374000.0,2025-01,6,1
+UM100669,2025-01-19,Oshxona anjomlari,2,510000.0,10,Toshkent sh.,Veb-sayt,Karta,Yangi,1,918000.0,2025-01,6,1
+UM100673,2025-01-20,Oshxona anjomlari,2,261000.0,5,Namangan,Mobil ilova,Karta,Yangi,4,495900.0,2025-01,0,0
+UM100674,2025-01-21,Maishiy texnika,1,732000.0,0,Toshkent vil.,Mobil ilova,Naqd,Doimiy,4,732000.0,2025-01,1,0
+UM100676,2025-01-21,Oshxona anjomlari,4,290000.0,20,Qashqadaryo,Veb-sayt,Naqd,Yangi,6,928000.0,2025-01,1,0
+UM100675,2025-01-21,Telefon aksessuarlari,1,139000.0,0,Toshkent sh.,Telegram-bot,Naqd,Doimiy,1,139000.0,2025-01,1,0
+UM100678,2025-01-22,Kanselyariya,2,40000.0,15,Samarqand,Veb-sayt,Karta,Doimiy,3,68000.0,2025-01,2,0
+UM100677,2025-01-22,Telefon aksessuarlari,5,66000.0,0,Toshkent sh.,Veb-sayt,Naqd,Yangi,4,330000.0,2025-01,2,0
+UM100679,2025-01-24,Go'zallik va parvarish,2,61000.0,0,Qashqadaryo,Mobil ilova,Naqd,Doimiy,5,122000.0,2025-01,4,0
+UM100680,2025-01-24,Telefon aksessuarlari,4,129000.0,0,Xorazm,Mobil ilova,Naqd,Yangi,1,516000.0,2025-01,4,0
+UM100681,2025-01-24,Bolalar tovarlari,4,175000.0,0,Namangan,Veb-sayt,Muddatli to'lov,Yangi,2,700000.0,2025-01,4,0
+UM100682,2025-01-26,Kanselyariya,1,42000.0,10,Namangan,Veb-sayt,Karta,Doimiy,4,37800.0,2025-01,6,1
+UM100683,2025-01-26,Bolalar tovarlari,1,183000.0,0,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,183000.0,2025-01,6,1
+UM100684,2025-01-28,Go'zallik va parvarish,1,74000.0,5,Toshkent sh.,Veb-sayt,Karta,Yangi,4,70300.0,2025-01,1,0
+UM100686,2025-01-28,Maishiy texnika,3,602000.0,5,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,1715700.0,2025-01,1,0
+UM100685,2025-01-28,Telefon aksessuarlari,3,48000.0,0,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,2,144000.0,2025-01,1,0
+UM100687,2025-01-28,Bolalar tovarlari,1,112000.0,10,Toshkent vil.,Veb-sayt,Muddatli to'lov,Yangi,5,100800.0,2025-01,1,0
+UM100688,2025-01-29,Kanselyariya,3,33000.0,5,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,3,94000.0,2025-01,2,0
+UM100689,2025-01-31,Telefon aksessuarlari,3,68000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,5,204000.0,2025-01,4,0
+UM100691,2025-02-02,Go'zallik va parvarish,2,122000.0,20,Namangan,Veb-sayt,Naqd,Yangi,5,195200.0,2025-02,6,1
+UM100692,2025-02-02,Bolalar tovarlari,2,222000.0,5,Toshkent vil.,Mobil ilova,Karta,Yangi,3,421800.0,2025-02,6,1
+UM100690,2025-02-02,Kanselyariya,3,25000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,1,67500.0,2025-02,6,1
+UM100693,2025-02-03,Kanselyariya,4,39000.0,20,Toshkent sh.,Veb-sayt,Karta,Yangi,4,124800.0,2025-02,0,0
+UM100694,2025-02-04,Telefon aksessuarlari,2,45000.0,0,Qashqadaryo,Telegram-bot,Karta,Doimiy,5,90000.0,2025-02,1,0
+UM100695,2025-02-05,Oshxona anjomlari,2,167000.0,10,Surxondaryo,Veb-sayt,Karta,Doimiy,2,300600.0,2025-02,2,0
+UM100697,2025-02-05,Go'zallik va parvarish,2,148000.0,0,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,296000.0,2025-02,2,0
+UM100696,2025-02-05,Bolalar tovarlari,4,96000.0,20,Surxondaryo,Telegram-bot,Naqd,Doimiy,6,307200.0,2025-02,2,0
+UM100698,2025-02-06,Telefon aksessuarlari,2,139000.0,5,Namangan,Telegram-bot,Karta,Yangi,4,264100.0,2025-02,3,0
+UM100699,2025-02-07,Oshxona anjomlari,3,161000.0,5,Toshkent sh.,Telegram-bot,Karta,Yangi,1,458800.0,2025-02,4,0
+UM100700,2025-02-07,Bolalar tovarlari,2,76000.0,5,Namangan,Mobil ilova,Karta,Doimiy,4,144400.0,2025-02,4,0
+UM100702,2025-02-08,Go'zallik va parvarish,2,135000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,270000.0,2025-02,5,1
+UM100701,2025-02-08,Go'zallik va parvarish,3,255000.0,5,Surxondaryo,Veb-sayt,Muddatli to'lov,Yangi,2,726800.0,2025-02,5,1
+UM100703,2025-02-09,Bolalar tovarlari,1,146000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,1,138700.0,2025-02,6,1
+UM100706,2025-02-09,Go'zallik va parvarish,1,65000.0,0,Qashqadaryo,Mobil ilova,Karta,Yangi,3,65000.0,2025-02,6,1
+UM100705,2025-02-09,Maishiy texnika,5,821000.0,20,Toshkent sh.,Mobil ilova,Karta,Yangi,3,3284000.0,2025-02,6,1
+UM100704,2025-02-09,Maishiy texnika,2,813000.0,0,Noma'lum,Veb-sayt,Naqd,Yangi,2,1626000.0,2025-02,6,1
+UM100707,2025-02-10,Oshxona anjomlari,2,289000.0,20,Samarqand,Mobil ilova,Muddatli to'lov,Doimiy,4,462400.0,2025-02,0,0
+UM100708,2025-02-10,Go'zallik va parvarish,2,139000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,2,278000.0,2025-02,0,0
+UM100709,2025-02-10,Telefon aksessuarlari,3,90000.0,0,Toshkent sh.,Telegram-bot,Karta,Doimiy,2,270000.0,2025-02,0,0
+UM100710,2025-02-11,Bolalar tovarlari,4,146000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,6,525600.0,2025-02,1,0
+UM100711,2025-02-12,Maishiy texnika,1,853000.0,0,Samarqand,Mobil ilova,Karta,Yangi,5,853000.0,2025-02,2,0
+UM100712,2025-02-12,Oshxona anjomlari,2,91000.0,0,Toshkent vil.,Veb-sayt,Karta,Doimiy,3,182000.0,2025-02,2,0
+UM100713,2025-02-12,Oshxona anjomlari,1,116000.0,0,Namangan,Mobil ilova,Karta,Yangi,2,116000.0,2025-02,2,0
+UM100715,2025-02-13,Maishiy texnika,3,1157000.0,20,Xorazm,Veb-sayt,Naqd,Doimiy,5,2776800.0,2025-02,3,0
+UM100714,2025-02-13,Go'zallik va parvarish,5,79000.0,5,Namangan,Telegram-bot,Karta,Doimiy,4,375200.0,2025-02,3,0
+UM100716,2025-02-17,Maishiy texnika,3,699000.0,15,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,1782400.0,2025-02,0,0
+UM100717,2025-02-18,Go'zallik va parvarish,1,103000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,3,103000.0,2025-02,1,0
+UM100718,2025-02-19,Kanselyariya,3,47000.0,5,Namangan,Mobil ilova,Karta,Yangi,4,134000.0,2025-02,2,0
+UM100719,2025-02-20,Bolalar tovarlari,4,184000.0,0,Xorazm,Mobil ilova,Naqd,Doimiy,3,736000.0,2025-02,3,0
+UM100720,2025-02-21,Oshxona anjomlari,3,195000.0,0,Namangan,Telegram-bot,Naqd,Yangi,3,585000.0,2025-02,4,0
+UM100721,2025-02-21,Go'zallik va parvarish,3,45000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,121500.0,2025-02,4,0
+UM100723,2025-02-23,Kanselyariya,1,32000.0,10,Qashqadaryo,Veb-sayt,Muddatli to'lov,Doimiy,5,28800.0,2025-02,6,1
+UM100722,2025-02-23,Go'zallik va parvarish,2,98000.0,0,Namangan,Mobil ilova,Karta,Yangi,5,196000.0,2025-02,6,1
+UM100726,2025-02-24,Go'zallik va parvarish,4,48000.0,15,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,5,163200.0,2025-02,0,0
+UM100725,2025-02-24,Bolalar tovarlari,4,183000.0,5,Surxondaryo,Veb-sayt,Karta,Yangi,2,695400.0,2025-02,0,0
+UM100724,2025-02-24,Telefon aksessuarlari,2,54000.0,5,Toshkent sh.,Veb-sayt,Naqd,Yangi,1,102600.0,2025-02,0,0
+UM100727,2025-02-24,Telefon aksessuarlari,5,123000.0,25,Qashqadaryo,Telegram-bot,Karta,Yangi,4,461200.0,2025-02,0,0
+UM100728,2025-02-24,Maishiy texnika,2,785000.0,20,Toshkent vil.,Veb-sayt,Naqd,Doimiy,4,1256000.0,2025-02,0,0
+UM100729,2025-02-25,Maishiy texnika,2,953000.0,5,Xorazm,Mobil ilova,Karta,Yangi,4,1810700.0,2025-02,1,0
+UM100731,2025-02-26,Go'zallik va parvarish,4,78000.0,20,Toshkent sh.,Telegram-bot,Karta,Doimiy,1,249600.0,2025-02,2,0
+UM100730,2025-02-26,Go'zallik va parvarish,2,41000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,73800.0,2025-02,2,0
+UM100732,2025-02-27,Telefon aksessuarlari,3,70000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,199500.0,2025-02,3,0
+UM100736,2025-02-28,Bolalar tovarlari,1,131000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,131000.0,2025-02,4,0
+UM100734,2025-02-28,Kanselyariya,4,18000.0,10,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,1,64800.0,2025-02,4,0
+UM100735,2025-02-28,Bolalar tovarlari,4,73000.0,25,Toshkent sh.,Telegram-bot,Naqd,Doimiy,1,219000.0,2025-02,4,0
+UM100733,2025-02-28,Telefon aksessuarlari,2,109000.0,0,Toshkent vil.,Mobil ilova,Karta,Yangi,5,218000.0,2025-02,4,0
+UM100739,2025-03-01,Kanselyariya,2,59000.0,0,Namangan,Telegram-bot,Naqd,Doimiy,1,118000.0,2025-03,5,1
+UM100737,2025-03-01,Telefon aksessuarlari,1,60000.0,0,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,60000.0,2025-03,5,1
+UM100738,2025-03-01,Kanselyariya,1,19000.0,5,Noma'lum,Mobil ilova,Karta,Doimiy,4,18000.0,2025-03,5,1
+UM100742,2025-03-02,Go'zallik va parvarish,6,76000.0,0,Toshkent vil.,Veb-sayt,Karta,Yangi,4,456000.0,2025-03,6,1
+UM100744,2025-03-02,Maishiy texnika,3,788000.0,10,Samarqand,Telegram-bot,Naqd,Doimiy,1,2127600.0,2025-03,6,1
+UM100741,2025-03-02,Go'zallik va parvarish,4,102000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,387600.0,2025-03,6,1
+UM100740,2025-03-02,Oshxona anjomlari,2,323000.0,5,Surxondaryo,Veb-sayt,Muddatli to'lov,Doimiy,4,613700.0,2025-03,6,1
+UM100743,2025-03-02,Telefon aksessuarlari,3,88000.0,10,Samarqand,Mobil ilova,Karta,Doimiy,4,237600.0,2025-03,6,1
+UM100745,2025-03-06,Telefon aksessuarlari,3,122000.0,5,Xorazm,Veb-sayt,Karta,Doimiy,3,347700.0,2025-03,3,0
+UM100746,2025-03-06,Kanselyariya,2,16000.0,20,Xorazm,Veb-sayt,Karta,Yangi,3,25600.0,2025-03,3,0
+UM100748,2025-03-07,Oshxona anjomlari,1,223000.0,5,Xorazm,Mobil ilova,Karta,Doimiy,2,211800.0,2025-03,4,0
+UM100747,2025-03-07,Bolalar tovarlari,4,65000.0,25,Samarqand,Mobil ilova,Muddatli to'lov,Yangi,4,195000.0,2025-03,4,0
+UM100752,2025-03-08,Bolalar tovarlari,2,159000.0,15,Toshkent sh.,Veb-sayt,Karta,Yangi,1,270300.0,2025-03,5,1
+UM100751,2025-03-08,Telefon aksessuarlari,3,41000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,104600.0,2025-03,5,1
+UM100749,2025-03-08,Bolalar tovarlari,3,193000.0,5,Namangan,Veb-sayt,Karta,Doimiy,1,550000.0,2025-03,5,1
+UM100750,2025-03-08,Oshxona anjomlari,1,171000.0,10,Qashqadaryo,Veb-sayt,Naqd,Doimiy,4,153900.0,2025-03,5,1
+UM100754,2025-03-09,Go'zallik va parvarish,2,62000.0,0,Samarqand,Mobil ilova,Naqd,Yangi,5,124000.0,2025-03,6,1
+UM100753,2025-03-09,Kanselyariya,3,17000.0,5,Toshkent vil.,Telegram-bot,Karta,Yangi,4,48400.0,2025-03,6,1
+UM100756,2025-03-09,Maishiy texnika,2,847000.0,15,Xorazm,Telegram-bot,Naqd,Doimiy,2,1439900.0,2025-03,6,1
+UM100755,2025-03-09,Go'zallik va parvarish,1,149000.0,5,Qashqadaryo,Veb-sayt,Naqd,Yangi,1,141600.0,2025-03,6,1
+UM100757,2025-03-10,Go'zallik va parvarish,2,61000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,2,122000.0,2025-03,0,0
+UM100759,2025-03-11,Kanselyariya,3,79000.0,0,Namangan,Veb-sayt,Karta,Doimiy,5,237000.0,2025-03,1,0
+UM100758,2025-03-11,Bolalar tovarlari,2,358000.0,5,Samarqand,Veb-sayt,Naqd,Doimiy,1,680200.0,2025-03,1,0
+UM100760,2025-03-12,Go'zallik va parvarish,3,72000.0,0,Surxondaryo,Mobil ilova,Muddatli to'lov,Yangi,1,216000.0,2025-03,2,0
+UM100761,2025-03-14,Kanselyariya,4,14000.0,20,Toshkent vil.,Veb-sayt,Naqd,Yangi,4,44800.0,2025-03,4,0
+UM100762,2025-03-14,Telefon aksessuarlari,1,142000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,3,142000.0,2025-03,4,0
+UM100763,2025-03-16,Bolalar tovarlari,2,333000.0,25,Surxondaryo,Mobil ilova,Karta,Doimiy,4,499500.0,2025-03,6,1
+UM100764,2025-03-18,Maishiy texnika,3,1303000.0,0,Surxondaryo,Telegram-bot,Karta,Yangi,2,3909000.0,2025-03,1,0
+UM100765,2025-03-20,Go'zallik va parvarish,4,69000.0,15,Qashqadaryo,Telegram-bot,Karta,Doimiy,6,234600.0,2025-03,3,0
+UM100767,2025-03-20,Oshxona anjomlari,1,121000.0,0,Toshkent vil.,Veb-sayt,Karta,Doimiy,5,121000.0,2025-03,3,0
+UM100766,2025-03-20,Telefon aksessuarlari,2,59000.0,0,Toshkent vil.,Veb-sayt,Naqd,Doimiy,6,118000.0,2025-03,3,0
+UM100768,2025-03-21,Bolalar tovarlari,3,304000.0,15,Xorazm,Mobil ilova,Karta,Yangi,3,775200.0,2025-03,4,0
+UM100769,2025-03-22,Oshxona anjomlari,3,101000.0,5,Surxondaryo,Mobil ilova,Karta,Doimiy,2,287800.0,2025-03,5,1
+UM100770,2025-03-22,Telefon aksessuarlari,4,36000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,144000.0,2025-03,5,1
+UM100772,2025-03-23,Go'zallik va parvarish,4,87000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,330600.0,2025-03,6,1
+UM100774,2025-03-23,Go'zallik va parvarish,2,43000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,3,86000.0,2025-03,6,1
+UM100771,2025-03-23,Telefon aksessuarlari,1,150000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,1,150000.0,2025-03,6,1
+UM100773,2025-03-23,Go'zallik va parvarish,2,61000.0,15,Toshkent vil.,Mobil ilova,Naqd,Yangi,3,103700.0,2025-03,6,1
+UM100776,2025-03-24,Maishiy texnika,1,1385000.0,10,Samarqand,Mobil ilova,Karta,Doimiy,4,1246500.0,2025-03,0,0
+UM100777,2025-03-24,Kanselyariya,1,52000.0,0,Toshkent vil.,Veb-sayt,Karta,Yangi,6,52000.0,2025-03,0,0
+UM100775,2025-03-24,Telefon aksessuarlari,1,102000.0,10,Samarqand,Mobil ilova,Naqd,Doimiy,3,91800.0,2025-03,0,0
+UM100779,2025-03-25,Bolalar tovarlari,2,124000.0,20,Samarqand,Mobil ilova,Naqd,Doimiy,3,198400.0,2025-03,1,0
+UM100780,2025-03-25,Bolalar tovarlari,4,253000.0,25,Toshkent vil.,Telegram-bot,Naqd,Yangi,5,759000.0,2025-03,1,0
+UM100781,2025-03-25,Go'zallik va parvarish,3,68000.0,10,Samarqand,Mobil ilova,Naqd,Doimiy,5,183600.0,2025-03,1,0
+UM100778,2025-03-25,Go'zallik va parvarish,2,77000.0,15,Toshkent vil.,Mobil ilova,Karta,Doimiy,5,130900.0,2025-03,1,0
+UM100783,2025-03-26,Oshxona anjomlari,1,133000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,113000.0,2025-03,2,0
+UM100782,2025-03-26,Oshxona anjomlari,2,231000.0,25,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,3,346500.0,2025-03,2,0
+UM100788,2025-03-27,Telefon aksessuarlari,7,80000.0,15,Surxondaryo,Telegram-bot,Karta,Doimiy,4,476000.0,2025-03,3,0
+UM100784,2025-03-27,Telefon aksessuarlari,3,174000.0,20,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,1,417600.0,2025-03,3,0
+UM100786,2025-03-27,Kanselyariya,2,53000.0,10,Surxondaryo,Mobil ilova,Karta,Doimiy,5,95400.0,2025-03,3,0
+UM100787,2025-03-27,Bolalar tovarlari,3,328000.0,10,Samarqand,Mobil ilova,Naqd,Yangi,2,885600.0,2025-03,3,0
+UM100785,2025-03-27,Bolalar tovarlari,2,151000.0,0,Surxondaryo,Mobil ilova,Naqd,Doimiy,3,302000.0,2025-03,3,0
+UM100790,2025-03-29,Oshxona anjomlari,5,287000.0,10,Namangan,Mobil ilova,Karta,Yangi,1,1291500.0,2025-03,5,1
+UM100792,2025-03-29,Telefon aksessuarlari,2,110000.0,0,Surxondaryo,Veb-sayt,Karta,Doimiy,5,220000.0,2025-03,5,1
+UM100791,2025-03-29,Bolalar tovarlari,2,222000.0,0,Samarqand,Veb-sayt,Naqd,Doimiy,1,444000.0,2025-03,5,1
+UM100789,2025-03-29,Oshxona anjomlari,1,143000.0,10,Qashqadaryo,Veb-sayt,Muddatli to'lov,Yangi,4,128700.0,2025-03,5,1
+UM100793,2025-03-30,Go'zallik va parvarish,2,188000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,357200.0,2025-03,6,1
+UM100795,2025-03-31,Go'zallik va parvarish,1,62000.0,15,Surxondaryo,Mobil ilova,Karta,Doimiy,2,52700.0,2025-03,0,0
+UM100798,2025-03-31,Telefon aksessuarlari,4,100000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,380000.0,2025-03,0,0
+UM100797,2025-03-31,Oshxona anjomlari,1,137000.0,10,Namangan,Telegram-bot,Karta,Doimiy,3,123300.0,2025-03,0,0
+UM100794,2025-03-31,Telefon aksessuarlari,1,46000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,46000.0,2025-03,0,0
+UM100796,2025-03-31,Bolalar tovarlari,3,135000.0,0,Qashqadaryo,Telegram-bot,Muddatli to'lov,Doimiy,2,405000.0,2025-03,0,0
+UM100799,2025-04-01,Oshxona anjomlari,8,258000.0,25,Toshkent sh.,Mobil ilova,Karta,Yangi,4,1548000.0,2025-04,1,0
+UM100802,2025-04-02,Telefon aksessuarlari,3,124000.0,25,Toshkent vil.,Veb-sayt,Karta,Yangi,5,279000.0,2025-04,2,0
+UM100801,2025-04-02,Oshxona anjomlari,1,160000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,2,160000.0,2025-04,2,0
+UM100800,2025-04-02,Go'zallik va parvarish,3,58000.0,25,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,130500.0,2025-04,2,0
+UM100804,2025-04-03,Bolalar tovarlari,4,130000.0,0,Namangan,Telegram-bot,Karta,Doimiy,4,520000.0,2025-04,3,0
+UM100805,2025-04-03,Go'zallik va parvarish,3,122000.0,0,Xorazm,Veb-sayt,Naqd,Doimiy,3,366000.0,2025-04,3,0
+UM100803,2025-04-03,Telefon aksessuarlari,1,60000.0,5,Xorazm,Veb-sayt,Muddatli to'lov,Doimiy,4,57000.0,2025-04,3,0
+UM100806,2025-04-04,Go'zallik va parvarish,5,120000.0,15,Samarqand,Veb-sayt,Naqd,Yangi,3,510000.0,2025-04,4,0
+UM100807,2025-04-05,Maishiy texnika,2,815000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,1548500.0,2025-04,5,1
+UM100809,2025-04-06,Telefon aksessuarlari,1,102000.0,10,Xorazm,Mobil ilova,Karta,Yangi,3,91800.0,2025-04,6,1
+UM100808,2025-04-06,Oshxona anjomlari,5,179000.0,10,Toshkent sh.,Mobil ilova,Naqd,Doimiy,2,805500.0,2025-04,6,1
+UM100810,2025-04-06,Bolalar tovarlari,4,130000.0,15,Toshkent vil.,Mobil ilova,Karta,Yangi,4,442000.0,2025-04,6,1
+UM100811,2025-04-07,Go'zallik va parvarish,1,97000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,3,92200.0,2025-04,0,0
+UM100812,2025-04-07,Bolalar tovarlari,1,299000.0,0,Xorazm,Mobil ilova,Muddatli to'lov,Yangi,4,299000.0,2025-04,0,0
+UM100813,2025-04-07,Go'zallik va parvarish,6,96000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,2,518400.0,2025-04,0,0
+UM100815,2025-04-09,Telefon aksessuarlari,2,42000.0,20,Toshkent sh.,Mobil ilova,Naqd,Yangi,1,67200.0,2025-04,2,0
+UM100816,2025-04-09,Bolalar tovarlari,2,93000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,3,186000.0,2025-04,2,0
+UM100814,2025-04-09,Oshxona anjomlari,3,91000.0,0,Samarqand,Mobil ilova,Naqd,Doimiy,5,273000.0,2025-04,2,0
+UM100817,2025-04-11,Oshxona anjomlari,3,129000.0,0,Xorazm,Mobil ilova,Naqd,Doimiy,3,387000.0,2025-04,4,0
+UM100818,2025-04-12,Maishiy texnika,1,1293000.0,5,Samarqand,Telegram-bot,Karta,Doimiy,5,1228400.0,2025-04,5,1
+UM100819,2025-04-12,Bolalar tovarlari,2,153000.0,5,Xorazm,Mobil ilova,Naqd,Doimiy,5,290700.0,2025-04,5,1
+UM100820,2025-04-13,Go'zallik va parvarish,2,51000.0,10,Namangan,Veb-sayt,Karta,Doimiy,3,91800.0,2025-04,6,1
+UM100821,2025-04-13,Telefon aksessuarlari,5,78000.0,25,Xorazm,Mobil ilova,Karta,Doimiy,6,292500.0,2025-04,6,1
+UM100824,2025-04-14,Telefon aksessuarlari,2,136000.0,0,Xorazm,Veb-sayt,Karta,Yangi,5,272000.0,2025-04,0,0
+UM100825,2025-04-14,Maishiy texnika,1,1509000.0,10,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,1358100.0,2025-04,0,0
+UM100822,2025-04-14,Oshxona anjomlari,2,285000.0,10,Namangan,Telegram-bot,Naqd,Yangi,4,513000.0,2025-04,0,0
+UM100823,2025-04-14,Kanselyariya,1,28000.0,0,Surxondaryo,Mobil ilova,Muddatli to'lov,Doimiy,5,28000.0,2025-04,0,0
+UM100826,2025-04-15,Telefon aksessuarlari,4,101000.0,10,Qashqadaryo,Mobil ilova,Naqd,Doimiy,5,363600.0,2025-04,1,0
+UM100831,2025-04-15,Kanselyariya,4,35000.0,20,Qashqadaryo,Mobil ilova,Muddatli to'lov,Doimiy,3,112000.0,2025-04,1,0
+UM100827,2025-04-15,Bolalar tovarlari,1,180000.0,10,Toshkent sh.,Veb-sayt,Naqd,Yangi,3,162000.0,2025-04,1,0
+UM100829,2025-04-15,Go'zallik va parvarish,1,57000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,3,54200.0,2025-04,1,0
+UM100828,2025-04-15,Maishiy texnika,1,716000.0,10,Surxondaryo,Veb-sayt,Karta,Yangi,4,644400.0,2025-04,1,0
+UM100830,2025-04-15,Maishiy texnika,1,1128000.0,0,Toshkent vil.,Mobil ilova,Naqd,Yangi,2,1128000.0,2025-04,1,0
+UM100833,2025-04-17,Kanselyariya,3,39000.0,5,Xorazm,Veb-sayt,Muddatli to'lov,Yangi,2,111200.0,2025-04,3,0
+UM100832,2025-04-17,Oshxona anjomlari,1,153000.0,25,Namangan,Mobil ilova,Karta,Doimiy,2,114800.0,2025-04,3,0
+UM100835,2025-04-20,Telefon aksessuarlari,1,71000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,71000.0,2025-04,6,1
+UM100834,2025-04-20,Kanselyariya,2,22000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,4,44000.0,2025-04,6,1
+UM100837,2025-04-21,Go'zallik va parvarish,3,60000.0,15,Surxondaryo,Mobil ilova,Naqd,Doimiy,3,153000.0,2025-04,0,0
+UM100838,2025-04-21,Telefon aksessuarlari,3,152000.0,20,Toshkent sh.,Mobil ilova,Karta,Yangi,4,364800.0,2025-04,0,0
+UM100836,2025-04-21,Kanselyariya,4,19000.0,0,Samarqand,Mobil ilova,Naqd,Doimiy,2,76000.0,2025-04,0,0
+UM100840,2025-04-23,Telefon aksessuarlari,3,74000.0,0,Toshkent vil.,Mobil ilova,Naqd,Doimiy,2,222000.0,2025-04,2,0
+UM100841,2025-04-23,Bolalar tovarlari,5,222000.0,5,Samarqand,Mobil ilova,Karta,Doimiy,4,1054500.0,2025-04,2,0
+UM100839,2025-04-23,Go'zallik va parvarish,3,64000.0,25,Namangan,Mobil ilova,Karta,Doimiy,2,144000.0,2025-04,2,0
+UM100842,2025-04-24,Telefon aksessuarlari,3,85000.0,25,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,191200.0,2025-04,3,0
+UM100844,2025-04-25,Kanselyariya,5,25000.0,10,Namangan,Veb-sayt,Karta,Yangi,2,112500.0,2025-04,4,0
+UM100843,2025-04-25,Go'zallik va parvarish,3,110000.0,5,Noma'lum,Telegram-bot,Naqd,Doimiy,4,313500.0,2025-04,4,0
+UM100845,2025-04-26,Oshxona anjomlari,5,187000.0,25,Toshkent sh.,Mobil ilova,Karta,Yangi,3,701200.0,2025-04,5,1
+UM100847,2025-04-27,Go'zallik va parvarish,3,101000.0,25,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,4,227200.0,2025-04,6,1
+UM100848,2025-04-27,Kanselyariya,1,49000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,5,49000.0,2025-04,6,1
+UM100851,2025-04-28,Go'zallik va parvarish,4,37000.0,15,Xorazm,Veb-sayt,Karta,Yangi,4,125800.0,2025-04,0,0
+UM100850,2025-04-28,Kanselyariya,3,73000.0,25,Xorazm,Veb-sayt,Karta,Yangi,6,164200.0,2025-04,0,0
+UM100849,2025-04-28,Go'zallik va parvarish,2,105000.0,0,Toshkent vil.,Mobil ilova,Naqd,Doimiy,5,210000.0,2025-04,0,0
+UM100852,2025-04-30,Go'zallik va parvarish,1,99000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,84200.0,2025-04,2,0
+UM100853,2025-05-01,Go'zallik va parvarish,4,65000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,3,260000.0,2025-05,3,0
+UM100855,2025-05-02,Go'zallik va parvarish,1,54000.0,0,Toshkent sh.,Mobil ilova,Naqd,Yangi,4,54000.0,2025-05,4,0
+UM100856,2025-05-02,Telefon aksessuarlari,2,83000.0,5,Surxondaryo,Veb-sayt,Karta,Doimiy,3,157700.0,2025-05,4,0
+UM100854,2025-05-02,Kanselyariya,2,37000.0,5,Xorazm,Mobil ilova,Karta,Yangi,2,70300.0,2025-05,4,0
+UM100857,2025-05-03,Kanselyariya,4,33000.0,10,Qashqadaryo,Telegram-bot,Muddatli to'lov,Doimiy,4,118800.0,2025-05,5,1
+UM100860,2025-05-05,Telefon aksessuarlari,3,209000.0,0,Xorazm,Mobil ilova,Karta,Doimiy,3,627000.0,2025-05,0,0
+UM100858,2025-05-05,Go'zallik va parvarish,4,42000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,3,168000.0,2025-05,0,0
+UM100859,2025-05-05,Maishiy texnika,2,1463000.0,15,Namangan,Veb-sayt,Karta,Yangi,3,2487100.0,2025-05,0,0
+UM100862,2025-05-06,Telefon aksessuarlari,3,40000.0,25,Namangan,Veb-sayt,Naqd,Doimiy,2,90000.0,2025-05,1,0
+UM100861,2025-05-06,Go'zallik va parvarish,4,73000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,3,277400.0,2025-05,1,0
+UM100863,2025-05-07,Telefon aksessuarlari,3,73000.0,5,Namangan,Veb-sayt,Muddatli to'lov,Yangi,4,208000.0,2025-05,2,0
+UM100864,2025-05-07,Telefon aksessuarlari,3,68000.0,25,Samarqand,Mobil ilova,Karta,Doimiy,5,153000.0,2025-05,2,0
+UM100866,2025-05-08,Telefon aksessuarlari,5,138000.0,20,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,552000.0,2025-05,3,0
+UM100865,2025-05-08,Go'zallik va parvarish,1,125000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,125000.0,2025-05,3,0
+UM100869,2025-05-09,Bolalar tovarlari,1,407000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,2,407000.0,2025-05,4,0
+UM100868,2025-05-09,Go'zallik va parvarish,3,134000.0,0,Qashqadaryo,Telegram-bot,Muddatli to'lov,Yangi,6,402000.0,2025-05,4,0
+UM100867,2025-05-09,Telefon aksessuarlari,1,183000.0,0,Qashqadaryo,Mobil ilova,Muddatli to'lov,Doimiy,5,183000.0,2025-05,4,0
+UM100871,2025-05-10,Maishiy texnika,1,972000.0,10,Toshkent sh.,Telegram-bot,Karta,Doimiy,1,874800.0,2025-05,5,1
+UM100872,2025-05-10,Telefon aksessuarlari,1,40000.0,10,Namangan,Mobil ilova,Naqd,Yangi,6,36000.0,2025-05,5,1
+UM100870,2025-05-10,Bolalar tovarlari,3,92000.0,0,Surxondaryo,Mobil ilova,Karta,Doimiy,2,276000.0,2025-05,5,1
+UM100874,2025-05-12,Oshxona anjomlari,5,277000.0,25,Namangan,Mobil ilova,Karta,Yangi,5,1038800.0,2025-05,0,0
+UM100873,2025-05-12,Go'zallik va parvarish,1,57000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,6,57000.0,2025-05,0,0
+UM100878,2025-05-13,Go'zallik va parvarish,3,125000.0,25,Samarqand,Veb-sayt,Karta,Doimiy,4,281200.0,2025-05,1,0
+UM100877,2025-05-13,Maishiy texnika,1,1277000.0,10,Xorazm,Mobil ilova,Karta,Doimiy,5,1149300.0,2025-05,1,0
+UM100876,2025-05-13,Bolalar tovarlari,2,237000.0,0,Xorazm,Veb-sayt,Karta,Yangi,4,474000.0,2025-05,1,0
+UM100875,2025-05-13,Kanselyariya,1,28000.0,0,Samarqand,Mobil ilova,Naqd,Doimiy,6,28000.0,2025-05,1,0
+UM100879,2025-05-14,Bolalar tovarlari,2,83000.0,0,Qashqadaryo,Telegram-bot,Karta,Yangi,4,166000.0,2025-05,2,0
+UM100880,2025-05-14,Bolalar tovarlari,5,305000.0,25,Namangan,Mobil ilova,Karta,Yangi,2,1143800.0,2025-05,2,0
+UM100881,2025-05-17,Maishiy texnika,2,1084000.0,0,Toshkent vil.,Telegram-bot,Karta,Yangi,3,2168000.0,2025-05,5,1
+UM100882,2025-05-18,Oshxona anjomlari,1,228000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,205200.0,2025-05,6,1
+UM100883,2025-05-20,Kanselyariya,2,32000.0,0,Surxondaryo,Telegram-bot,Muddatli to'lov,Doimiy,6,64000.0,2025-05,1,0
+UM100884,2025-05-20,Go'zallik va parvarish,1,56000.0,0,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,4,56000.0,2025-05,1,0
+UM100886,2025-05-21,Oshxona anjomlari,2,258000.0,10,Qashqadaryo,Veb-sayt,Naqd,Yangi,1,464400.0,2025-05,2,0
+UM100888,2025-05-21,Telefon aksessuarlari,1,122000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,122000.0,2025-05,2,0
+UM100885,2025-05-21,Maishiy texnika,2,782000.0,15,Surxondaryo,Mobil ilova,Karta,Doimiy,1,1329400.0,2025-05,2,0
+UM100887,2025-05-21,Go'zallik va parvarish,2,81000.0,10,Qashqadaryo,Mobil ilova,Muddatli to'lov,Yangi,5,145800.0,2025-05,2,0
+UM100889,2025-05-21,Bolalar tovarlari,1,63000.0,5,Namangan,Veb-sayt,Karta,Doimiy,5,59800.0,2025-05,2,0
+UM100890,2025-05-23,Bolalar tovarlari,2,176000.0,5,Toshkent sh.,Mobil ilova,Naqd,Yangi,2,334400.0,2025-05,4,0
+UM100892,2025-05-24,Bolalar tovarlari,3,158000.0,10,Samarqand,Mobil ilova,Karta,Doimiy,5,426600.0,2025-05,5,1
+UM100891,2025-05-24,Telefon aksessuarlari,1,215000.0,15,Namangan,Veb-sayt,Muddatli to'lov,Yangi,5,182800.0,2025-05,5,1
+UM100893,2025-05-24,Go'zallik va parvarish,3,53000.0,5,Toshkent vil.,Veb-sayt,Karta,Doimiy,6,151000.0,2025-05,5,1
+UM100895,2025-05-25,Telefon aksessuarlari,5,47000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,6,235000.0,2025-05,6,1
+UM100896,2025-05-26,Telefon aksessuarlari,5,158000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,3,711000.0,2025-05,0,0
+UM100897,2025-05-27,Kanselyariya,5,25000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,112500.0,2025-05,1,0
+UM100898,2025-05-27,Bolalar tovarlari,3,128000.0,10,Toshkent sh.,Veb-sayt,Naqd,Yangi,3,345600.0,2025-05,1,0
+UM100899,2025-05-28,Bolalar tovarlari,2,101000.0,25,Qashqadaryo,Mobil ilova,Karta,Doimiy,3,151500.0,2025-05,2,0
+UM100900,2025-05-28,Telefon aksessuarlari,2,36000.0,0,Surxondaryo,Telegram-bot,Naqd,Yangi,6,72000.0,2025-05,2,0
+UM100902,2025-05-30,Kanselyariya,2,49000.0,5,Qashqadaryo,Veb-sayt,Naqd,Doimiy,4,93100.0,2025-05,4,0
+UM100901,2025-05-30,Kanselyariya,1,53000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,2,53000.0,2025-05,4,0
+UM100904,2025-06-01,Go'zallik va parvarish,6,85000.0,5,Surxondaryo,Telegram-bot,Karta,Doimiy,4,484500.0,2025-06,6,1
+UM100903,2025-06-01,Telefon aksessuarlari,6,104000.0,20,Qashqadaryo,Telegram-bot,Muddatli to'lov,Yangi,4,499200.0,2025-06,6,1
+UM100906,2025-06-03,Kanselyariya,8,27000.0,20,Qashqadaryo,Mobil ilova,Karta,Yangi,5,172800.0,2025-06,1,0
+UM100905,2025-06-03,Maishiy texnika,4,826000.0,25,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,4,2478000.0,2025-06,1,0
+UM100907,2025-06-05,Bolalar tovarlari,5,132000.0,20,Qashqadaryo,Mobil ilova,Karta,Yangi,3,528000.0,2025-06,3,0
+UM100908,2025-06-05,Telefon aksessuarlari,2,58000.0,0,Namangan,Mobil ilova,Karta,Doimiy,2,116000.0,2025-06,3,0
+UM100910,2025-06-06,Oshxona anjomlari,1,357000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,357000.0,2025-06,4,0
+UM100909,2025-06-06,Go'zallik va parvarish,3,72000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,3,216000.0,2025-06,4,0
+UM100911,2025-06-06,Kanselyariya,2,34000.0,25,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,51000.0,2025-06,4,0
+UM100913,2025-06-07,Bolalar tovarlari,1,108000.0,25,Toshkent sh.,Veb-sayt,Karta,Yangi,3,81000.0,2025-06,5,1
+UM100912,2025-06-07,Go'zallik va parvarish,5,47000.0,15,Xorazm,Veb-sayt,Karta,Doimiy,5,199800.0,2025-06,5,1
+UM100914,2025-06-08,Bolalar tovarlari,6,153000.0,15,Namangan,Veb-sayt,Muddatli to'lov,Doimiy,4,780300.0,2025-06,6,1
+UM100915,2025-06-09,Bolalar tovarlari,4,298000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,4,1192000.0,2025-06,0,0
+UM100918,2025-06-10,Telefon aksessuarlari,2,169000.0,0,Toshkent vil.,Veb-sayt,Karta,Yangi,4,338000.0,2025-06,1,0
+UM100917,2025-06-10,Go'zallik va parvarish,3,71000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,4,213000.0,2025-06,1,0
+UM100916,2025-06-10,Go'zallik va parvarish,3,55000.0,15,Xorazm,Telegram-bot,Karta,Doimiy,1,140200.0,2025-06,1,0
+UM100919,2025-06-11,Maishiy texnika,2,951000.0,0,Samarqand,Mobil ilova,Naqd,Doimiy,4,1902000.0,2025-06,2,0
+UM100920,2025-06-12,Go'zallik va parvarish,1,126000.0,0,Samarqand,Mobil ilova,Naqd,Doimiy,4,126000.0,2025-06,3,0
+UM100922,2025-06-12,Kanselyariya,3,34000.0,25,Samarqand,Mobil ilova,Karta,Yangi,3,76500.0,2025-06,3,0
+UM100923,2025-06-12,Maishiy texnika,2,1303000.0,10,Toshkent vil.,Veb-sayt,Karta,Doimiy,2,2345400.0,2025-06,3,0
+UM100921,2025-06-12,Bolalar tovarlari,3,269000.0,15,Toshkent sh.,Veb-sayt,Naqd,Doimiy,3,686000.0,2025-06,3,0
+UM100924,2025-06-14,Bolalar tovarlari,3,254000.0,20,Namangan,Veb-sayt,Karta,Yangi,2,609600.0,2025-06,5,1
+UM100925,2025-06-14,Telefon aksessuarlari,3,49000.0,0,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,147000.0,2025-06,5,1
+UM100926,2025-06-15,Telefon aksessuarlari,1,117000.0,5,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,111200.0,2025-06,6,1
+UM100927,2025-06-16,Bolalar tovarlari,1,200000.0,10,Samarqand,Telegram-bot,Karta,Doimiy,2,180000.0,2025-06,0,0
+UM100928,2025-06-17,Oshxona anjomlari,3,127000.0,15,Qashqadaryo,Veb-sayt,Karta,Doimiy,5,323800.0,2025-06,1,0
+UM100929,2025-06-17,Bolalar tovarlari,2,124000.0,25,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,186000.0,2025-06,1,0
+UM100931,2025-06-17,Bolalar tovarlari,2,120000.0,0,Namangan,Telegram-bot,Karta,Doimiy,3,240000.0,2025-06,1,0
+UM100930,2025-06-17,Kanselyariya,2,37000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,6,74000.0,2025-06,1,0
+UM100933,2025-06-18,Maishiy texnika,2,615000.0,5,Toshkent vil.,Veb-sayt,Karta,Doimiy,2,1168500.0,2025-06,2,0
+UM100932,2025-06-18,Oshxona anjomlari,2,435000.0,10,Toshkent sh.,Veb-sayt,Naqd,Yangi,4,783000.0,2025-06,2,0
+UM100934,2025-06-18,Bolalar tovarlari,3,267000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,680800.0,2025-06,2,0
+UM100937,2025-06-19,Go'zallik va parvarish,2,125000.0,0,Qashqadaryo,Mobil ilova,Naqd,Doimiy,2,250000.0,2025-06,3,0
+UM100938,2025-06-19,Go'zallik va parvarish,1,52000.0,15,Samarqand,Mobil ilova,Karta,Doimiy,4,44200.0,2025-06,3,0
+UM100936,2025-06-19,Oshxona anjomlari,4,514000.0,0,Toshkent vil.,Veb-sayt,Naqd,Doimiy,4,2056000.0,2025-06,3,0
+UM100935,2025-06-19,Go'zallik va parvarish,3,57000.0,20,Qashqadaryo,Telegram-bot,Karta,Yangi,4,136800.0,2025-06,3,0
+UM100940,2025-06-20,Telefon aksessuarlari,2,76000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,2,129200.0,2025-06,4,0
+UM100939,2025-06-20,Maishiy texnika,1,1508000.0,5,Toshkent sh.,Mobil ilova,Muddatli to'lov,Yangi,1,1432600.0,2025-06,4,0
+UM100941,2025-06-21,Oshxona anjomlari,3,239000.0,10,Xorazm,Veb-sayt,Karta,Doimiy,5,645300.0,2025-06,5,1
+UM100942,2025-06-21,Maishiy texnika,3,1510000.0,0,Namangan,Telegram-bot,Muddatli to'lov,Yangi,4,4530000.0,2025-06,5,1
+UM100943,2025-06-21,Telefon aksessuarlari,1,88000.0,15,Surxondaryo,Mobil ilova,Muddatli to'lov,Doimiy,2,74800.0,2025-06,5,1
+UM100945,2025-06-22,Go'zallik va parvarish,2,88000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,149600.0,2025-06,6,1
+UM100946,2025-06-22,Telefon aksessuarlari,3,29000.0,10,Samarqand,Mobil ilova,Muddatli to'lov,Yangi,2,78300.0,2025-06,6,1
+UM100944,2025-06-22,Go'zallik va parvarish,1,176000.0,20,Noma'lum,Telegram-bot,Muddatli to'lov,Yangi,1,140800.0,2025-06,6,1
+UM100948,2025-06-23,Oshxona anjomlari,3,378000.0,5,Toshkent vil.,Telegram-bot,Naqd,Doimiy,4,1077300.0,2025-06,0,0
+UM100947,2025-06-23,Bolalar tovarlari,1,372000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,316200.0,2025-06,0,0
+UM100949,2025-06-23,Telefon aksessuarlari,2,95000.0,10,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,1,171000.0,2025-06,0,0
+UM100951,2025-06-24,Kanselyariya,4,43000.0,10,Toshkent sh.,Mobil ilova,Naqd,Yangi,2,154800.0,2025-06,1,0
+UM100950,2025-06-24,Bolalar tovarlari,4,246000.0,20,Toshkent sh.,Telegram-bot,Karta,Yangi,2,787200.0,2025-06,1,0
+UM100953,2025-06-25,Kanselyariya,2,26000.0,0,Surxondaryo,Mobil ilova,Karta,Yangi,2,52000.0,2025-06,2,0
+UM100952,2025-06-25,Oshxona anjomlari,3,92000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,1,248400.0,2025-06,2,0
+UM100956,2025-06-26,Oshxona anjomlari,2,181000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,362000.0,2025-06,3,0
+UM100954,2025-06-26,Kanselyariya,2,15000.0,20,Namangan,Veb-sayt,Naqd,Yangi,4,24000.0,2025-06,3,0
+UM100955,2025-06-26,Telefon aksessuarlari,3,34000.0,25,Samarqand,Mobil ilova,Karta,Yangi,4,76500.0,2025-06,3,0
+UM100957,2025-06-27,Oshxona anjomlari,1,215000.0,0,Surxondaryo,Veb-sayt,Naqd,Doimiy,2,215000.0,2025-06,4,0
+UM100959,2025-06-28,Go'zallik va parvarish,3,93000.0,25,Samarqand,Mobil ilova,Naqd,Yangi,5,209200.0,2025-06,5,1
+UM100958,2025-06-28,Telefon aksessuarlari,4,66000.0,10,Surxondaryo,Telegram-bot,Karta,Doimiy,3,237600.0,2025-06,5,1
+UM100960,2025-06-29,Telefon aksessuarlari,2,162000.0,10,Surxondaryo,Mobil ilova,Muddatli to'lov,Yangi,6,291600.0,2025-06,6,1
+UM100961,2025-06-29,Maishiy texnika,1,715000.0,0,Toshkent sh.,Telegram-bot,Naqd,Doimiy,4,715000.0,2025-06,6,1
+UM100962,2025-06-30,Kanselyariya,1,14000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,4,14000.0,2025-06,0,0
+UM100967,2025-06-30,Telefon aksessuarlari,3,103000.0,10,Qashqadaryo,Veb-sayt,Karta,Yangi,4,278100.0,2025-06,0,0
+UM100966,2025-06-30,Kanselyariya,2,40000.0,0,Toshkent sh.,Mobil ilova,Naqd,Yangi,1,80000.0,2025-06,0,0
+UM100965,2025-06-30,Go'zallik va parvarish,4,76000.0,0,Samarqand,Mobil ilova,Naqd,Yangi,2,304000.0,2025-06,0,0
+UM100964,2025-06-30,Go'zallik va parvarish,2,72000.0,10,Toshkent vil.,Mobil ilova,Muddatli to'lov,Yangi,5,129600.0,2025-06,0,0
+UM100968,2025-07-01,Telefon aksessuarlari,2,38000.0,0,Toshkent sh.,Telegram-bot,Muddatli to'lov,Yangi,2,76000.0,2025-07,1,0
+UM100969,2025-07-01,Oshxona anjomlari,3,145000.0,25,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,326200.0,2025-07,1,0
+UM100970,2025-07-01,Go'zallik va parvarish,4,60000.0,15,Samarqand,Mobil ilova,Karta,Yangi,3,204000.0,2025-07,1,0
+UM100972,2025-07-02,Maishiy texnika,1,1076000.0,20,Xorazm,Mobil ilova,Naqd,Doimiy,2,860800.0,2025-07,2,0
+UM100971,2025-07-02,Go'zallik va parvarish,2,58000.0,0,Namangan,Veb-sayt,Karta,Doimiy,4,116000.0,2025-07,2,0
+UM100973,2025-07-03,Telefon aksessuarlari,2,216000.0,5,Toshkent vil.,Mobil ilova,Karta,Yangi,4,410400.0,2025-07,3,0
+UM100974,2025-07-03,Bolalar tovarlari,5,127000.0,25,Xorazm,Veb-sayt,Karta,Yangi,3,476200.0,2025-07,3,0
+UM100975,2025-07-04,Oshxona anjomlari,2,272000.0,20,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,4,435200.0,2025-07,4,0
+UM100976,2025-07-04,Kanselyariya,1,25000.0,5,Surxondaryo,Mobil ilova,Karta,Yangi,1,23800.0,2025-07,4,0
+UM100977,2025-07-06,Maishiy texnika,2,750000.0,5,Toshkent vil.,Veb-sayt,Karta,Doimiy,4,1425000.0,2025-07,6,1
+UM100978,2025-07-06,Bolalar tovarlari,1,139000.0,10,Xorazm,Telegram-bot,Naqd,Doimiy,4,125100.0,2025-07,6,1
+UM100980,2025-07-07,Bolalar tovarlari,4,182000.0,25,Toshkent sh.,Telegram-bot,Karta,Yangi,1,546000.0,2025-07,0,0
+UM100979,2025-07-07,Telefon aksessuarlari,2,80000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,160000.0,2025-07,0,0
+UM100981,2025-07-08,Maishiy texnika,3,1392000.0,10,Namangan,Mobil ilova,Naqd,Yangi,4,3758400.0,2025-07,1,0
+UM100982,2025-07-08,Go'zallik va parvarish,3,75000.0,0,Xorazm,Mobil ilova,Naqd,Doimiy,3,225000.0,2025-07,1,0
+UM100984,2025-07-10,Bolalar tovarlari,3,130000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,3,370500.0,2025-07,3,0
+UM100983,2025-07-10,Bolalar tovarlari,1,285000.0,10,Qashqadaryo,Veb-sayt,Karta,Yangi,4,256500.0,2025-07,3,0
+UM100985,2025-07-11,Bolalar tovarlari,2,232000.0,0,Qashqadaryo,Veb-sayt,Karta,Doimiy,3,464000.0,2025-07,4,0
+UM100986,2025-07-12,Telefon aksessuarlari,1,52000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,3,52000.0,2025-07,5,1
+UM100987,2025-07-13,Telefon aksessuarlari,4,62000.0,10,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,4,223200.0,2025-07,6,1
+UM100988,2025-07-13,Oshxona anjomlari,2,90000.0,0,Toshkent vil.,Telegram-bot,Naqd,Yangi,4,180000.0,2025-07,6,1
+UM100989,2025-07-14,Telefon aksessuarlari,3,98000.0,0,Qashqadaryo,Telegram-bot,Karta,Doimiy,1,294000.0,2025-07,0,0
+UM100990,2025-07-14,Telefon aksessuarlari,2,90000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,2,162000.0,2025-07,0,0
+UM100991,2025-07-15,Telefon aksessuarlari,5,87000.0,25,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,326200.0,2025-07,1,0
+UM100993,2025-07-16,Bolalar tovarlari,2,143000.0,0,Xorazm,Veb-sayt,Naqd,Doimiy,1,286000.0,2025-07,2,0
+UM100992,2025-07-16,Maishiy texnika,4,994000.0,20,Samarqand,Veb-sayt,Karta,Yangi,4,3180800.0,2025-07,2,0
+UM100994,2025-07-17,Oshxona anjomlari,2,128000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,2,243200.0,2025-07,3,0
+UM100996,2025-07-18,Telefon aksessuarlari,2,125000.0,15,Samarqand,Telegram-bot,Karta,Yangi,5,212500.0,2025-07,4,0
+UM100995,2025-07-18,Oshxona anjomlari,3,164000.0,10,Qashqadaryo,Mobil ilova,Karta,Doimiy,5,442800.0,2025-07,4,0
+UM100997,2025-07-18,Bolalar tovarlari,2,285000.0,0,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,3,570000.0,2025-07,4,0
+UM100998,2025-07-19,Kanselyariya,6,37000.0,20,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,177600.0,2025-07,5,1
+UM100999,2025-07-19,Maishiy texnika,3,1201000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,3603000.0,2025-07,5,1
+UM101000,2025-07-20,Go'zallik va parvarish,3,114000.0,5,Xorazm,Veb-sayt,Naqd,Doimiy,2,324900.0,2025-07,6,1
+UM101001,2025-07-20,Go'zallik va parvarish,1,42000.0,0,Samarqand,Veb-sayt,Karta,Yangi,5,42000.0,2025-07,6,1
+UM101002,2025-07-21,Oshxona anjomlari,1,269000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,4,269000.0,2025-07,0,0
+UM101004,2025-07-21,Telefon aksessuarlari,3,111000.0,25,Toshkent sh.,Telegram-bot,Karta,Yangi,1,249800.0,2025-07,0,0
+UM101003,2025-07-21,Maishiy texnika,2,988000.0,10,Xorazm,Mobil ilova,Karta,Doimiy,4,1778400.0,2025-07,0,0
+UM101006,2025-07-22,Kanselyariya,2,37000.0,0,Samarqand,Veb-sayt,Karta,Doimiy,3,74000.0,2025-07,1,0
+UM101005,2025-07-22,Kanselyariya,8,25000.0,20,Toshkent vil.,Mobil ilova,Karta,Doimiy,3,160000.0,2025-07,1,0
+UM101007,2025-07-23,Telefon aksessuarlari,2,72000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,1,136800.0,2025-07,2,0
+UM101008,2025-07-23,Go'zallik va parvarish,1,59000.0,0,Qashqadaryo,Veb-sayt,Muddatli to'lov,Doimiy,3,59000.0,2025-07,2,0
+UM101009,2025-07-24,Kanselyariya,1,14000.0,5,Qashqadaryo,Veb-sayt,Naqd,Doimiy,4,13300.0,2025-07,3,0
+UM101011,2025-07-24,Bolalar tovarlari,5,135000.0,25,Namangan,Veb-sayt,Karta,Doimiy,3,506200.0,2025-07,3,0
+UM101013,2025-07-24,Bolalar tovarlari,1,101000.0,5,Samarqand,Telegram-bot,Karta,Yangi,2,96000.0,2025-07,3,0
+UM101010,2025-07-24,Telefon aksessuarlari,1,193000.0,15,Surxondaryo,Veb-sayt,Naqd,Doimiy,5,164000.0,2025-07,3,0
+UM101012,2025-07-24,Bolalar tovarlari,4,273000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,1092000.0,2025-07,3,0
+UM101014,2025-07-25,Telefon aksessuarlari,4,27000.0,0,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,4,108000.0,2025-07,4,0
+UM101015,2025-07-25,Go'zallik va parvarish,3,140000.0,15,Toshkent vil.,Telegram-bot,Muddatli to'lov,Doimiy,1,357000.0,2025-07,4,0
+UM101016,2025-07-26,Maishiy texnika,3,1397000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,3,4191000.0,2025-07,5,1
+UM101017,2025-07-27,Bolalar tovarlari,3,174000.0,15,Toshkent vil.,Veb-sayt,Karta,Doimiy,4,443700.0,2025-07,6,1
+UM101018,2025-07-28,Telefon aksessuarlari,1,191000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,4,191000.0,2025-07,0,0
+UM101019,2025-07-29,Telefon aksessuarlari,1,120000.0,0,Toshkent sh.,Mobil ilova,Naqd,Yangi,3,120000.0,2025-07,1,0
+UM101020,2025-07-30,Telefon aksessuarlari,2,89000.0,15,Namangan,Telegram-bot,Karta,Yangi,4,151300.0,2025-07,2,0
+UM101021,2025-07-31,Maishiy texnika,4,2121000.0,15,Xorazm,Veb-sayt,Muddatli to'lov,Doimiy,2,7211400.0,2025-07,3,0
+UM101023,2025-07-31,Bolalar tovarlari,1,80000.0,0,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,2,80000.0,2025-07,3,0
+UM101022,2025-07-31,Telefon aksessuarlari,2,70000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,2,133000.0,2025-07,3,0
+UM101024,2025-08-01,Go'zallik va parvarish,2,85000.0,0,Samarqand,Telegram-bot,Naqd,Doimiy,4,170000.0,2025-08,4,0
+UM101026,2025-08-03,Go'zallik va parvarish,2,98000.0,0,Qashqadaryo,Veb-sayt,Karta,Yangi,2,196000.0,2025-08,6,1
+UM101027,2025-08-03,Oshxona anjomlari,5,340000.0,10,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,1,1530000.0,2025-08,6,1
+UM101025,2025-08-03,Telefon aksessuarlari,5,222000.0,20,Toshkent vil.,Veb-sayt,Karta,Doimiy,2,888000.0,2025-08,6,1
+UM101029,2025-08-04,Go'zallik va parvarish,2,104000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,208000.0,2025-08,0,0
+UM101028,2025-08-04,Telefon aksessuarlari,6,80000.0,20,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,384000.0,2025-08,0,0
+UM101032,2025-08-05,Bolalar tovarlari,2,82000.0,0,Namangan,Mobil ilova,Karta,Doimiy,1,164000.0,2025-08,1,0
+UM101031,2025-08-05,Maishiy texnika,2,655000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,1113500.0,2025-08,1,0
+UM101030,2025-08-05,Maishiy texnika,1,839000.0,0,Namangan,Mobil ilova,Karta,Yangi,3,839000.0,2025-08,1,0
+UM101033,2025-08-06,Telefon aksessuarlari,4,139000.0,0,Surxondaryo,Telegram-bot,Muddatli to'lov,Doimiy,1,556000.0,2025-08,2,0
+UM101035,2025-08-06,Bolalar tovarlari,3,55000.0,0,Toshkent sh.,Veb-sayt,Naqd,Yangi,3,165000.0,2025-08,2,0
+UM101034,2025-08-06,Oshxona anjomlari,1,179000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,1,170000.0,2025-08,2,0
+UM101037,2025-08-07,Maishiy texnika,6,996000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,2,5378400.0,2025-08,3,0
+UM101039,2025-08-07,Oshxona anjomlari,1,575000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,575000.0,2025-08,3,0
+UM101040,2025-08-07,Bolalar tovarlari,4,131000.0,5,Toshkent vil.,Veb-sayt,Naqd,Yangi,1,497800.0,2025-08,3,0
+UM101038,2025-08-07,Oshxona anjomlari,3,79000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,225200.0,2025-08,3,0
+UM101036,2025-08-07,Oshxona anjomlari,1,288000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,288000.0,2025-08,3,0
+UM101042,2025-08-08,Bolalar tovarlari,3,88000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,237600.0,2025-08,4,0
+UM101041,2025-08-08,Kanselyariya,3,30000.0,25,Toshkent sh.,Mobil ilova,Naqd,Yangi,2,67500.0,2025-08,4,0
+UM101045,2025-08-10,Telefon aksessuarlari,4,90000.0,5,Toshkent vil.,Mobil ilova,Muddatli to'lov,Doimiy,3,342000.0,2025-08,6,1
+UM101044,2025-08-10,Telefon aksessuarlari,3,96000.0,15,Toshkent vil.,Veb-sayt,Karta,Doimiy,6,244800.0,2025-08,6,1
+UM101043,2025-08-10,Bolalar tovarlari,4,67000.0,5,Namangan,Mobil ilova,Naqd,Yangi,4,254600.0,2025-08,6,1
+UM101046,2025-08-11,Oshxona anjomlari,2,248000.0,0,Xorazm,Veb-sayt,Karta,Doimiy,2,496000.0,2025-08,0,0
+UM101047,2025-08-13,Go'zallik va parvarish,2,74000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,3,148000.0,2025-08,2,0
+UM101050,2025-08-14,Bolalar tovarlari,1,271000.0,10,Qashqadaryo,Mobil ilova,Karta,Yangi,4,243900.0,2025-08,3,0
+UM101048,2025-08-14,Bolalar tovarlari,2,141000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,3,253800.0,2025-08,3,0
+UM101049,2025-08-14,Bolalar tovarlari,2,188000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,4,376000.0,2025-08,3,0
+UM101051,2025-08-15,Bolalar tovarlari,1,330000.0,10,Toshkent sh.,Telegram-bot,Muddatli to'lov,Yangi,3,297000.0,2025-08,4,0
+UM101052,2025-08-15,Telefon aksessuarlari,3,53000.0,5,Toshkent vil.,Telegram-bot,Naqd,Yangi,4,151000.0,2025-08,4,0
+UM101057,2025-08-16,Go'zallik va parvarish,1,86000.0,10,Toshkent sh.,Telegram-bot,Naqd,Doimiy,4,77400.0,2025-08,5,1
+UM101053,2025-08-16,Maishiy texnika,2,1460000.0,0,Qashqadaryo,Veb-sayt,Karta,Yangi,3,2920000.0,2025-08,5,1
+UM101056,2025-08-16,Oshxona anjomlari,4,89000.0,25,Samarqand,Mobil ilova,Karta,Yangi,3,267000.0,2025-08,5,1
+UM101055,2025-08-16,Kanselyariya,2,34000.0,0,Namangan,Mobil ilova,Karta,Yangi,4,68000.0,2025-08,5,1
+UM101054,2025-08-16,Maishiy texnika,1,979000.0,0,Namangan,Veb-sayt,Naqd,Yangi,4,979000.0,2025-08,5,1
+UM101059,2025-08-17,Oshxona anjomlari,2,262000.0,10,Surxondaryo,Mobil ilova,Naqd,Doimiy,3,471600.0,2025-08,6,1
+UM101060,2025-08-17,Kanselyariya,3,55000.0,10,Qashqadaryo,Mobil ilova,Naqd,Doimiy,5,148500.0,2025-08,6,1
+UM101058,2025-08-17,Go'zallik va parvarish,4,62000.0,5,Namangan,Mobil ilova,Karta,Yangi,2,235600.0,2025-08,6,1
+UM101062,2025-08-18,Go'zallik va parvarish,3,63000.0,0,Surxondaryo,Mobil ilova,Karta,Yangi,2,189000.0,2025-08,0,0
+UM101061,2025-08-18,Go'zallik va parvarish,3,58000.0,25,Toshkent sh.,Telegram-bot,Karta,Yangi,1,130500.0,2025-08,0,0
+UM101063,2025-08-19,Maishiy texnika,2,692000.0,20,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,1107200.0,2025-08,1,0
+UM101065,2025-08-19,Go'zallik va parvarish,1,135000.0,15,Qashqadaryo,Telegram-bot,Karta,Yangi,5,114800.0,2025-08,1,0
+UM101064,2025-08-19,Kanselyariya,1,21000.0,0,Xorazm,Veb-sayt,Naqd,Doimiy,1,21000.0,2025-08,1,0
+UM101068,2025-08-21,Go'zallik va parvarish,1,89000.0,0,Toshkent sh.,Telegram-bot,Muddatli to'lov,Yangi,3,89000.0,2025-08,3,0
+UM101067,2025-08-21,Bolalar tovarlari,3,170000.0,25,Toshkent vil.,Veb-sayt,Karta,Doimiy,4,382500.0,2025-08,3,0
+UM101066,2025-08-21,Telefon aksessuarlari,1,83000.0,20,Surxondaryo,Veb-sayt,Muddatli to'lov,Doimiy,5,66400.0,2025-08,3,0
+UM101070,2025-08-22,Bolalar tovarlari,2,267000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,507300.0,2025-08,4,0
+UM101069,2025-08-22,Bolalar tovarlari,5,108000.0,15,Toshkent sh.,Telegram-bot,Karta,Yangi,4,459000.0,2025-08,4,0
+UM101071,2025-08-23,Go'zallik va parvarish,2,75000.0,10,Namangan,Mobil ilova,Karta,Doimiy,6,135000.0,2025-08,5,1
+UM101072,2025-08-23,Maishiy texnika,3,1063000.0,0,Qashqadaryo,Telegram-bot,Naqd,Yangi,5,3189000.0,2025-08,5,1
+UM101074,2025-08-24,Oshxona anjomlari,3,197000.0,10,Qashqadaryo,Mobil ilova,Karta,Yangi,2,531900.0,2025-08,6,1
+UM101075,2025-08-24,Telefon aksessuarlari,2,166000.0,10,Toshkent sh.,Mobil ilova,Naqd,Doimiy,2,298800.0,2025-08,6,1
+UM101076,2025-08-25,Telefon aksessuarlari,2,96000.0,5,Samarqand,Mobil ilova,Karta,Doimiy,5,182400.0,2025-08,0,0
+UM101077,2025-08-25,Oshxona anjomlari,1,177000.0,5,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,168200.0,2025-08,0,0
+UM101078,2025-08-25,Maishiy texnika,1,701000.0,0,Namangan,Veb-sayt,Naqd,Doimiy,3,701000.0,2025-08,0,0
+UM101079,2025-08-26,Telefon aksessuarlari,2,181000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,343900.0,2025-08,1,0
+UM101080,2025-08-26,Bolalar tovarlari,2,96000.0,0,Xorazm,Veb-sayt,Karta,Doimiy,4,192000.0,2025-08,1,0
+UM101081,2025-08-27,Maishiy texnika,3,1467000.0,20,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,3520800.0,2025-08,2,0
+UM101083,2025-08-28,Bolalar tovarlari,4,180000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,6,720000.0,2025-08,3,0
+UM101082,2025-08-28,Telefon aksessuarlari,2,87000.0,15,Toshkent vil.,Telegram-bot,Karta,Yangi,2,147900.0,2025-08,3,0
+UM101084,2025-08-30,Kanselyariya,2,19000.0,25,Toshkent sh.,Mobil ilova,Naqd,Yangi,1,28500.0,2025-08,5,1
+UM101085,2025-08-30,Go'zallik va parvarish,2,79000.0,5,Surxondaryo,Veb-sayt,Karta,Doimiy,4,150100.0,2025-08,5,1
+UM101088,2025-08-31,Maishiy texnika,1,736000.0,20,Surxondaryo,Mobil ilova,Naqd,Yangi,4,588800.0,2025-08,6,1
+UM101087,2025-08-31,Bolalar tovarlari,2,152000.0,25,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,228000.0,2025-08,6,1
+UM101089,2025-08-31,Oshxona anjomlari,3,182000.0,10,Toshkent vil.,Veb-sayt,Karta,Yangi,4,491400.0,2025-08,6,1
+UM101086,2025-08-31,Telefon aksessuarlari,2,90000.0,5,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,171000.0,2025-08,6,1
+UM101091,2025-09-03,Go'zallik va parvarish,2,81000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,1,145800.0,2025-09,2,0
+UM101090,2025-09-03,Telefon aksessuarlari,3,159000.0,5,Surxondaryo,Mobil ilova,Karta,Doimiy,3,453200.0,2025-09,2,0
+UM101092,2025-09-03,Bolalar tovarlari,1,242000.0,0,Namangan,Mobil ilova,Karta,Doimiy,3,242000.0,2025-09,2,0
+UM101094,2025-09-04,Oshxona anjomlari,3,251000.0,10,Toshkent vil.,Telegram-bot,Naqd,Yangi,2,677700.0,2025-09,3,0
+UM101093,2025-09-04,Oshxona anjomlari,2,180000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,3,324000.0,2025-09,3,0
+UM101095,2025-09-05,Oshxona anjomlari,2,273000.0,20,Qashqadaryo,Telegram-bot,Naqd,Doimiy,3,436800.0,2025-09,4,0
+UM101096,2025-09-05,Maishiy texnika,1,841000.0,5,Xorazm,Mobil ilova,Karta,Doimiy,1,799000.0,2025-09,4,0
+UM101097,2025-09-06,Kanselyariya,3,15000.0,15,Qashqadaryo,Telegram-bot,Karta,Doimiy,4,38200.0,2025-09,5,1
+UM101098,2025-09-06,Go'zallik va parvarish,2,79000.0,0,Namangan,Telegram-bot,Karta,Yangi,4,158000.0,2025-09,5,1
+UM101100,2025-09-07,Maishiy texnika,3,1347000.0,5,Surxondaryo,Veb-sayt,Karta,Doimiy,5,3839000.0,2025-09,6,1
+UM101099,2025-09-07,Bolalar tovarlari,3,239000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,717000.0,2025-09,6,1
+UM101101,2025-09-08,Bolalar tovarlari,1,450000.0,0,Toshkent vil.,Veb-sayt,Karta,Yangi,3,450000.0,2025-09,0,0
+UM101105,2025-09-10,Oshxona anjomlari,3,303000.0,10,Toshkent sh.,Mobil ilova,Naqd,Doimiy,1,818100.0,2025-09,2,0
+UM101102,2025-09-10,Oshxona anjomlari,1,204000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,1,204000.0,2025-09,2,0
+UM101104,2025-09-10,Bolalar tovarlari,3,47000.0,10,Qashqadaryo,Telegram-bot,Naqd,Doimiy,2,126900.0,2025-09,2,0
+UM101103,2025-09-10,Oshxona anjomlari,1,451000.0,5,Toshkent vil.,Mobil ilova,Karta,Yangi,4,428400.0,2025-09,2,0
+UM101108,2025-09-11,Maishiy texnika,1,934000.0,10,Qashqadaryo,Telegram-bot,Naqd,Yangi,3,840600.0,2025-09,3,0
+UM101106,2025-09-11,Maishiy texnika,3,999000.0,10,Qashqadaryo,Mobil ilova,Naqd,Yangi,5,2697300.0,2025-09,3,0
+UM101107,2025-09-11,Kanselyariya,3,14000.0,25,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,31500.0,2025-09,3,0
+UM101109,2025-09-12,Telefon aksessuarlari,2,125000.0,5,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,237500.0,2025-09,4,0
+UM101111,2025-09-13,Telefon aksessuarlari,4,29000.0,25,Surxondaryo,Telegram-bot,Karta,Yangi,4,87000.0,2025-09,5,1
+UM101113,2025-09-13,Kanselyariya,1,100000.0,5,Toshkent sh.,Mobil ilova,Muddatli to'lov,Yangi,3,95000.0,2025-09,5,1
+UM101110,2025-09-13,Telefon aksessuarlari,4,73000.0,10,Namangan,Mobil ilova,Naqd,Yangi,4,262800.0,2025-09,5,1
+UM101112,2025-09-13,Telefon aksessuarlari,2,185000.0,25,Toshkent vil.,Mobil ilova,Karta,Doimiy,6,277500.0,2025-09,5,1
+UM101114,2025-09-14,Bolalar tovarlari,1,191000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,191000.0,2025-09,6,1
+UM101115,2025-09-14,Kanselyariya,6,27000.0,0,Surxondaryo,Mobil ilova,Karta,Doimiy,3,162000.0,2025-09,6,1
+UM101116,2025-09-14,Oshxona anjomlari,3,216000.0,5,Toshkent vil.,Telegram-bot,Muddatli to'lov,Doimiy,4,615600.0,2025-09,6,1
+UM101117,2025-09-15,Bolalar tovarlari,4,141000.0,15,Toshkent sh.,Mobil ilova,Karta,Yangi,4,479400.0,2025-09,0,0
+UM101118,2025-09-15,Go'zallik va parvarish,2,63000.0,5,Toshkent vil.,Telegram-bot,Karta,Doimiy,2,119700.0,2025-09,0,0
+UM101121,2025-09-16,Oshxona anjomlari,1,191000.0,0,Samarqand,Telegram-bot,Muddatli to'lov,Doimiy,2,191000.0,2025-09,1,0
+UM101119,2025-09-16,Go'zallik va parvarish,4,67000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,268000.0,2025-09,1,0
+UM101120,2025-09-16,Oshxona anjomlari,3,281000.0,10,Samarqand,Mobil ilova,Karta,Doimiy,2,758700.0,2025-09,1,0
+UM101123,2025-09-17,Bolalar tovarlari,1,397000.0,0,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,2,397000.0,2025-09,2,0
+UM101124,2025-09-17,Telefon aksessuarlari,2,123000.0,0,Toshkent vil.,Mobil ilova,Naqd,Yangi,3,246000.0,2025-09,2,0
+UM101122,2025-09-17,Maishiy texnika,3,1059000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,3018200.0,2025-09,2,0
+UM101125,2025-09-18,Telefon aksessuarlari,3,140000.0,5,Namangan,Mobil ilova,Naqd,Doimiy,4,399000.0,2025-09,3,0
+UM101126,2025-09-19,Kanselyariya,3,33000.0,25,Qashqadaryo,Mobil ilova,Naqd,Yangi,4,74200.0,2025-09,4,0
+UM101127,2025-09-20,Bolalar tovarlari,1,233000.0,25,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,174800.0,2025-09,5,1
+UM101128,2025-09-21,Oshxona anjomlari,2,491000.0,10,Namangan,Mobil ilova,Karta,Yangi,3,883800.0,2025-09,6,1
+UM101129,2025-09-21,Go'zallik va parvarish,2,132000.0,0,Surxondaryo,Mobil ilova,Karta,Yangi,5,264000.0,2025-09,6,1
+UM101130,2025-09-22,Go'zallik va parvarish,3,128000.0,5,Namangan,Mobil ilova,Muddatli to'lov,Yangi,4,364800.0,2025-09,0,0
+UM101131,2025-09-22,Maishiy texnika,2,1047000.0,5,Toshkent vil.,Mobil ilova,Karta,Yangi,3,1989300.0,2025-09,0,0
+UM101132,2025-09-22,Telefon aksessuarlari,6,103000.0,25,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,463500.0,2025-09,0,0
+UM101133,2025-09-22,Bolalar tovarlari,5,150000.0,25,Toshkent vil.,Mobil ilova,Naqd,Doimiy,4,562500.0,2025-09,0,0
+UM101134,2025-09-23,Telefon aksessuarlari,3,42000.0,0,Toshkent vil.,Telegram-bot,Karta,Doimiy,6,126000.0,2025-09,1,0
+UM101136,2025-09-23,Telefon aksessuarlari,2,200000.0,0,Namangan,Veb-sayt,Karta,Doimiy,2,400000.0,2025-09,1,0
+UM101135,2025-09-23,Go'zallik va parvarish,2,151000.0,5,Surxondaryo,Veb-sayt,Muddatli to'lov,Yangi,4,286900.0,2025-09,1,0
+UM101137,2025-09-24,Oshxona anjomlari,2,237000.0,15,Qashqadaryo,Mobil ilova,Karta,Yangi,5,402900.0,2025-09,2,0
+UM101138,2025-09-25,Telefon aksessuarlari,5,96000.0,5,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,2,456000.0,2025-09,3,0
+UM101139,2025-09-26,Bolalar tovarlari,3,105000.0,20,Surxondaryo,Mobil ilova,Karta,Doimiy,4,252000.0,2025-09,4,0
+UM101141,2025-09-27,Telefon aksessuarlari,2,81000.0,10,Toshkent sh.,Telegram-bot,Karta,Doimiy,2,145800.0,2025-09,5,1
+UM101140,2025-09-27,Telefon aksessuarlari,4,35000.0,10,Toshkent sh.,Telegram-bot,Karta,Yangi,3,126000.0,2025-09,5,1
+UM101142,2025-09-28,Bolalar tovarlari,4,139000.0,10,Qashqadaryo,Telegram-bot,Karta,Doimiy,5,500400.0,2025-09,6,1
+UM101144,2025-09-28,Oshxona anjomlari,1,234000.0,0,Samarqand,Veb-sayt,Naqd,Doimiy,3,234000.0,2025-09,6,1
+UM101143,2025-09-28,Go'zallik va parvarish,3,85000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,3,255000.0,2025-09,6,1
+UM101146,2025-09-30,Bolalar tovarlari,4,212000.0,10,Namangan,Veb-sayt,Karta,Doimiy,2,763200.0,2025-09,1,0
+UM101147,2025-09-30,Maishiy texnika,3,1506000.0,15,Qashqadaryo,Mobil ilova,Karta,Doimiy,1,3840300.0,2025-09,1,0
+UM101145,2025-09-30,Go'zallik va parvarish,2,89000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,178000.0,2025-09,1,0
+UM101148,2025-10-01,Oshxona anjomlari,2,234000.0,15,Toshkent vil.,Veb-sayt,Karta,Doimiy,3,397800.0,2025-10,2,0
+UM101149,2025-10-01,Bolalar tovarlari,3,106000.0,0,Samarqand,Telegram-bot,Karta,Doimiy,3,318000.0,2025-10,2,0
+UM101150,2025-10-01,Maishiy texnika,5,944000.0,20,Samarqand,Veb-sayt,Karta,Doimiy,6,3776000.0,2025-10,2,0
+UM101151,2025-10-03,Oshxona anjomlari,1,199000.0,5,Toshkent vil.,Mobil ilova,Karta,Doimiy,3,189000.0,2025-10,4,0
+UM101152,2025-10-04,Telefon aksessuarlari,3,64000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,1,192000.0,2025-10,5,1
+UM101153,2025-10-05,Maishiy texnika,2,890000.0,15,Surxondaryo,Mobil ilova,Karta,Yangi,3,1513000.0,2025-10,6,1
+UM101154,2025-10-07,Oshxona anjomlari,4,93000.0,25,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,279000.0,2025-10,1,0
+UM101155,2025-10-08,Telefon aksessuarlari,1,77000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,1,77000.0,2025-10,2,0
+UM101157,2025-10-09,Bolalar tovarlari,1,154000.0,10,Toshkent vil.,Mobil ilova,Naqd,Doimiy,1,138600.0,2025-10,3,0
+UM101158,2025-10-09,Telefon aksessuarlari,3,84000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,2,252000.0,2025-10,3,0
+UM101159,2025-10-09,Kanselyariya,2,33000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,2,66000.0,2025-10,3,0
+UM101161,2025-10-09,Telefon aksessuarlari,1,143000.0,5,Toshkent sh.,Telegram-bot,Karta,Doimiy,4,135800.0,2025-10,3,0
+UM101160,2025-10-09,Oshxona anjomlari,1,415000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,394200.0,2025-10,3,0
+UM101163,2025-10-12,Oshxona anjomlari,3,158000.0,25,Namangan,Telegram-bot,Naqd,Doimiy,2,355500.0,2025-10,6,1
+UM101162,2025-10-12,Oshxona anjomlari,6,146000.0,15,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,744600.0,2025-10,6,1
+UM101164,2025-10-13,Go'zallik va parvarish,2,109000.0,10,Samarqand,Telegram-bot,Karta,Doimiy,4,196200.0,2025-10,0,0
+UM101165,2025-10-14,Telefon aksessuarlari,2,206000.0,10,Surxondaryo,Veb-sayt,Muddatli to'lov,Yangi,1,370800.0,2025-10,1,0
+UM101166,2025-10-14,Go'zallik va parvarish,2,130000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,260000.0,2025-10,1,0
+UM101167,2025-10-15,Kanselyariya,2,51000.0,0,Qashqadaryo,Veb-sayt,Karta,Doimiy,5,102000.0,2025-10,2,0
+UM101168,2025-10-15,Maishiy texnika,1,988000.0,10,Surxondaryo,Mobil ilova,Karta,Yangi,4,889200.0,2025-10,2,0
+UM101169,2025-10-15,Go'zallik va parvarish,2,25000.0,0,Toshkent sh.,Mobil ilova,Naqd,Doimiy,4,50000.0,2025-10,2,0
+UM101171,2025-10-17,Telefon aksessuarlari,3,61000.0,20,Toshkent sh.,Mobil ilova,Naqd,Doimiy,3,146400.0,2025-10,4,0
+UM101172,2025-10-17,Bolalar tovarlari,2,118000.0,10,Xorazm,Mobil ilova,Karta,Yangi,5,212400.0,2025-10,4,0
+UM101170,2025-10-17,Oshxona anjomlari,3,347000.0,25,Qashqadaryo,Mobil ilova,Karta,Doimiy,1,780800.0,2025-10,4,0
+UM101175,2025-10-19,Telefon aksessuarlari,4,223000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,2,892000.0,2025-10,6,1
+UM101174,2025-10-19,Bolalar tovarlari,1,56000.0,5,Qashqadaryo,Mobil ilova,Naqd,Doimiy,5,53200.0,2025-10,6,1
+UM101173,2025-10-19,Go'zallik va parvarish,4,94000.0,20,Toshkent sh.,Telegram-bot,Karta,Yangi,2,300800.0,2025-10,6,1
+UM101176,2025-10-20,Kanselyariya,2,29000.0,0,Samarqand,Telegram-bot,Karta,Yangi,5,58000.0,2025-10,0,0
+UM101177,2025-10-20,Go'zallik va parvarish,6,55000.0,25,Xorazm,Mobil ilova,Naqd,Doimiy,6,247500.0,2025-10,0,0
+UM101179,2025-10-22,Telefon aksessuarlari,3,132000.0,10,Toshkent sh.,Telegram-bot,Muddatli to'lov,Yangi,4,356400.0,2025-10,2,0
+UM101181,2025-10-22,Bolalar tovarlari,1,612000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,5,550800.0,2025-10,2,0
+UM101182,2025-10-22,Telefon aksessuarlari,3,124000.0,20,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,2,297600.0,2025-10,2,0
+UM101180,2025-10-22,Oshxona anjomlari,5,531000.0,25,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,1991200.0,2025-10,2,0
+UM101178,2025-10-22,Telefon aksessuarlari,3,136000.0,0,Toshkent vil.,Mobil ilova,Naqd,Doimiy,6,408000.0,2025-10,2,0
+UM101183,2025-10-23,Maishiy texnika,2,990000.0,15,Toshkent vil.,Veb-sayt,Karta,Yangi,5,1683000.0,2025-10,3,0
+UM101185,2025-10-25,Kanselyariya,2,24000.0,20,Qashqadaryo,Telegram-bot,Naqd,Doimiy,5,38400.0,2025-10,5,1
+UM101184,2025-10-25,Kanselyariya,2,43000.0,10,Namangan,Veb-sayt,Karta,Yangi,2,77400.0,2025-10,5,1
+UM101187,2025-10-25,Kanselyariya,2,25000.0,5,Samarqand,Veb-sayt,Karta,Yangi,2,47500.0,2025-10,5,1
+UM101186,2025-10-25,Telefon aksessuarlari,3,113000.0,5,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,3,322000.0,2025-10,5,1
+UM101188,2025-10-25,Maishiy texnika,2,1959000.0,0,Namangan,Telegram-bot,Karta,Doimiy,1,3918000.0,2025-10,5,1
+UM101189,2025-10-26,Bolalar tovarlari,1,210000.0,25,Namangan,Mobil ilova,Karta,Doimiy,4,157500.0,2025-10,6,1
+UM101191,2025-10-27,Kanselyariya,2,17000.0,5,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,3,32300.0,2025-10,0,0
+UM101197,2025-10-27,Telefon aksessuarlari,4,110000.0,0,Xorazm,Mobil ilova,Karta,Yangi,4,440000.0,2025-10,0,0
+UM101190,2025-10-27,Kanselyariya,1,46000.0,25,Qashqadaryo,Veb-sayt,Naqd,Yangi,3,34500.0,2025-10,0,0
+UM101192,2025-10-27,Kanselyariya,4,47000.0,0,Surxondaryo,Mobil ilova,Karta,Yangi,3,188000.0,2025-10,0,0
+UM101193,2025-10-27,Telefon aksessuarlari,3,110000.0,0,Qashqadaryo,Veb-sayt,Naqd,Yangi,4,330000.0,2025-10,0,0
+UM101195,2025-10-27,Maishiy texnika,2,1502000.0,0,Toshkent vil.,Veb-sayt,Naqd,Yangi,4,3004000.0,2025-10,0,0
+UM101194,2025-10-27,Oshxona anjomlari,5,440000.0,20,Xorazm,Telegram-bot,Karta,Doimiy,1,1760000.0,2025-10,0,0
+UM101196,2025-10-27,Go'zallik va parvarish,2,41000.0,20,Samarqand,Telegram-bot,Naqd,Doimiy,6,65600.0,2025-10,0,0
+UM101199,2025-10-28,Maishiy texnika,1,817000.0,5,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,3,776200.0,2025-10,1,0
+UM101198,2025-10-28,Oshxona anjomlari,3,484000.0,25,Toshkent sh.,Telegram-bot,Karta,Yangi,3,1089000.0,2025-10,1,0
+UM101200,2025-10-29,Telefon aksessuarlari,1,136000.0,15,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,115600.0,2025-10,2,0
+UM101201,2025-10-30,Go'zallik va parvarish,2,70000.0,10,Xorazm,Veb-sayt,Karta,Doimiy,3,126000.0,2025-10,3,0
+UM101202,2025-10-31,Kanselyariya,2,27000.0,20,Samarqand,Mobil ilova,Naqd,Doimiy,4,43200.0,2025-10,4,0
+UM101203,2025-10-31,Oshxona anjomlari,4,115000.0,5,Namangan,Mobil ilova,Naqd,Doimiy,1,437000.0,2025-10,4,0
+UM101205,2025-11-01,Oshxona anjomlari,1,79000.0,0,Qashqadaryo,Veb-sayt,Karta,Yangi,2,79000.0,2025-11,5,1
+UM101204,2025-11-01,Telefon aksessuarlari,3,155000.0,20,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,3,372000.0,2025-11,5,1
+UM101207,2025-11-01,Go'zallik va parvarish,1,144000.0,20,Toshkent vil.,Veb-sayt,Karta,Yangi,5,115200.0,2025-11,5,1
+UM101206,2025-11-01,Bolalar tovarlari,3,146000.0,10,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,5,394200.0,2025-11,5,1
+UM101210,2025-11-02,Go'zallik va parvarish,5,63000.0,25,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,236200.0,2025-11,6,1
+UM101211,2025-11-02,Oshxona anjomlari,2,460000.0,5,Surxondaryo,Veb-sayt,Karta,Yangi,2,874000.0,2025-11,6,1
+UM101208,2025-11-02,Maishiy texnika,2,728000.0,10,Samarqand,Telegram-bot,Naqd,Doimiy,4,1310400.0,2025-11,6,1
+UM101209,2025-11-02,Maishiy texnika,2,756000.0,0,Samarqand,Mobil ilova,Karta,Doimiy,1,1512000.0,2025-11,6,1
+UM101214,2025-11-03,Go'zallik va parvarish,3,86000.0,25,Toshkent vil.,Veb-sayt,Naqd,Doimiy,3,193500.0,2025-11,0,0
+UM101213,2025-11-03,Go'zallik va parvarish,3,147000.0,0,Toshkent vil.,Mobil ilova,Muddatli to'lov,Yangi,6,441000.0,2025-11,0,0
+UM101212,2025-11-03,Bolalar tovarlari,1,92000.0,0,Samarqand,Veb-sayt,Muddatli to'lov,Yangi,4,92000.0,2025-11,0,0
+UM101215,2025-11-04,Go'zallik va parvarish,3,100000.0,20,Namangan,Telegram-bot,Naqd,Yangi,3,240000.0,2025-11,1,0
+UM101216,2025-11-04,Go'zallik va parvarish,1,106000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,2,95400.0,2025-11,1,0
+UM101217,2025-11-04,Telefon aksessuarlari,1,19000.0,25,Xorazm,Mobil ilova,Muddatli to'lov,Yangi,4,14200.0,2025-11,1,0
+UM101219,2025-11-05,Oshxona anjomlari,4,244000.0,10,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,878400.0,2025-11,2,0
+UM101218,2025-11-05,Bolalar tovarlari,1,220000.0,10,Toshkent vil.,Mobil ilova,Muddatli to'lov,Doimiy,1,198000.0,2025-11,2,0
+UM101221,2025-11-06,Kanselyariya,2,27000.0,5,Toshkent vil.,Mobil ilova,Naqd,Doimiy,4,51300.0,2025-11,3,0
+UM101222,2025-11-06,Oshxona anjomlari,1,130000.0,20,Samarqand,Mobil ilova,Karta,Yangi,5,104000.0,2025-11,3,0
+UM101223,2025-11-07,Kanselyariya,3,27000.0,5,Toshkent sh.,Telegram-bot,Karta,Yangi,3,77000.0,2025-11,4,0
+UM101224,2025-11-07,Go'zallik va parvarish,2,57000.0,0,Xorazm,Mobil ilova,Naqd,Doimiy,3,114000.0,2025-11,4,0
+UM101228,2025-11-08,Maishiy texnika,5,836000.0,25,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,3135000.0,2025-11,5,1
+UM101225,2025-11-08,Go'zallik va parvarish,4,82000.0,5,Toshkent sh.,Mobil ilova,Karta,Yangi,1,311600.0,2025-11,5,1
+UM101227,2025-11-08,Go'zallik va parvarish,1,162000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,162000.0,2025-11,5,1
+UM101230,2025-11-08,Go'zallik va parvarish,4,93000.0,5,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,353400.0,2025-11,5,1
+UM101229,2025-11-08,Bolalar tovarlari,2,326000.0,5,Xorazm,Veb-sayt,Karta,Doimiy,2,619400.0,2025-11,5,1
+UM101226,2025-11-08,Kanselyariya,1,75000.0,5,Toshkent sh.,Veb-sayt,Karta,Doimiy,1,71200.0,2025-11,5,1
+UM101232,2025-11-09,Oshxona anjomlari,1,203000.0,20,Namangan,Telegram-bot,Muddatli to'lov,Doimiy,3,162400.0,2025-11,6,1
+UM101233,2025-11-09,Oshxona anjomlari,3,417000.0,5,Qashqadaryo,Mobil ilova,Karta,Doimiy,3,1188400.0,2025-11,6,1
+UM101231,2025-11-09,Bolalar tovarlari,2,216000.0,5,Surxondaryo,Mobil ilova,Karta,Doimiy,4,410400.0,2025-11,6,1
+UM101236,2025-11-10,Maishiy texnika,2,445000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,4,890000.0,2025-11,0,0
+UM101235,2025-11-10,Go'zallik va parvarish,1,50000.0,0,Xorazm,Mobil ilova,Karta,Doimiy,2,50000.0,2025-11,0,0
+UM101238,2025-11-10,Oshxona anjomlari,2,198000.0,10,Samarqand,Veb-sayt,Karta,Yangi,5,356400.0,2025-11,0,0
+UM101234,2025-11-10,Go'zallik va parvarish,6,38000.0,0,Samarqand,Telegram-bot,Naqd,Doimiy,3,228000.0,2025-11,0,0
+UM101237,2025-11-10,Bolalar tovarlari,3,163000.0,10,Samarqand,Mobil ilova,Naqd,Doimiy,3,440100.0,2025-11,0,0
+UM101239,2025-11-12,Kanselyariya,3,59000.0,5,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,168200.0,2025-11,2,0
+UM101241,2025-11-12,Kanselyariya,3,87000.0,5,Surxondaryo,Mobil ilova,Karta,Yangi,4,248000.0,2025-11,2,0
+UM101240,2025-11-12,Kanselyariya,4,24000.0,15,Xorazm,Mobil ilova,Karta,Doimiy,1,81600.0,2025-11,2,0
+UM101244,2025-11-13,Telefon aksessuarlari,2,116000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Yangi,2,232000.0,2025-11,3,0
+UM101243,2025-11-13,Go'zallik va parvarish,2,187000.0,0,Qashqadaryo,Mobil ilova,Muddatli to'lov,Doimiy,3,374000.0,2025-11,3,0
+UM101242,2025-11-13,Bolalar tovarlari,2,94000.0,0,Xorazm,Telegram-bot,Naqd,Doimiy,3,188000.0,2025-11,3,0
+UM101245,2025-11-13,Maishiy texnika,2,1151000.0,10,Toshkent vil.,Veb-sayt,Naqd,Yangi,3,2071800.0,2025-11,3,0
+UM101246,2025-11-14,Bolalar tovarlari,2,110000.0,0,Samarqand,Mobil ilova,Karta,Yangi,6,220000.0,2025-11,4,0
+UM101251,2025-11-15,Go'zallik va parvarish,7,86000.0,20,Samarqand,Veb-sayt,Karta,Doimiy,3,481600.0,2025-11,5,1
+UM101250,2025-11-15,Bolalar tovarlari,1,423000.0,5,Surxondaryo,Mobil ilova,Naqd,Doimiy,1,401800.0,2025-11,5,1
+UM101248,2025-11-15,Bolalar tovarlari,4,130000.0,0,Toshkent sh.,Veb-sayt,Naqd,Doimiy,4,520000.0,2025-11,5,1
+UM101249,2025-11-15,Maishiy texnika,4,720000.0,20,Toshkent sh.,Telegram-bot,Karta,Doimiy,3,2304000.0,2025-11,5,1
+UM101253,2025-11-16,Oshxona anjomlari,3,173000.0,15,Samarqand,Telegram-bot,Muddatli to'lov,Yangi,2,441200.0,2025-11,6,1
+UM101254,2025-11-16,Bolalar tovarlari,4,164000.0,0,Samarqand,Telegram-bot,Karta,Doimiy,2,656000.0,2025-11,6,1
+UM101252,2025-11-16,Telefon aksessuarlari,2,35000.0,25,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,52500.0,2025-11,6,1
+UM101256,2025-11-17,Telefon aksessuarlari,2,275000.0,10,Qashqadaryo,Veb-sayt,Muddatli to'lov,Yangi,3,495000.0,2025-11,0,0
+UM101255,2025-11-17,Kanselyariya,3,41000.0,10,Namangan,Mobil ilova,Karta,Doimiy,3,110700.0,2025-11,0,0
+UM101257,2025-11-18,Telefon aksessuarlari,3,81000.0,10,Toshkent vil.,Veb-sayt,Naqd,Yangi,4,218700.0,2025-11,1,0
+UM101258,2025-11-19,Go'zallik va parvarish,3,79000.0,0,Toshkent sh.,Mobil ilova,Karta,Yangi,2,237000.0,2025-11,2,0
+UM101260,2025-11-19,Kanselyariya,3,34000.0,5,Samarqand,Mobil ilova,Naqd,Doimiy,2,96900.0,2025-11,2,0
+UM101259,2025-11-19,Bolalar tovarlari,3,153000.0,0,Samarqand,Mobil ilova,Muddatli to'lov,Doimiy,4,459000.0,2025-11,2,0
+UM101262,2025-11-20,Go'zallik va parvarish,2,89000.0,0,Namangan,Telegram-bot,Karta,Doimiy,1,178000.0,2025-11,3,0
+UM101261,2025-11-20,Bolalar tovarlari,4,241000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,1,867600.0,2025-11,3,0
+UM101267,2025-11-21,Bolalar tovarlari,4,73000.0,0,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,1,292000.0,2025-11,4,0
+UM101265,2025-11-21,Bolalar tovarlari,1,180000.0,5,Surxondaryo,Telegram-bot,Muddatli to'lov,Doimiy,2,171000.0,2025-11,4,0
+UM101266,2025-11-21,Go'zallik va parvarish,3,82000.0,10,Samarqand,Mobil ilova,Karta,Doimiy,3,221400.0,2025-11,4,0
+UM101264,2025-11-21,Oshxona anjomlari,2,273000.0,20,Samarqand,Telegram-bot,Naqd,Doimiy,3,436800.0,2025-11,4,0
+UM101263,2025-11-21,Maishiy texnika,3,544000.0,10,Xorazm,Veb-sayt,Naqd,Doimiy,3,1468800.0,2025-11,4,0
+UM101268,2025-11-22,Oshxona anjomlari,2,154000.0,25,Xorazm,Telegram-bot,Karta,Yangi,6,231000.0,2025-11,5,1
+UM101270,2025-11-22,Telefon aksessuarlari,5,341000.0,25,Surxondaryo,Mobil ilova,Karta,Yangi,6,1278800.0,2025-11,5,1
+UM101269,2025-11-22,Bolalar tovarlari,4,139000.0,10,Toshkent vil.,Mobil ilova,Naqd,Yangi,2,500400.0,2025-11,5,1
+UM101271,2025-11-22,Bolalar tovarlari,1,134000.0,10,Toshkent vil.,Veb-sayt,Karta,Doimiy,1,120600.0,2025-11,5,1
+UM101272,2025-11-23,Oshxona anjomlari,3,347000.0,5,Xorazm,Mobil ilova,Karta,Yangi,4,989000.0,2025-11,6,1
+UM101273,2025-11-23,Oshxona anjomlari,5,327000.0,5,Toshkent vil.,Veb-sayt,Karta,Doimiy,4,1553200.0,2025-11,6,1
+UM101274,2025-11-23,Go'zallik va parvarish,1,115000.0,20,Xorazm,Mobil ilova,Karta,Doimiy,3,92000.0,2025-11,6,1
+UM101275,2025-11-23,Telefon aksessuarlari,2,34000.0,0,Toshkent sh.,Veb-sayt,Naqd,Yangi,3,68000.0,2025-11,6,1
+UM101276,2025-11-24,Oshxona anjomlari,3,252000.0,0,Namangan,Mobil ilova,Naqd,Yangi,4,756000.0,2025-11,0,0
+UM101278,2025-11-25,Oshxona anjomlari,3,184000.0,0,Surxondaryo,Veb-sayt,Naqd,Yangi,2,552000.0,2025-11,1,0
+UM101277,2025-11-25,Kanselyariya,6,25000.0,15,Qashqadaryo,Veb-sayt,Karta,Doimiy,5,127500.0,2025-11,1,0
+UM101279,2025-11-26,Go'zallik va parvarish,3,95000.0,20,Toshkent sh.,Telegram-bot,Naqd,Doimiy,4,228000.0,2025-11,2,0
+UM101281,2025-11-26,Kanselyariya,2,58000.0,0,Xorazm,Veb-sayt,Naqd,Doimiy,3,116000.0,2025-11,2,0
+UM101280,2025-11-26,Kanselyariya,3,24000.0,20,Xorazm,Mobil ilova,Karta,Yangi,3,57600.0,2025-11,2,0
+UM101283,2025-11-27,Kanselyariya,3,30000.0,10,Toshkent vil.,Veb-sayt,Muddatli to'lov,Yangi,2,81000.0,2025-11,3,0
+UM101282,2025-11-27,Bolalar tovarlari,4,56000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,2,224000.0,2025-11,3,0
+UM101284,2025-11-27,Kanselyariya,1,38000.0,0,Toshkent sh.,Mobil ilova,Karta,Doimiy,3,38000.0,2025-11,3,0
+UM101287,2025-11-28,Telefon aksessuarlari,4,43000.0,10,Samarqand,Mobil ilova,Karta,Yangi,1,154800.0,2025-11,4,0
+UM101286,2025-11-28,Go'zallik va parvarish,3,111000.0,0,Toshkent vil.,Mobil ilova,Karta,Yangi,4,333000.0,2025-11,4,0
+UM101285,2025-11-28,Go'zallik va parvarish,2,52000.0,0,Toshkent sh.,Mobil ilova,Naqd,Yangi,4,104000.0,2025-11,4,0
+UM101288,2025-11-28,Telefon aksessuarlari,4,153000.0,0,Toshkent vil.,Mobil ilova,Karta,Yangi,3,612000.0,2025-11,4,0
+UM101290,2025-11-29,Kanselyariya,3,35000.0,5,Namangan,Telegram-bot,Naqd,Doimiy,4,99800.0,2025-11,5,1
+UM101289,2025-11-29,Telefon aksessuarlari,1,113000.0,25,Surxondaryo,Mobil ilova,Karta,Doimiy,2,84800.0,2025-11,5,1
+UM101292,2025-11-30,Telefon aksessuarlari,3,60000.0,10,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,162000.0,2025-11,6,1
+UM101293,2025-11-30,Bolalar tovarlari,4,131000.0,10,Qashqadaryo,Veb-sayt,Karta,Doimiy,3,471600.0,2025-11,6,1
+UM101291,2025-11-30,Go'zallik va parvarish,2,69000.0,0,Qashqadaryo,Veb-sayt,Karta,Doimiy,4,138000.0,2025-11,6,1
+UM101294,2025-11-30,Telefon aksessuarlari,1,124000.0,10,Toshkent sh.,Veb-sayt,Karta,Doimiy,2,111600.0,2025-11,6,1
+UM101295,2025-12-01,Oshxona anjomlari,2,163000.0,0,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,3,326000.0,2025-12,0,0
+UM101299,2025-12-02,Kanselyariya,4,32000.0,0,Toshkent sh.,Mobil ilova,Muddatli to'lov,Doimiy,1,128000.0,2025-12,1,0
+UM101296,2025-12-02,Oshxona anjomlari,1,298000.0,0,Toshkent sh.,Veb-sayt,Karta,Yangi,4,298000.0,2025-12,1,0
+UM101298,2025-12-02,Kanselyariya,3,27000.0,10,Samarqand,Mobil ilova,Karta,Doimiy,4,72900.0,2025-12,1,0
+UM101297,2025-12-02,Telefon aksessuarlari,1,93000.0,5,Namangan,Veb-sayt,Muddatli to'lov,Yangi,3,88400.0,2025-12,1,0
+UM101300,2025-12-03,Telefon aksessuarlari,3,87000.0,5,Toshkent vil.,Veb-sayt,Muddatli to'lov,Doimiy,2,248000.0,2025-12,2,0
+UM101302,2025-12-03,Kanselyariya,4,39000.0,10,Samarqand,Veb-sayt,Naqd,Doimiy,4,140400.0,2025-12,2,0
+UM101301,2025-12-03,Telefon aksessuarlari,2,84000.0,0,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,3,168000.0,2025-12,2,0
+UM101303,2025-12-04,Go'zallik va parvarish,3,76000.0,0,Xorazm,Mobil ilova,Karta,Doimiy,1,228000.0,2025-12,3,0
+UM101306,2025-12-05,Oshxona anjomlari,1,201000.0,0,Xorazm,Mobil ilova,Karta,Yangi,3,201000.0,2025-12,4,0
+UM101305,2025-12-05,Go'zallik va parvarish,2,114000.0,10,Qashqadaryo,Mobil ilova,Naqd,Yangi,3,205200.0,2025-12,4,0
+UM101304,2025-12-05,Go'zallik va parvarish,4,132000.0,0,Qashqadaryo,Mobil ilova,Naqd,Doimiy,6,528000.0,2025-12,4,0
+UM101307,2025-12-06,Maishiy texnika,4,676000.0,25,Xorazm,Mobil ilova,Karta,Doimiy,3,2028000.0,2025-12,5,1
+UM101308,2025-12-06,Oshxona anjomlari,2,251000.0,10,Qashqadaryo,Veb-sayt,Naqd,Yangi,2,451800.0,2025-12,5,1
+UM101314,2025-12-07,Go'zallik va parvarish,1,84000.0,0,Toshkent vil.,Veb-sayt,Muddatli to'lov,Doimiy,6,84000.0,2025-12,6,1
+UM101313,2025-12-07,Telefon aksessuarlari,4,219000.0,20,Surxondaryo,Telegram-bot,Karta,Yangi,3,700800.0,2025-12,6,1
+UM101311,2025-12-07,Oshxona anjomlari,3,54000.0,0,Qashqadaryo,Mobil ilova,Karta,Yangi,3,162000.0,2025-12,6,1
+UM101315,2025-12-07,Go'zallik va parvarish,3,119000.0,25,Samarqand,Veb-sayt,Muddatli to'lov,Doimiy,3,267800.0,2025-12,6,1
+UM101312,2025-12-07,Telefon aksessuarlari,5,64000.0,25,Namangan,Veb-sayt,Karta,Doimiy,3,240000.0,2025-12,6,1
+UM101310,2025-12-07,Kanselyariya,4,31000.0,10,Toshkent sh.,Mobil ilova,Karta,Yangi,3,111600.0,2025-12,6,1
+UM101309,2025-12-07,Go'zallik va parvarish,2,87000.0,25,Toshkent vil.,Veb-sayt,Karta,Yangi,3,130500.0,2025-12,6,1
+UM101316,2025-12-08,Telefon aksessuarlari,3,124000.0,5,Qashqadaryo,Telegram-bot,Naqd,Doimiy,2,353400.0,2025-12,0,0
+UM101318,2025-12-08,Kanselyariya,1,41000.0,20,Qashqadaryo,Veb-sayt,Karta,Doimiy,4,32800.0,2025-12,0,0
+UM101319,2025-12-08,Kanselyariya,4,94000.0,20,Toshkent sh.,Mobil ilova,Naqd,Yangi,1,300800.0,2025-12,0,0
+UM101317,2025-12-08,Bolalar tovarlari,3,132000.0,0,Qashqadaryo,Mobil ilova,Karta,Doimiy,4,396000.0,2025-12,0,0
+UM101323,2025-12-09,Telefon aksessuarlari,2,63000.0,5,Samarqand,Mobil ilova,Karta,Yangi,4,119700.0,2025-12,1,0
+UM101322,2025-12-09,Maishiy texnika,3,897000.0,15,Toshkent vil.,Veb-sayt,Karta,Doimiy,4,2287400.0,2025-12,1,0
+UM101320,2025-12-09,Oshxona anjomlari,3,384000.0,0,Toshkent vil.,Telegram-bot,Karta,Doimiy,2,1152000.0,2025-12,1,0
+UM101321,2025-12-09,Telefon aksessuarlari,4,42000.0,25,Xorazm,Mobil ilova,Naqd,Doimiy,3,126000.0,2025-12,1,0
+UM101324,2025-12-10,Oshxona anjomlari,2,204000.0,10,Surxondaryo,Mobil ilova,Naqd,Yangi,4,367200.0,2025-12,2,0
+UM101325,2025-12-10,Bolalar tovarlari,2,63000.0,0,Qashqadaryo,Mobil ilova,Muddatli to'lov,Doimiy,5,126000.0,2025-12,2,0
+UM101328,2025-12-11,Go'zallik va parvarish,3,78000.0,5,Qashqadaryo,Telegram-bot,Karta,Yangi,5,222300.0,2025-12,3,0
+UM101326,2025-12-11,Bolalar tovarlari,4,114000.0,20,Surxondaryo,Mobil ilova,Karta,Yangi,4,364800.0,2025-12,3,0
+UM101327,2025-12-11,Kanselyariya,3,20000.0,15,Xorazm,Telegram-bot,Naqd,Yangi,4,51000.0,2025-12,3,0
+UM101330,2025-12-12,Telefon aksessuarlari,2,204000.0,0,Toshkent sh.,Telegram-bot,Karta,Yangi,1,408000.0,2025-12,4,0
+UM101329,2025-12-12,Telefon aksessuarlari,5,98000.0,0,Noma'lum,Telegram-bot,Karta,Doimiy,2,490000.0,2025-12,4,0
+UM101331,2025-12-12,Go'zallik va parvarish,1,71000.0,0,Surxondaryo,Mobil ilova,Karta,Doimiy,5,71000.0,2025-12,4,0
+UM101334,2025-12-13,Kanselyariya,2,39000.0,0,Toshkent sh.,Veb-sayt,Karta,Doimiy,3,78000.0,2025-12,5,1
+UM101332,2025-12-13,Maishiy texnika,3,866000.0,10,Namangan,Mobil ilova,Naqd,Doimiy,4,2338200.0,2025-12,5,1
+UM101333,2025-12-13,Telefon aksessuarlari,3,50000.0,5,Surxondaryo,Telegram-bot,Muddatli to'lov,Yangi,3,142500.0,2025-12,5,1
+UM101336,2025-12-14,Kanselyariya,2,71000.0,0,Xorazm,Veb-sayt,Karta,Yangi,5,142000.0,2025-12,6,1
+UM101335,2025-12-14,Bolalar tovarlari,5,159000.0,10,Toshkent sh.,Mobil ilova,Naqd,Yangi,2,715500.0,2025-12,6,1
+UM101337,2025-12-15,Bolalar tovarlari,1,287000.0,0,Toshkent vil.,Mobil ilova,Karta,Doimiy,4,287000.0,2025-12,0,0
+UM101339,2025-12-17,Maishiy texnika,1,923000.0,0,Samarqand,Mobil ilova,Karta,Yangi,4,923000.0,2025-12,2,0
+UM101342,2025-12-17,Bolalar tovarlari,4,291000.0,0,Samarqand,Mobil ilova,Naqd,Doimiy,1,1164000.0,2025-12,2,0
+UM101341,2025-12-17,Telefon aksessuarlari,2,130000.0,5,Toshkent sh.,Veb-sayt,Naqd,Doimiy,2,247000.0,2025-12,2,0
+UM101338,2025-12-17,Oshxona anjomlari,1,185000.0,0,Toshkent sh.,Telegram-bot,Muddatli to'lov,Doimiy,3,185000.0,2025-12,2,0
+UM101340,2025-12-17,Maishiy texnika,2,988000.0,25,Toshkent sh.,Veb-sayt,Karta,Yangi,1,1482000.0,2025-12,2,0
+UM101343,2025-12-18,Oshxona anjomlari,1,149000.0,10,Namangan,Mobil ilova,Karta,Doimiy,4,134100.0,2025-12,3,0
+UM101346,2025-12-19,Maishiy texnika,1,864000.0,5,Toshkent vil.,Telegram-bot,Karta,Doimiy,1,820800.0,2025-12,4,0
+UM101344,2025-12-19,Bolalar tovarlari,3,249000.0,0,Namangan,Mobil ilova,Muddatli to'lov,Doimiy,3,747000.0,2025-12,4,0
+UM101347,2025-12-19,Kanselyariya,2,16000.0,15,Toshkent vil.,Mobil ilova,Naqd,Doimiy,5,27200.0,2025-12,4,0
+UM101345,2025-12-19,Go'zallik va parvarish,3,58000.0,25,Toshkent vil.,Telegram-bot,Karta,Doimiy,3,130500.0,2025-12,4,0
+UM101348,2025-12-19,Telefon aksessuarlari,2,50000.0,20,Toshkent sh.,Mobil ilova,Karta,Doimiy,4,80000.0,2025-12,4,0
+UM101349,2025-12-20,Oshxona anjomlari,1,141000.0,0,Toshkent sh.,Telegram-bot,Naqd,Doimiy,3,141000.0,2025-12,5,1
+UM101350,2025-12-21,Kanselyariya,3,20000.0,20,Noma'lum,Telegram-bot,Karta,Yangi,4,48000.0,2025-12,6,1
+UM101351,2025-12-21,Kanselyariya,4,42000.0,25,Surxondaryo,Telegram-bot,Karta,Doimiy,3,126000.0,2025-12,6,1
+UM101352,2025-12-21,Maishiy texnika,6,1098000.0,15,Toshkent sh.,Veb-sayt,Muddatli to'lov,Doimiy,4,5599800.0,2025-12,6,1
+UM101354,2025-12-23,Bolalar tovarlari,2,383000.0,10,Toshkent sh.,Veb-sayt,Naqd,Doimiy,3,689400.0,2025-12,1,0
+UM101353,2025-12-23,Telefon aksessuarlari,1,98000.0,5,Namangan,Mobil ilova,Karta,Yangi,1,93100.0,2025-12,1,0
+UM101355,2025-12-24,Go'zallik va parvarish,2,87000.0,5,Namangan,Mobil ilova,Karta,Doimiy,3,165300.0,2025-12,2,0
+UM101356,2025-12-24,Maishiy texnika,2,1641000.0,10,Namangan,Mobil ilova,Karta,Yangi,4,2953800.0,2025-12,2,0
+UM101357,2025-12-25,Oshxona anjomlari,1,224000.0,0,Toshkent sh.,Mobil ilova,Naqd,Yangi,2,224000.0,2025-12,3,0
+UM101359,2025-12-25,Kanselyariya,3,34000.0,0,Samarqand,Mobil ilova,Karta,Yangi,5,102000.0,2025-12,3,0
+UM101360,2025-12-25,Go'zallik va parvarish,1,182000.0,10,Toshkent sh.,Veb-sayt,Karta,Yangi,3,163800.0,2025-12,3,0
+UM101358,2025-12-25,Bolalar tovarlari,2,402000.0,20,Qashqadaryo,Mobil ilova,Naqd,Yangi,6,643200.0,2025-12,3,0
+UM101362,2025-12-26,Go'zallik va parvarish,3,94000.0,25,Samarqand,Mobil ilova,Muddatli to'lov,Doimiy,5,211500.0,2025-12,4,0
+UM101363,2025-12-26,Bolalar tovarlari,3,110000.0,15,Namangan,Mobil ilova,Naqd,Doimiy,3,280500.0,2025-12,4,0
+UM101361,2025-12-26,Oshxona anjomlari,2,255000.0,5,Samarqand,Mobil ilova,Muddatli to'lov,Doimiy,3,484500.0,2025-12,4,0
+UM101364,2025-12-27,Bolalar tovarlari,3,160000.0,25,Toshkent sh.,Mobil ilova,Karta,Doimiy,1,360000.0,2025-12,5,1
+UM101366,2025-12-28,Oshxona anjomlari,2,544000.0,0,Samarqand,Mobil ilova,Karta,Yangi,3,1088000.0,2025-12,6,1
+UM101367,2025-12-28,Kanselyariya,4,40000.0,20,Xorazm,Mobil ilova,Muddatli to'lov,Doimiy,4,128000.0,2025-12,6,1
+UM101368,2025-12-28,Go'zallik va parvarish,3,53000.0,10,Samarqand,Mobil ilova,Karta,Doimiy,3,143100.0,2025-12,6,1
+UM101365,2025-12-28,Telefon aksessuarlari,2,40000.0,20,Samarqand,Telegram-bot,Muddatli to'lov,Doimiy,2,64000.0,2025-12,6,1
+UM101370,2025-12-29,Telefon aksessuarlari,2,153000.0,15,Samarqand,Mobil ilova,Muddatli to'lov,Doimiy,4,260100.0,2025-12,0,0
+UM101369,2025-12-29,Kanselyariya,3,48000.0,5,Namangan,Telegram-bot,Naqd,Yangi,4,136800.0,2025-12,0,0
+UM101374,2025-12-30,Go'zallik va parvarish,5,76000.0,20,Samarqand,Veb-sayt,Karta,Yangi,4,304000.0,2025-12,1,0
+UM101371,2025-12-30,Bolalar tovarlari,2,125000.0,10,Qashqadaryo,Mobil ilova,Naqd,Doimiy,3,225000.0,2025-12,1,0
+UM101373,2025-12-30,Maishiy texnika,4,1074000.0,10,Toshkent sh.,Veb-sayt,Muddatli to'lov,Yangi,4,3866400.0,2025-12,1,0
+UM101372,2025-12-30,Telefon aksessuarlari,2,90000.0,20,Toshkent sh.,Mobil ilova,Naqd,Yangi,4,144000.0,2025-12,1,0
+UM101375,2025-12-31,Oshxona anjomlari,4,261000.0,0,Toshkent vil.,Mobil ilova,Muddatli to'lov,Doimiy,2,1044000.0,2025-12,2,0
+UM101376,2025-12-31,Telefon aksessuarlari,4,53000.0,20,Surxondaryo,Telegram-bot,Karta,Yangi,4,169600.0,2025-12,2,0
+UM101379,2025-12-31,Maishiy texnika,2,930000.0,5,Toshkent sh.,Mobil ilova,Naqd,Doimiy,2,1767000.0,2025-12,2,0
+UM101377,2025-12-31,Telefon aksessuarlari,1,176000.0,0,Surxondaryo,Veb-sayt,Karta,Doimiy,5,176000.0,2025-12,2,0
+UM101378,2025-12-31,Go'zallik va parvarish,3,122000.0,20,Toshkent vil.,Veb-sayt,Karta,Doimiy,6,292800.0,2025-12,2,0
